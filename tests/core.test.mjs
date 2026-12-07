@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   applyDrafts, applyFilters, applyTable, buildRows, emptyDrafts, emptyTracking, fillCoordinates, haversineKm, inArea,
-  jobMarkdown, mergeAdditions, staleJobs,
+  jobMarkdown, mergeAdditions, nextWeekdayMorning, reachCircles, staleJobs,
   mergeTracking, pointInGeoJSON, pruneDrafts, rowsToTracking, safeUrl, toCSV, trackingToRows, validateData,
 } from '../site/js/core.js';
 
@@ -174,4 +174,27 @@ test('an unknown street falls back to the town', async () => {
   await fillCoordinates(companies, async (q) => { asked.push(q); return asked.length > 1 ? { lat: 5, lng: 6 } : null; }, 0);
   assert.deepEqual(asked, ['Nowhere 1, x, BE', 'x, BE']);
   assert.equal(companies[0].locations[0].lng, 6);
+});
+
+test('public transport reach: walking circles sized by the time left', () => {
+  const pin = { lat: 50.85, lng: 4.35 };
+  const stop = (lat, lon, duration) => ({ place: { lat, lon }, duration });
+  const circles = reachCircles(pin, [
+    stop(50.9, 4.4, 10), // 20 min left, walking capped at 15
+    stop(51.0, 4.5, 25), // 5 min left
+    stop(51.00001, 4.50001, 28), // same stop, worse time: ignored
+    stop(51.1, 4.6, 30), // nothing left
+  ], 30);
+  assert.deepEqual(circles.map((c) => c.km), [1.8, 0.9, 0.3]);
+  const area = { kind: 'circles', circles };
+  assert.ok(inArea({ lat: 50.905, lng: 4.4 }, area));
+  assert.ok(inArea({ lat: 50.86, lng: 4.35 }, area)); // on foot from the pin
+  assert.ok(!inArea({ lat: 51.1, lng: 4.6 }, area));
+  assert.ok(!inArea({ lat: null, lng: null }, area));
+});
+
+test('default departure is the next weekday at 08:00', () => {
+  assert.equal(nextWeekdayMorning(new Date(2026, 11, 7, 6)), '2026-12-07T08:00'); // Monday, early
+  assert.equal(nextWeekdayMorning(new Date(2026, 11, 7, 12)), '2026-12-08T08:00');
+  assert.equal(nextWeekdayMorning(new Date(2026, 11, 11, 12)), '2026-12-14T08:00'); // Friday -> Monday
 });

@@ -1,8 +1,15 @@
-// Calls to the two OpenStreetMap services. Both are only used on an explicit user action.
+// Calls to the OpenStreetMap services and Transitous. All are only used on an explicit user action.
 import config from '../config.js';
+import { reachCircles } from './core.js';
 
 export const MODES = { auto: 'by car', bicycle: 'by bike', pedestrian: 'on foot' };
-export const LIMITS = { time: 60, distance: 100, straight: 2000 };
+export const LIMITS = { time: 60, distance: 100, straight: 2000, transit: 90 };
+// the choices in the public transport submenu and the MOTIS modes each one stands for
+export const TRANSIT = {
+  train: { label: 'Train', modes: ['HIGHSPEED_RAIL', 'LONG_DISTANCE', 'NIGHT_RAIL', 'REGIONAL_RAIL', 'SUBURBAN'] },
+  tram: { label: 'Tram & metro', modes: ['TRAM', 'SUBWAY'] },
+  bus: { label: 'Bus', modes: ['BUS', 'COACH'] },
+};
 
 export async function geocode(query) {
   const url = `${config.geocodeUrl}?format=jsonv2&limit=1&q=${encodeURIComponent(query)}`;
@@ -31,4 +38,26 @@ export async function travelArea({ pin, mode, measure, amount }) {
   if (!res.ok || !body?.features?.length) throw new Error(body?.error || `Routing server said HTTP ${res.status}`);
   const unit = measure === 'time' ? 'min' : 'km';
   return { kind: 'polygon', geojson: body, label: `within ${amount} ${unit} ${MODES[mode]}` };
+}
+
+/** Where you can get by public transport plus walking, leaving at `departure` (a Date). */
+export async function transitArea({ pin, kinds, minutes, departure, walk }) {
+  const query = new URLSearchParams({
+    one: `${pin.lat},${pin.lng}`,
+    time: departure.toISOString(),
+    maxTravelTime: String(minutes),
+    transitModes: kinds.flatMap((k) => TRANSIT[k].modes).join(','),
+    maxPreTransitTime: String(walk * 60), // seconds on foot to the first stop
+  });
+  // Transitous identifies browser apps by the Referer, so send the page address, not just the domain
+  const res = await fetch(`${config.transitUrl}?${query}`, { referrerPolicy: 'no-referrer-when-downgrade' });
+  const body = await res.json().catch(() => null);
+  if (!res.ok || !Array.isArray(body?.all)) throw new Error(body?.error || `Public transport server said HTTP ${res.status}`);
+  const used = kinds.map((k) => TRANSIT[k].label.toLowerCase()).join(', ');
+  return {
+    kind: 'circles',
+    circles: reachCircles(pin, body.all, minutes, walk),
+    stops: body.all.length,
+    label: `within ${minutes} min by public transport (${used})`,
+  };
 }

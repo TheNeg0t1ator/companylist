@@ -3,7 +3,7 @@
 A static site listing companies, their locations and job openings. No build step, no server.
 
 - **Listings** and **Companies**: spreadsheet-style tables. Click a heading to sort, `▾` to filter a column. Tags, search and travel area apply on top.
-- **Map**: click to drop a pin, choose car, bike or walking and a time or distance, and keep only what lies inside that area.
+- **Map**: click to drop a pin, choose car, bike, walking or public transport and a time or distance, and keep only what lies inside that area.
 - **Add & data**: add or edit entries, publish them, export CSV / JSON / Markdown, back up your application tracking.
 
 ## Run locally
@@ -95,8 +95,9 @@ repository into a GitHub organisation.
 ### About the starting data
 
 It comes from a spreadsheet and research notes made in September to November 2026. Listings may have closed
-since; check the **Checked** column. Coordinates are **town centres**, not street addresses, so near the edge
-of a walking or cycling area, add the real address (edit company → **Find coordinates**).
+since; check the **Checked** column. Most locations have a street address with the pin on it. Locations
+without one, and a few whose street the geocoder does not know, are pinned at the **town centre**: near the edge
+of a walking or cycling area, check the real address (edit company → **Find coordinates**).
 
 ## Application tracking and privacy
 
@@ -122,7 +123,19 @@ and free projects pause after a period without activity.
 
 Areas come from the public [Valhalla server run by FOSSGIS](https://valhalla1.openstreetmap.de/), which needs
 no key but limits areas to **60 minutes or 100 km** and expects light use. "Straight line" works for any
-distance. Car times assume no traffic jams, and public transport is not supported.
+distance. Car times assume no traffic jams.
+
+**Public transport** (train, tram and metro, bus; tick any combination, up to 90 minutes) uses
+[Transitous](https://transitous.org/api/). It returns the stops you can reach when leaving at the chosen time;
+the browser then draws walking circles around them, so the edges are an estimate (they ignore rivers,
+motorways and the like). "Walk up to" limits both the walk to the first stop and the one at the far end. The minutes count from the
+departure time you pick, waiting included. Transitous is free and best-effort, and only allows this when:
+
+- the project is non-commercial and its source is published under an open-source licence ([MIT](LICENSE));
+- the site shows contact information: on `*.github.io` it links to the repository's issues, elsewhere set
+  `contact` in `site/config.js`;
+- it links to the [data sources](https://transitous.org/sources/) (shown in the public transport menu);
+- use stays light (ask them first above 720 calculations a day).
 
 Address search uses [Nominatim](https://operations.osmfoundation.org/policies/nominatim/); map tiles are from
 OpenStreetMap.

@@ -12,4 +12,10 @@ export default {
   // Free public routing server run by FOSSGIS, used for travel-time areas.
   valhallaUrl: 'https://valhalla1.openstreetmap.de/isochrone',
   geocodeUrl: 'https://nominatim.openstreetmap.org/search',
+
+  // Public transport reach, by Transitous (https://transitous.org/api/): only for non-commercial,
+  // open-source projects, and the site must show how to contact whoever runs it.
+  transitUrl: 'https://api.transitous.org/api/v6/one-to-all',
+  // A public web or mailto: address for that. Left empty, a *.github.io site links to its GitHub issues.
+  contact: '',
 };

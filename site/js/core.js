@@ -73,11 +73,46 @@ export function pointInGeoJSON(point, geo) {
   );
 }
 
-/** area = {kind:'circle', center, km} or {kind:'polygon', geojson} */
+// Walking speed in a straight line: about 4.7 km/h along streets that are a third longer than the crow flies.
+const WALK_M_PER_MIN = 60;
+
+/**
+ * Area reached by public transport: a walking circle around the pin and around every stop, sized by the
+ * time that is left. `stops` is the "all" list of a MOTIS one-to-all answer.
+ */
+export function reachCircles(pin, stops, minutes, maxWalk = 15) {
+  const circles = new Map();
+  for (const { place, duration } of stops) {
+    const point = { lat: place?.lat, lng: place?.lon };
+    const left = Math.min(minutes - duration, maxWalk);
+    if (!hasCoords(point) || !(left > 0)) continue;
+    // stops within about 100 m of each other (platforms, both sides of a road) share one circle
+    const key = `${point.lat.toFixed(3)},${point.lng.toFixed(3)}`;
+    const km = (left * WALK_M_PER_MIN) / 1000;
+    if (km > (circles.get(key)?.km || 0)) circles.set(key, { ...point, km });
+  }
+  // walking the whole way is always possible
+  return [{ lat: pin.lat, lng: pin.lng, km: (minutes * WALK_M_PER_MIN) / 1000 }, ...circles.values()];
+}
+
+/** Next Monday to Friday at 08:00 after `now`, as the value of a datetime-local input. */
+export function nextWeekdayMorning(now) {
+  const d = new Date(now);
+  if (d.getHours() >= 8) d.setDate(d.getDate() + 1);
+  while (d.getDay() % 6 === 0) d.setDate(d.getDate() + 1);
+  const two = (n) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}T08:00`;
+}
+
+/** area = {kind:'circle', center, km}, {kind:'circles', circles} or {kind:'polygon', geojson} */
 export function inArea(location, area) {
   if (!area) return true;
   if (!hasCoords(location)) return false;
   if (area.kind === 'circle') return haversineKm(area.center, location) <= area.km;
+  if (area.kind === 'circles') {
+    // thousands of circles: skip those too far north or south before doing trigonometry
+    return area.circles.some((c) => Math.abs(c.lat - location.lat) * 110 <= c.km && haversineKm(c, location) <= c.km);
+  }
   return pointInGeoJSON(location, area.geojson);
 }
 

@@ -1,8 +1,10 @@
 // Map page: drop a pin, compute how far you can get, filter companies by that area.
 /* global L */
-import { applyFilters, buildRows, hasCoords, inArea } from './core.js';
-import { h, toast } from './dom.js';
-import { geocode, travelArea, LIMITS, MODES } from './geo.js';
+import config from '../config.js';
+import { applyFilters, buildRows, hasCoords, inArea, nextWeekdayMorning, safeUrl } from './core.js';
+import { h, link, toast } from './dom.js';
+import { geocode, transitArea, travelArea, LIMITS, MODES, TRANSIT } from './geo.js';
+import { detectRepo } from './publish.js';
 import { store } from './store.js';
 
 export function createMapView({ openCompany }) {
@@ -10,6 +12,7 @@ export function createMapView({ openCompany }) {
   let markers;
   let pinMarker;
   let areaLayer;
+  let reachRenderer;
   let busy = false;
   const byKey = new Map();
 
@@ -17,8 +20,9 @@ export function createMapView({ openCompany }) {
   const results = h('div', { class: 'map-results' });
   const notice = h('p', { class: 'hint', role: 'status' });
 
-  const mode = h('select', { 'aria-label': 'Way of travelling' },
-    Object.entries({ auto: 'Car', bicycle: 'Bike', pedestrian: 'Walk' }).map(([v, t]) => h('option', { value: v }, t)));
+  const mode = h('select', { 'aria-label': 'Way of travelling', onChange: () => syncLimits() },
+    Object.entries({ auto: 'Car', bicycle: 'Bike', pedestrian: 'Walk', transit: 'Public transport' })
+      .map(([v, t]) => h('option', { value: v }, t)));
   const measure = h('select', { 'aria-label': 'Measure', onChange: () => syncLimits() },
     h('option', { value: 'time' }, 'Travel time (min)'),
     h('option', { value: 'distance' }, 'Road distance (km)'),
@@ -29,14 +33,43 @@ export function createMapView({ openCompany }) {
   const clear = h('button', { type: 'button', onClick: () => clearArea() }, 'Clear area');
   const address = h('input', { type: 'search', placeholder: 'Town or address…', 'aria-label': 'Place the pin at an address' });
 
+  // public transport submenu
+  const kindBoxes = Object.fromEntries(Object.keys(TRANSIT).map((k) => [k, h('input', { type: 'checkbox', checked: true })]));
+  const departure = h('input', { type: 'datetime-local', value: nextWeekdayMorning(new Date()) });
+  // 20 by default: from many spots a station platform is just over a quarter of an hour away
+  const walk = h('select', { value: '20' },
+    [10, 15, 20, 30].map((m) => h('option', { value: String(m) }, `${m} min`)));
+  const repo = detectRepo();
+  const contact = safeUrl(config.contact)
+    || (repo.owner && repo.repo ? `https://github.com/${repo.owner}/${repo.repo}/issues` : '');
+  const transitMenu = h('div', { class: 'transit-options', role: 'group', 'aria-label': 'Public transport options' },
+    Object.entries(TRANSIT).map(([k, { label }]) => h('label', { class: 'check' }, kindBoxes[k], label)),
+    h('label', { class: 'check' }, 'Leaving', departure),
+    h('label', { class: 'check' }, 'Walk up to', walk),
+    h('p', { class: 'hint' },
+      'Minutes count from the departure time, waiting included. Walking at the far end is an estimate. Timetables: ',
+      link('https://transitous.org/sources/', 'Transitous and its sources'),
+      ', map data © OpenStreetMap contributors.',
+      contact ? [' ', link(contact, 'Contact')] : null),
+  );
+
+  const isTransit = () => mode.value === 'transit';
+  const limit = () => LIMITS[isTransit() ? 'transit' : measure.value];
+
   function syncLimits() {
-    const max = LIMITS[measure.value];
-    amount.max = String(max);
+    if (isTransit()) measure.value = 'time';
+    measure.disabled = isTransit();
     mode.disabled = measure.value === 'straight';
+    transitMenu.hidden = !isTransit();
+    element.classList.toggle('with-transit', isTransit());
+    const max = limit();
+    amount.max = String(max);
     if (Number(amount.value) > max) amount.value = String(max);
-    notice.textContent = measure.value === 'straight'
-      ? 'Straight-line circle, computed in your browser.'
-      : `Real roads, up to ${max} ${measure.value === 'time' ? 'minutes' : 'km'}. The pin position is sent to the FOSSGIS routing server.`;
+    if (measure.value === 'straight') notice.textContent = 'Straight-line circle, computed in your browser.';
+    else if (isTransit()) notice.textContent = `Up to ${max} minutes. The pin position is sent to the Transitous server.`;
+    else {
+      notice.textContent = `Real roads, up to ${max} ${measure.value === 'time' ? 'minutes' : 'km'}. The pin position is sent to the FOSSGIS routing server.`;
+    }
   }
 
   async function search(e) {
@@ -70,13 +103,20 @@ export function createMapView({ openCompany }) {
   async function compute() {
     if (!store.pin) return toast('Click the map first to drop a pin.');
     const value = Number(amount.value);
-    if (!(value > 0 && value <= LIMITS[measure.value])) return toast(`Enter a number from 1 to ${LIMITS[measure.value]}.`);
+    if (!(value > 0 && value <= limit())) return toast(`Enter a number from 1 to ${limit()}.`);
+    const kinds = Object.keys(TRANSIT).filter((k) => kindBoxes[k].checked);
+    const leaving = new Date(departure.value);
+    if (isTransit() && !kinds.length) return toast('Tick train, tram or bus first.');
+    if (isTransit() && Number.isNaN(leaving.getTime())) return toast('Choose when you leave.');
     if (busy) return;
     busy = true;
     go.disabled = true;
     go.textContent = 'Calculating…';
     try {
-      store.area = await travelArea({ pin: store.pin, mode: mode.value, measure: measure.value, amount: value });
+      store.area = isTransit()
+        ? await transitArea({ pin: store.pin, kinds, minutes: Math.round(value), departure: leaving, walk: Number(walk.value) })
+        : await travelArea({ pin: store.pin, mode: mode.value, measure: measure.value, amount: value });
+      if (store.area.stops === 0) toast('No public transport found from the pin at that time: this is walking only.');
       store.filters.useArea = true;
       drawArea(true);
       store.emit();
@@ -95,12 +135,25 @@ export function createMapView({ openCompany }) {
     const a = store.area;
     if (!a) return;
     const style = { color: '#2563eb', weight: 2, fillOpacity: 0.12 };
-    areaLayer = a.kind === 'circle'
-      ? L.circle([a.center.lat, a.center.lng], { radius: a.km * 1000, ...style })
-      : L.geoJSON(a.geojson, { style, interactive: false });
+    if (a.kind === 'circles') areaLayer = reachLayer(a.circles);
+    else if (a.kind === 'circle') areaLayer = L.circle([a.center.lat, a.center.lng], { radius: a.km * 1000, ...style });
+    else areaLayer = L.geoJSON(a.geojson, { style, interactive: false });
     areaLayer.addTo(map);
-    areaLayer.bringToBack?.();
+    if (a.kind !== 'circles') areaLayer.bringToBack?.();
     if (fit) map.fitBounds(areaLayer.getBounds(), { padding: [20, 20] });
+  }
+
+  // Thousands of overlapping circles: draw them solid on one canvas and make the whole pane see-through,
+  // so that they read as a single area.
+  function reachLayer(circles) {
+    const group = L.featureGroup();
+    for (const c of circles) {
+      L.circle([c.lat, c.lng], {
+        radius: c.km * 1000, renderer: reachRenderer, stroke: false, fillColor: '#2563eb', fillOpacity: 1, interactive: false,
+      }).addTo(group);
+    }
+    group.getBounds = () => L.latLngBounds(circles.map((c) => [c.lat, c.lng])).pad(0.05);
+    return group;
   }
 
   function clearArea() {
@@ -116,6 +169,11 @@ export function createMapView({ openCompany }) {
       maxZoom: 19,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
     }).addTo(map);
+    const pane = map.createPane('reach');
+    pane.style.zIndex = '350'; // above the tiles, below the markers
+    pane.style.opacity = '0.3';
+    pane.style.pointerEvents = 'none';
+    reachRenderer = L.canvas({ pane: 'reach' });
     markers = L.layerGroup().addTo(map);
     map.on('click', (e) => placePin(e.latlng.wrap()));
     if (store.pin) {
@@ -203,6 +261,7 @@ export function createMapView({ openCompany }) {
     h('div', { class: 'map-controls' },
       h('form', { class: 'group', onSubmit: search }, address, h('button', { type: 'submit' }, 'Place pin')),
       h('div', { class: 'group' }, mode, measure, amount, go, clear),
+      transitMenu,
       notice,
     ),
     h('div', { class: 'map-split' }, mapEl, results),

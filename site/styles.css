@@ -109,6 +109,9 @@ select.status { padding: 1px 4px; font-size: 13px; }
 .map-controls { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; margin-bottom: 8px; }
 .map-controls .group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0; }
 .map-controls .hint { margin: 0; flex-basis: 100%; }
+.transit-options { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; flex-basis: 100%; }
+.transit-options[hidden] { display: none; }
+@media (min-width: 761px) { .with-transit .map-split { height: calc(100vh - 360px); } }
 .map-split { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 10px; height: calc(100vh - 290px); min-height: 420px; }
 .map { border: 1px solid var(--line); border-radius: 8px; cursor: crosshair; z-index: 0; }
 .map-results { overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px 12px; }
