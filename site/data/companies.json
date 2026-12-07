@@ -12409,6 +12409,35 @@
     ]
   },
   {
+    "id": "ixana",
+    "name": "Ixana",
+    "industry": "Components, Hardware",
+    "website": "https://www.ixana.ai/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog",
+      "power",
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ixana--west-lafayette",
+        "label": "",
+        "address": "3000 Kent Ave Ste 1544, 47906",
+        "city": "West Lafayette",
+        "country": "United States",
+        "lat": 40.42587,
+        "lng": -86.90807
+      }
+    ]
+  },
+  {
     "id": "ixt",
     "name": "IXT",
     "industry": "Services, Network Operators",
@@ -12482,6 +12511,85 @@
     ]
   },
   {
+    "id": "jc-antenna",
+    "name": "JC Antenna",
+    "industry": "Hardware, Hardware Modules for Secure Embedded Systems",
+    "website": "https://www.jinchanggps.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jc-antenna--jiaxing",
+        "label": "",
+        "address": "Kangxing west road 777#, Jiashan county, 314113",
+        "city": "Jiaxing",
+        "country": "China",
+        "lat": 30.74744,
+        "lng": 120.7511
+      }
+    ]
+  },
+  {
+    "id": "jenson-display",
+    "name": "JENSON DISPLAY",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.jensondisplay.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jenson-display--hong-kong",
+        "label": "",
+        "address": "Maxgrand plaza , 3 Tai Yau Street, 852",
+        "city": "Hong Kong",
+        "country": "Hong Kong",
+        "lat": 22.28183,
+        "lng": 114.15828
+      }
+    ]
+  },
+  {
+    "id": "jet-one-technology",
+    "name": "JET ONE TECHNOLOGY",
+    "industry": "Embedded Computing Modules, Memory Modules",
+    "website": "https://www.jetone.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "rf",
+      "hardware",
+      "security",
+      "imaging",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jet-one-technology--taoyuan-city",
+        "label": "",
+        "address": "4F., No.1353, Zhongzheng Rd., 330",
+        "city": "Taoyuan City",
+        "country": "Taiwan",
+        "lat": 24.993,
+        "lng": 121.301
+      }
+    ]
+  },
+  {
     "id": "jetbrains",
     "name": "JetBrains",
     "industry": "Software, Tools",
@@ -12509,6 +12617,177 @@
     ]
   },
   {
+    "id": "jhc-technology-development",
+    "name": "JHC Technology Development",
+    "industry": "Embedded Computing Modules, Electronic Displays",
+    "website": "https://www.jhc-technology.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jhc-technology-development--taipei",
+        "label": "",
+        "address": "10F-5, No. 42, Section 1, 10446",
+        "city": "Taipei",
+        "country": "Taiwan",
+        "lat": 25.03752,
+        "lng": 121.56368
+      }
+    ]
+  },
+  {
+    "id": "jiakang-electronics",
+    "name": "Jiakang Electronics",
+    "industry": "Communications and M2M Modules, Components",
+    "website": "http://en.jkelec.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jiakang-electronics--jiaxing",
+        "label": "",
+        "address": "No.1188 Jiahang Road",
+        "city": "Jiaxing",
+        "country": "China",
+        "lat": 30.74744,
+        "lng": 120.7511
+      }
+    ]
+  },
+  {
+    "id": "jiangsu-jinhua-electronics",
+    "name": "Jiangsu Jinhua Electronics",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.jinhuaelec.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jiangsu-jinhua-electronics--nanjing",
+        "label": "",
+        "address": "F. 21, B. 2, Haixia Yungu, 210019",
+        "city": "Nanjing",
+        "country": "China",
+        "lat": 32.04383,
+        "lng": 118.77886
+      }
+    ]
+  },
+  {
+    "id": "jiangxi-huaersheng-technology",
+    "name": "Jiangxi Huaersheng Technology",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.hemlcd.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jiangxi-huaersheng-technology--shenzhen",
+        "label": "",
+        "address": "B402, Jieshun Science and Technology Center, No. 5, Guansheng Second Road, Luhu Community, Guanhu Street, Longhua District, 518000",
+        "city": "SHENZHEN",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "jiangxi-tongtai-visual-display-technology-com",
+    "name": "Jiangxi Tongtai Visual Display Technology Com",
+    "industry": "Electronic Displays, Hardware",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jiangxi-tongtai-visual-display-technology-com--ji-an",
+        "label": "",
+        "address": "Industrial Park, Taihe, 343000",
+        "city": "Ji an",
+        "country": "China",
+        "lat": 27.09373,
+        "lng": 114.96135
+      }
+    ]
+  },
+  {
+    "id": "jiangxi-xingtai-technology",
+    "name": "JIANGXI XINGTAI TECHNOLOGY",
+    "industry": "Electronic Displays, Hardware",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jiangxi-xingtai-technology--jiangxi",
+        "label": "",
+        "address": "30 Jiqing Road, Jizhou District, 343000",
+        "city": "Jiangxi",
+        "country": "China",
+        "lat": 28,
+        "lng": 116
+      }
+    ]
+  },
+  {
+    "id": "jijiong-tech",
+    "name": "JIjiong Tech",
+    "industry": "System and Application Software, Artificial Intelligence",
+    "website": "https://sensing-world.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jijiong-tech--tainan-city",
+        "label": "",
+        "address": "No.286, Gaofa 2nd RD., Guiren Dist., 711010",
+        "city": "Tainan City",
+        "country": "Taiwan",
+        "lat": 22.99213,
+        "lng": 120.18525
+      }
+    ]
+  },
+  {
     "id": "jlcpcb",
     "name": "JLCPCB",
     "industry": "Manufacturing, Services",
@@ -12530,6 +12809,108 @@
         "country": "Germany",
         "lat": 51.3272,
         "lng": 6.62557
+      }
+    ]
+  },
+  {
+    "id": "joulescope-jetperch",
+    "name": "Joulescope Jetperch",
+    "industry": "Hardware, Tools",
+    "website": "https://www.joulescope.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "joulescope-jetperch--rockville",
+        "label": "",
+        "address": "402 King Farm Blvd Ste 125, #1065, 20832",
+        "city": "Rockville",
+        "country": "United States",
+        "lat": 39.0818,
+        "lng": -77.15168
+      }
+    ]
+  },
+  {
+    "id": "jungo-connectivity",
+    "name": "Jungo Connectivity",
+    "industry": "Software, Software Development",
+    "website": "https://windriver.jungo.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "hardware",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jungo-connectivity--netanya",
+        "label": "",
+        "address": "1 Hamachshev St., 4250711",
+        "city": "Netanya",
+        "country": "Israel",
+        "lat": 32.32862,
+        "lng": 34.85662
+      }
+    ]
+  },
+  {
+    "id": "jutouch-technology",
+    "name": "JuTouch Technology",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.jutouch.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jutouch-technology--hangzhou",
+        "label": "",
+        "address": "Floor 5, No 7 Building, No 111 Changda Road, Linping District, Hangzhou, China, 311106",
+        "city": "Hangzhou",
+        "country": "China",
+        "lat": 30.24896,
+        "lng": 120.20523
+      }
+    ]
+  },
+  {
+    "id": "jwipc-technology",
+    "name": "JWIPC Technology",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.jwipc.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "jwipc-technology--shenzhen",
+        "label": "",
+        "address": "23/F Tower E, Lepu Building, No.66 Xingke Rd, Xili Street, Nanshan District, 518000",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
       }
     ]
   },
@@ -12752,6 +13133,55 @@
     ]
   },
   {
+    "id": "khadas-technology",
+    "name": "KHADAS TECHNOLOGY",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.khadas.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "khadas-technology--shenzhen",
+        "label": "",
+        "address": "2701, Qiancheng Center, Haicheng Road, Bao'an District, Shenzhen",
+        "city": "shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "kingmate-electronic",
+    "name": "Kingmate Electronic",
+    "industry": "Electromechanical Components, Hardware",
+    "website": "https://www.kingmate.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "kingmate-electronic--hsinchu-county",
+        "label": "",
+        "address": "14F., No.243, Dong Sec.1, Gunagming 6th Rd., Jhubei City, 30264",
+        "city": "Hsinchu County",
+        "country": "Taiwan",
+        "lat": 24.8267,
+        "lng": 121.01283
+      }
+    ]
+  },
+  {
     "id": "kingston-technology",
     "name": "Kingston Technology",
     "industry": "Memory Modules, Hardware",
@@ -12772,6 +13202,32 @@
         "country": "United Kingdom",
         "lat": 51.40771,
         "lng": -0.41186
+      }
+    ]
+  },
+  {
+    "id": "kinsun-industries",
+    "name": "KINSUN INDUSTRIES",
+    "industry": "Components, Electromechanical Components",
+    "website": "https://www.kinsun.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "rf",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "kinsun-industries--taoyuan-city",
+        "label": "",
+        "address": "No. 32, Guanye E. Rd., Beigui Vil., 324017",
+        "city": "Taoyuan City",
+        "country": "Taiwan",
+        "lat": 24.993,
+        "lng": 121.301
       }
     ]
   },
@@ -13073,6 +13529,36 @@
     ]
   },
   {
+    "id": "l-tek",
+    "name": "L-Tek",
+    "industry": "Hardware, Manufacturing",
+    "website": "http://www.l-tek.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "test",
+      "security",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "l-tek--sentjernej",
+        "label": "",
+        "address": "Cesta Miloša Kovačiča 2, SI-8310",
+        "city": "Šentjernej",
+        "country": "Slovenia",
+        "lat": 45.82502,
+        "lng": 15.31881
+      }
+    ]
+  },
+  {
     "id": "laavat",
     "name": "LAAVAT",
     "industry": "System and Application Software, Software",
@@ -13200,6 +13686,31 @@
     ]
   },
   {
+    "id": "leadtek-display",
+    "name": "LEADTEK DISPLAY",
+    "industry": "Manufacturing, Electronic Displays",
+    "website": "https://www.leadtekdisplay.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "leadtek-display--shenzhen",
+        "label": "",
+        "address": "Room 902, 9th Floor, Shenzhou Tianyun Building, Bell Road, Bantian Street, Longgang District, Shenzhen, 518129",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
     "id": "leiton",
     "name": "Leiton",
     "industry": "Components, Hardware",
@@ -13220,6 +13731,32 @@
         "country": "Germany",
         "lat": 52.4539,
         "lng": 13.38039
+      }
+    ]
+  },
+  {
+    "id": "leopard-imaging",
+    "name": "Leopard Imaging",
+    "industry": "Embedded Vision, Hardware",
+    "website": "https://leopardimaging.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "leopard-imaging--fremont",
+        "label": "",
+        "address": "910 Auburn Ct, 94538",
+        "city": "Fremont",
+        "country": "United States",
+        "lat": 37.48086,
+        "lng": -121.93054
       }
     ]
   },
@@ -13334,6 +13871,66 @@
     ]
   },
   {
+    "id": "lips",
+    "name": "LIPS",
+    "industry": "Embedded Vision, Components",
+    "website": "https://www.lips-hci.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "lips--taipei",
+        "label": "",
+        "address": "2 F., No. 100, Ruiguang Rd., 114",
+        "city": "Taipei",
+        "country": "Taiwan",
+        "lat": 25.03752,
+        "lng": 121.56368
+      }
+    ]
+  },
+  {
+    "id": "lmtek-iot-technology",
+    "name": "LMTEK IOT TECHNOLOGY",
+    "industry": "IoT Software, Software Development",
+    "website": "https://www.lmtek-iot.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "rf",
+      "software",
+      "hardware",
+      "test",
+      "security",
+      "imaging",
+      "networking",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "lmtek-iot-technology--shenzhen",
+        "label": "",
+        "address": "No. 138, Fuhua 1st Road, 518048",
+        "city": "shenzhen",
+        "country": "China",
+        "lat": 22.53944,
+        "lng": 114.05143
+      }
+    ]
+  },
+  {
     "id": "logic-technology",
     "name": "Logic Technology",
     "industry": "IoT Software, Hardware",
@@ -13385,6 +13982,34 @@
         "country": "Switzerland",
         "lat": 46.52183,
         "lng": 6.6327
+      }
+    ]
+  },
+  {
+    "id": "longsys-electronics-hk",
+    "name": "Longsys Electronics (HK)",
+    "industry": "Memory Modules, Components",
+    "website": "https://www.longsys.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "asic",
+      "hardware",
+      "imaging",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "longsys-electronics-hk--hongkong",
+        "label": "",
+        "address": "Room B, 7/F, Ever Gain Centre, 999077",
+        "city": "Hongkong",
+        "country": "China",
+        "lat": 22.34924,
+        "lng": 114.18578
       }
     ]
   },
@@ -13493,6 +14118,82 @@
     ]
   },
   {
+    "id": "lumissil-microsystems",
+    "name": "Lumissil Microsystems",
+    "industry": "Components, Hardware",
+    "website": "https://www.lumissil.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "analog",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "lumissil-microsystems--milpitas",
+        "label": "",
+        "address": "1623 Buckeye Drive, 95035",
+        "city": "Milpitas",
+        "country": "United States",
+        "lat": 37.40605,
+        "lng": -121.91397
+      }
+    ]
+  },
+  {
+    "id": "lvgl-kft",
+    "name": "LVGL kft",
+    "industry": "System and Application Software, Visualization and HMI",
+    "website": "https://www.lvgl.io/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "lvgl-kft--budapest",
+        "label": "",
+        "address": "Ulloi ut 71, 1091",
+        "city": "Budapest",
+        "country": "Hungary",
+        "lat": 47.4835,
+        "lng": 19.07559
+      }
+    ]
+  },
+  {
+    "id": "lynx",
+    "name": "Lynx",
+    "industry": "Operating Systems, Software Development",
+    "website": "https://www.lynx.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "lynx--campbell",
+        "label": "",
+        "address": "910 East Hamilton Avenue, 95008",
+        "city": "Campbell",
+        "country": "United States",
+        "lat": 37.29434,
+        "lng": -121.93773
+      }
+    ]
+  },
+  {
     "id": "m-sys-gmbh-martin-blankl",
     "name": "M-Sys GmbH Martin Blankl",
     "industry": "Software Development, Services",
@@ -13550,6 +14251,36 @@
     ]
   },
   {
+    "id": "m5stack-technology",
+    "name": "M5Stack Technology",
+    "industry": "Hardware, Communications and M2M Modules",
+    "website": "https://www.m5stack.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "analog",
+      "rf",
+      "hardware",
+      "test",
+      "imaging",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "m5stack-technology--shenzhen",
+        "label": "",
+        "address": "Block A10, Expo Bay South Coast, 510000",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
     "id": "macnica-atd-europe",
     "name": "Macnica ATD Europe",
     "industry": "Components, Memory Modules",
@@ -13575,6 +14306,32 @@
         "country": "France",
         "lat": 48.89501,
         "lng": 2.15088
+      }
+    ]
+  },
+  {
+    "id": "mactron-group",
+    "name": "MACTRON GROUP",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.mactrongroup.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "mactron-group--taipei",
+        "label": "",
+        "address": "2F., No. 86, Xinhu 1st Rd., 11494",
+        "city": "Taipei",
+        "country": "Taiwan",
+        "lat": 25.03752,
+        "lng": 121.56368
       }
     ]
   },
@@ -13628,6 +14385,31 @@
     ]
   },
   {
+    "id": "makro-pcb-elektronik-sanayi-ve-ticaret-anonim-sirketi",
+    "name": "Makro PCB Elektronik Sanayi ve Ticaret Anonim Sirketi",
+    "industry": "Manufacturing, Services",
+    "website": "https://www.makropcb.com.tr/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "makro-pcb-elektronik-sanayi-ve-ticaret-anonim-sirketi--istanbul",
+        "label": "",
+        "address": "Ferhatpasa Mah. Anadolu Cad., 34888",
+        "city": "Istanbul",
+        "country": "Turkey",
+        "lat": 41.00638,
+        "lng": 28.97587
+      }
+    ]
+  },
+  {
     "id": "mathworks",
     "name": "MathWorks",
     "industry": "Engineering and simulation software",
@@ -13650,6 +14432,30 @@
         "country": "Germany",
         "lat": 48.12994,
         "lng": 11.62315
+      }
+    ]
+  },
+  {
+    "id": "maxen-electronics",
+    "name": "Maxen Electronics",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.maxen-electronics.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "maxen-electronics--shenzhen",
+        "label": "",
+        "address": "4040, Fl. 4, No. 2 Building, Cosmo Technopark Fenggang Town Shiyan Town, Bao´an Area, 523697",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
       }
     ]
   },
@@ -13701,6 +14507,87 @@
         "country": "Germany",
         "lat": 52.41263,
         "lng": 9.73271
+      }
+    ]
+  },
+  {
+    "id": "mediatek",
+    "name": "MediaTek",
+    "industry": "Hardware, Components",
+    "website": "https://www.mediatek.com/zh-tw/products/iot/genio-iot",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "mediatek--hsinchu-city",
+        "label": "",
+        "address": "No. 1 Dusing 1st Road, 30078",
+        "city": "Hsinchu City",
+        "country": "Taiwan",
+        "lat": 24.82167,
+        "lng": 121.04359
+      }
+    ]
+  },
+  {
+    "id": "meerecompany",
+    "name": "meerecompany",
+    "industry": "Sensor and Test Modules, Hardware",
+    "website": "https://www.meerecompany.com/en",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "meerecompany--yongin-si",
+        "label": "",
+        "address": "B315, Giheung ICT Valley, 58, Giheu, 16976",
+        "city": "Yongin-Si",
+        "country": "South Korea",
+        "lat": 37.24057,
+        "lng": 127.17856
+      }
+    ]
+  },
+  {
+    "id": "meig-smart-technology",
+    "name": "MeiG Smart Technology",
+    "industry": "Software Development, Components",
+    "website": "https://www.meigsmart.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "rf",
+      "software",
+      "hardware",
+      "test",
+      "security",
+      "networking",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "meig-smart-technology--shenzhen",
+        "label": "",
+        "address": "32/F,Building B,Shenzhen, 518000",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
       }
     ]
   },
@@ -13887,6 +14774,36 @@
     ]
   },
   {
+    "id": "meshtastic-solutions",
+    "name": "Meshtastic Solutions",
+    "industry": "IoT Software, Software Development",
+    "website": "https://meshtastic.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "rf",
+      "software",
+      "hardware",
+      "test",
+      "security",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "meshtastic-solutions--lawton",
+        "label": "",
+        "address": "7111 SW Beta Ave, 73505",
+        "city": "Lawton",
+        "country": "United States",
+        "lat": 34.60728,
+        "lng": -98.48166
+      }
+    ]
+  },
+  {
     "id": "metirionic",
     "name": "Metirionic",
     "industry": "IoT Software, System Development",
@@ -13938,6 +14855,58 @@
         "country": "Germany",
         "lat": 52.13188,
         "lng": 8.15754
+      }
+    ]
+  },
+  {
+    "id": "mi-display-kjc-technology",
+    "name": "Mi Display/KJC Technology",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.an-touch.cn/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "mi-display-kjc-technology--huizhou",
+        "label": "",
+        "address": "6th Floor, Langfeng Industrial Park Building 17, Chenjiang Street, Zhongkai High-Tech Industrial, 516006",
+        "city": "Huizhou",
+        "country": "China",
+        "lat": 23.11252,
+        "lng": 114.4127
+      }
+    ]
+  },
+  {
+    "id": "micro-star-int-l",
+    "name": "Micro-Star INT'L",
+    "industry": "Embedded Computing Modules, Hardware Development",
+    "website": "https://tw.msi.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "hardware",
+      "imaging",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "micro-star-int-l--new-taipei-city",
+        "label": "",
+        "address": "No.69, Lide St., Zhonghe Dist., 235",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
       }
     ]
   },
@@ -14022,6 +14991,32 @@
         "country": "Switzerland",
         "lat": 47.36163,
         "lng": 8.51671
+      }
+    ]
+  },
+  {
+    "id": "microip",
+    "name": "MICROIP",
+    "industry": "Software, System and Application Software",
+    "website": "https://www.micro-ip.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "hardware",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "microip--hsinchu-city",
+        "label": "",
+        "address": "",
+        "city": "Hsinchu City",
+        "country": "Taiwan",
+        "lat": 24.82167,
+        "lng": 121.04359
       }
     ]
   },
@@ -14130,6 +15125,36 @@
     ]
   },
   {
+    "id": "mildex-optical",
+    "name": "Mildex Optical",
+    "industry": "Communications and M2M Modules, Embedded Computing Modules",
+    "website": "https://www.mildex.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "rf",
+      "hardware",
+      "imaging",
+      "networking",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "mildex-optical--taipei",
+        "label": "",
+        "address": "10F-1, No.71, Zhouzi st., 11493",
+        "city": "Taipei",
+        "country": "Taiwan",
+        "lat": 25.03752,
+        "lng": 121.56368
+      }
+    ]
+  },
+  {
     "id": "mindcet",
     "name": "MinDCet",
     "industry": "Rad-hard power and mixed-signal ASIC design, test and screening",
@@ -14154,6 +15179,58 @@
         "country": "Belgium",
         "lat": 50.84515,
         "lng": 4.73603
+      }
+    ]
+  },
+  {
+    "id": "minewsemi",
+    "name": "MinewSemi",
+    "industry": "Manufacturing, Communications and M2M Modules",
+    "website": "https://en.minewsemi.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "rf",
+      "hardware",
+      "networking",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "minewsemi--shenzhen",
+        "label": "",
+        "address": "No.8, Qinglong Road, Longhua District, Shenzhen, China, 518110",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "minmax-technology",
+    "name": "Minmax Technology",
+    "industry": "Energy Supply Modules, Hardware",
+    "website": "https://www.minmaxpower.com/en",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "minmax-technology--tainan",
+        "label": "",
+        "address": "No. 77, Sec. 1, Zhonghua W. Rd., 702",
+        "city": "Tainan",
+        "country": "Taiwan",
+        "lat": 22.99123,
+        "lng": 120.18498
       }
     ]
   },
@@ -14183,6 +15260,111 @@
     ]
   },
   {
+    "id": "mitwell",
+    "name": "Mitwell",
+    "industry": "Embedded Computing Modules, Systems",
+    "website": "https://www.we-link.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "mitwell--new-taipei-city",
+        "label": "",
+        "address": "No.55, Ln. 6, Chenglin Rd., Tucheng Dist., 236",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
+      }
+    ]
+  },
+  {
+    "id": "mobiletek-communication",
+    "name": "Mobiletek Communication",
+    "industry": "Communications and M2M Modules, Hardware",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "mobiletek-communication--china",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "China",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
+    "id": "mobilint",
+    "name": "Mobilint",
+    "industry": "Hardware, Components",
+    "website": "https://www.mobilint.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "mobilint--seoul",
+        "label": "",
+        "address": "3F, 35, Seolleung-Ro 93-Gil Gangnam-Gu, 06151",
+        "city": "Seoul",
+        "country": "South Korea",
+        "lat": 37.56668,
+        "lng": 126.97829
+      }
+    ]
+  },
+  {
+    "id": "modelnova",
+    "name": "ModelNova",
+    "industry": "IoT Software, Software Development",
+    "website": "https://modelnova.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "hardware",
+      "test",
+      "security",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "modelnova--san-ramon",
+        "label": "",
+        "address": "2633 Camino Ramon, 94583",
+        "city": "San Ramon",
+        "country": "United States",
+        "lat": 37.7663,
+        "lng": -121.95818
+      }
+    ]
+  },
+  {
     "id": "modnyco",
     "name": "Modnyco",
     "industry": "Software Development, System Development",
@@ -14206,6 +15388,85 @@
         "country": "United Kingdom",
         "lat": 52.4949,
         "lng": -1.85184
+      }
+    ]
+  },
+  {
+    "id": "mokosmart",
+    "name": "MOKOSMART",
+    "industry": "Hardware Development, Software Development",
+    "website": "https://www.mokosmart.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "software",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "mokosmart--shenzhen",
+        "label": "",
+        "address": "4F, Building 2, Guanghui Technology Park, Mingqing Rd, Longhua, Shenzhen, China, 518100",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "monolithic-power-systems-mps",
+    "name": "Monolithic Power Systems (MPS)",
+    "industry": "Components, Hardware",
+    "website": "https://www.monolithicpower.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog",
+      "power",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "monolithic-power-systems-mps--kirkland",
+        "label": "",
+        "address": "5808 Lake Washington Blvd. NE, 98033",
+        "city": "Kirkland",
+        "country": "United States",
+        "lat": 47.65994,
+        "lng": -122.20544
+      }
+    ]
+  },
+  {
+    "id": "morse-micro",
+    "name": "Morse Micro",
+    "industry": "Communications and M2M Modules, Hardware",
+    "website": "https://www.morsemicro.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "morse-micro--surry-hills",
+        "label": "",
+        "address": "Level 8, 10-14 Waterloo Street, NSW 2010",
+        "city": "Surry Hills",
+        "country": "Australia",
+        "lat": -33.88451,
+        "lng": 151.21003
       }
     ]
   },
@@ -14318,6 +15579,60 @@
         "country": "Germany",
         "lat": 48.14945,
         "lng": 11.521
+      }
+    ]
+  },
+  {
+    "id": "mwt",
+    "name": "MWT",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.mwt.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "mwt--taipei-city",
+        "label": "",
+        "address": "13F., No.27, Shitan Rd., 114",
+        "city": "Taipei City",
+        "country": "Taiwan",
+        "lat": 25.03848,
+        "lng": 121.56201
+      }
+    ]
+  },
+  {
+    "id": "myir-electronics",
+    "name": "MYIR Electronics",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://en.myir.cn/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "security",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "myir-electronics--shenzhen",
+        "label": "",
+        "address": "Room 04, 6th Floor, Building No.2, Fada Road, Yunli Smart Park, Bantian, Longgang District, Shenzhen, Guangdong, China 518129, 518129",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
       }
     ]
   },
