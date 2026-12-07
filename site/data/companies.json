@@ -8574,6 +8574,30 @@
     ]
   },
   {
+    "id": "exa-tech",
+    "name": "EXA TECH",
+    "industry": "Hardware, Components",
+    "website": "https://www.exadevice.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "exa-tech--chengdu",
+        "label": "",
+        "address": "Room 106, Unit 1, Building 6, No. 32, Section 3, JiansheNorth Road, 710076",
+        "city": "Chengdu",
+        "country": "China",
+        "lat": 30.65987,
+        "lng": 104.06332
+      }
+    ]
+  },
+  {
     "id": "exascend-europe",
     "name": "Exascend Europe",
     "industry": "Memory Modules, Hardware",
@@ -8709,6 +8733,53 @@
         "country": "Italy",
         "lat": 45.7892,
         "lng": 9.82446
+      }
+    ]
+  },
+  {
+    "id": "faiot",
+    "name": "FAIOT",
+    "industry": "Systems, Complete Systems for Various Applications",
+    "website": "https://www.faiot.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "faiot--shanghai",
+        "label": "",
+        "address": "10th Floor,Building 1, 200233",
+        "city": "Shanghai",
+        "country": "China",
+        "lat": 31.23127,
+        "lng": 121.47002
+      }
+    ]
+  },
+  {
+    "id": "fannal-electronics",
+    "name": "FANNAL Electronics",
+    "industry": "Sensor and Test Modules, Electronic Displays",
+    "website": "https://www.fannaldisplay.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "fannal-electronics--hangzhou",
+        "label": "",
+        "address": "5F, No.96 Fangxindu Street, Linping, 311100",
+        "city": "Hangzhou",
+        "country": "China",
+        "lat": 30.24896,
+        "lng": 120.20523
       }
     ]
   },
@@ -8850,6 +8921,65 @@
     ]
   },
   {
+    "id": "fibocom-wireless",
+    "name": "Fibocom Wireless",
+    "industry": "Communications and M2M Modules, Modules for Localization",
+    "website": "https://www.fibocom.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "fibocom-wireless--shenzhen",
+        "label": "",
+        "address": "Floor 10~14th, Tower A, Building 6, 518000",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "fidus-systems",
+    "name": "Fidus Systems",
+    "industry": "Manufacturing, Software Development",
+    "website": "https://www.fidus.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "asic",
+      "software",
+      "hardware",
+      "test",
+      "security",
+      "networking",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "fidus-systems--ottawa",
+        "label": "",
+        "address": "555 Legget Drive, K2K2X3",
+        "city": "Ottawa",
+        "country": "Canada",
+        "lat": 45.3491,
+        "lng": -75.91964
+      }
+    ]
+  },
+  {
     "id": "fineline",
     "name": "Fineline",
     "industry": "System Development, Components",
@@ -8875,6 +9005,31 @@
     ]
   },
   {
+    "id": "firefly-technology",
+    "name": "FIREFLY TECHNOLOGY",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "firefly-technology--china",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "China",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
     "id": "fischer-elektronik",
     "name": "Fischer Elektronik",
     "industry": "Electromechanical Components, Hardware",
@@ -8895,6 +9050,56 @@
         "country": "Germany",
         "lat": 51.21004,
         "lng": 7.66135
+      }
+    ]
+  },
+  {
+    "id": "forenex-technology",
+    "name": "FORENEX Technology",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.forenex.com.tw/en",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "forenex-technology--taichung-city",
+        "label": "",
+        "address": "5F-2, No. 212, Sec. 4, 404",
+        "city": "Taichung City",
+        "country": "Taiwan",
+        "lat": 24.15858,
+        "lng": 120.64479
+      }
+    ]
+  },
+  {
+    "id": "forlinx-embedded",
+    "name": "Forlinx Embedded",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.forlinx.net/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "forlinx-embedded--baoding",
+        "label": "",
+        "address": "NO.2699 Xiangyang North Street, 071051",
+        "city": "Baoding",
+        "country": "China",
+        "lat": 38.85797,
+        "lng": 115.4907
       }
     ]
   },
@@ -9187,6 +9392,30 @@
     ]
   },
   {
+    "id": "fuhua-electronic",
+    "name": "Fuhua Electronic",
+    "industry": "Energy Supply Modules, Hardware",
+    "website": "https://www.ue-electronic.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "fuhua-electronic--denver",
+        "label": "",
+        "address": "1312 17th St Unit Num 2955 US, 80202",
+        "city": "Denver",
+        "country": "United States",
+        "lat": 39.73924,
+        "lng": -104.98486
+      }
+    ]
+  },
+  {
     "id": "fushion-germany-business",
     "name": "Fushion Germany Business",
     "industry": "Hardware, Hardware Modules for Secure Embedded Systems",
@@ -9243,6 +9472,31 @@
     ]
   },
   {
+    "id": "future-technology-devices-international-limited-singapore-branch",
+    "name": "FUTURE TECHNOLOGY DEVICES INTERNATIONAL LIMITED SINGAPORE BRANCH",
+    "industry": "Hardware, Components",
+    "website": "https://www.ftdichip.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "future-technology-devices-international-limited-singapore-branch--singapore",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Singapore",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
     "id": "fuzzware",
     "name": "Fuzzware",
     "industry": "Software, Software Development",
@@ -9291,6 +9545,31 @@
         "country": "France",
         "lat": 44.85689,
         "lng": -0.68522
+      }
+    ]
+  },
+  {
+    "id": "ganzhou-dpt-technology",
+    "name": "Ganzhou DPT Technology",
+    "industry": "Embedded Computing Modules, Electronic Displays",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ganzhou-dpt-technology--ganzhou",
+        "label": "",
+        "address": "H1-H2 West Area of Longling Industrial Park, Nankang District",
+        "city": "Ganzhou",
+        "country": "China",
+        "lat": 25.70387,
+        "lng": 115.34822
       }
     ]
   },
@@ -9369,6 +9648,108 @@
     ]
   },
   {
+    "id": "general-silicones",
+    "name": "GENERAL SILICONES",
+    "industry": "Electromechanical Components, Hardware Development",
+    "website": "https://www.generalsilicones.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "general-silicones--hsinchu-city",
+        "label": "",
+        "address": "No.9-1, Lane 52, Nan-Kang St., Hsiang-Shan, 300104",
+        "city": "Hsinchu City",
+        "country": "Taiwan",
+        "lat": 24.82167,
+        "lng": 121.04359
+      }
+    ]
+  },
+  {
+    "id": "geniatech",
+    "name": "Geniatech",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.geniatech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "geniatech--shenzhen",
+        "label": "",
+        "address": "10F, Building 8A, Shenzhen International Innovation Valley, 518000",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "giada",
+    "name": "Giada",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "http://www.giadatech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "giada--guangdong",
+        "label": "",
+        "address": "37F & 38F Holdfound Sky Plaza Office Building, 11008 Beihuan Blvd., 518051",
+        "city": "Guangdong",
+        "country": "China",
+        "lat": 23.13577,
+        "lng": 113.19827
+      }
+    ]
+  },
+  {
+    "id": "giantec-semiconductor",
+    "name": "Giantec Semiconductor",
+    "industry": "Components, Memory Modules",
+    "website": "https://www.giantec-semi.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "giantec-semiconductor--shanghai",
+        "label": "",
+        "address": "Building 10, No.1761, Zhangdong Road, Pudong New Area, Shanghai, 201210",
+        "city": "Shanghai",
+        "country": "China",
+        "lat": 31.23127,
+        "lng": 121.47002
+      }
+    ]
+  },
+  {
     "id": "gigadevice-semiconductor",
     "name": "GigaDevice Semiconductor",
     "industry": "Memory Modules, Hardware",
@@ -9390,6 +9771,32 @@
         "country": "Germany",
         "lat": null,
         "lng": null
+      }
+    ]
+  },
+  {
+    "id": "gigaipc",
+    "name": "GIGAIPC",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "http://www.gigaipc.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "gigaipc--new-taipei-city",
+        "label": "",
+        "address": "B2, No. 207-1, Sec. 3, Beixin Rd., 231",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
       }
     ]
   },
@@ -9493,6 +9900,55 @@
         "country": "United Kingdom",
         "lat": 51.80204,
         "lng": -0.20875
+      }
+    ]
+  },
+  {
+    "id": "global-wisdom-display",
+    "name": "Global Wisdom Display",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.gwdeshop.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "global-wisdom-display--dongguan",
+        "label": "",
+        "address": "Room401, Building 2, No 6, Shangxiawei Industrial Road, Zhutang, Fenggang Town, 523000",
+        "city": "Dongguan",
+        "country": "China",
+        "lat": 23.01836,
+        "lng": 113.74523
+      }
+    ]
+  },
+  {
+    "id": "globalfoundries",
+    "name": "GlobalFoundries",
+    "industry": "Manufacturing, Services",
+    "website": "https://www.globalfoundries.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "globalfoundries--malta",
+        "label": "",
+        "address": "400 Stonebreak Road EXT, 12020",
+        "city": "Malta",
+        "country": "United States",
+        "lat": 42.9669,
+        "lng": -73.75841
       }
     ]
   },
@@ -9607,6 +10063,30 @@
         "country": "Germany",
         "lat": 49.54188,
         "lng": 11.02532
+      }
+    ]
+  },
+  {
+    "id": "goldkey-technology",
+    "name": "Goldkey Technology",
+    "industry": "Memory Modules, Hardware",
+    "website": "https://www.goldkey.com.tw/index_en.php",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "goldkey-technology--zhonghe-dist-new-taipei-city",
+        "label": "",
+        "address": "10 F., No.101, Zhongyuan St., 235",
+        "city": "Zhonghe Dist., New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.04521,
+        "lng": 121.45263
       }
     ]
   },
@@ -9916,6 +10396,129 @@
     ]
   },
   {
+    "id": "gtouch",
+    "name": "GTOUCH",
+    "industry": "Manufacturing, Electronic Displays",
+    "website": "https://www.gtouch.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "gtouch--new-taipei-city",
+        "label": "",
+        "address": "4F., No. 100, Sec. 1, Xintai 5th Rd., Xizhi Dist., 221411",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
+      }
+    ]
+  },
+  {
+    "id": "guangzhou-bvsion-technology-development",
+    "name": "Guangzhou Bvsion Technology Development",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.bvsipc.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "guangzhou-bvsion-technology-development--guangzhou",
+        "label": "",
+        "address": "Room 501, No. 8, Xinshuikeng Section, Shixin Road, Dalong Street, Panyu District, Guangzhou, 511400",
+        "city": "Guangzhou",
+        "country": "China",
+        "lat": 23.12884,
+        "lng": 113.25896
+      }
+    ]
+  },
+  {
+    "id": "guangzhou-dingchang-electronics-tec",
+    "name": "GUANGZHOU DINGCHANG ELECTRONICS TEC",
+    "industry": "Memory Modules, Interface and Peripheral Modules",
+    "website": "https://enpc.gzdcsmt.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "analog",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "guangzhou-dingchang-electronics-tec--guangzhou",
+        "label": "",
+        "address": "301, Building 4, No. 49 Xinshuikeng Section, Shixin Road, Dalong Street Guangzhou Guangdong, 100010",
+        "city": "Guangzhou",
+        "country": "China",
+        "lat": 23.12884,
+        "lng": 113.25896
+      }
+    ]
+  },
+  {
+    "id": "guangzhou-kay-ee-membrane-keyboard-switch",
+    "name": "Guangzhou Kay-EE Membrane Keyboard Switch",
+    "industry": "Electronic Displays, Tools",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "guangzhou-kay-ee-membrane-keyboard-switch--guangzhou",
+        "label": "",
+        "address": "Building E, Electronic (Digital) Base,No.9 of huaxi Road, Fangcun,Liwan District,Guangzhou, P.R.C, 510380",
+        "city": "Guangzhou",
+        "country": "China",
+        "lat": 23.12884,
+        "lng": 113.25896
+      }
+    ]
+  },
+  {
+    "id": "gvt-america",
+    "name": "GVT America",
+    "industry": "Memory Modules, Hardware",
+    "website": "https://www.gvtek.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "gvt-america--denver",
+        "label": "",
+        "address": "1500 N GRANT ST STE R, 80203",
+        "city": "Denver",
+        "country": "United States",
+        "lat": 39.73924,
+        "lng": -104.98486
+      }
+    ]
+  },
+  {
     "id": "gw-instek",
     "name": "GW-Instek",
     "industry": "Hardware, Testing Services",
@@ -9937,6 +10540,32 @@
         "country": "Netherlands",
         "lat": 51.40834,
         "lng": 5.41186
+      }
+    ]
+  },
+  {
+    "id": "h-c-c-international",
+    "name": "H.C.C. INTERNATIONAL",
+    "industry": "Manufacturing, Services",
+    "website": "https://www.china-pcba.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "software",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "h-c-c-international--shenzhen",
+        "label": "",
+        "address": "",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
       }
     ]
   },
@@ -10028,6 +10657,31 @@
     ]
   },
   {
+    "id": "hangzhou-yanzhi-technology",
+    "name": "Hangzhou Yanzhi Technology",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.rt-ics.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "hangzhou-yanzhi-technology--hangzhou",
+        "label": "",
+        "address": "Building 3, 5th Floor No. 2200 Nanchuan Road, Binjiang District, 310052",
+        "city": "Hangzhou",
+        "country": "China",
+        "lat": 30.24896,
+        "lng": 120.20523
+      }
+    ]
+  },
+  {
     "id": "hanza-bmk-group",
     "name": "HANZA BMK Group",
     "industry": "Manufacturing, Software Development",
@@ -10078,6 +10732,57 @@
         "country": "Germany",
         "lat": 52.28147,
         "lng": 8.90887
+      }
+    ]
+  },
+  {
+    "id": "hcb-battery",
+    "name": "HCB Battery",
+    "industry": "Components, Communications and M2M Modules",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "hcb-battery--china",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "China",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
+    "id": "hebei-highlystar-electronics",
+    "name": "Hebei Highlystar Electronics",
+    "industry": "Hardware, Optoelectronic Modules",
+    "website": "https://www.highlystarelec.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "hebei-highlystar-electronics--shijiazhuang-city",
+        "label": "",
+        "address": "No 368 North Xinshi Road, 050051",
+        "city": "Shijiazhuang City",
+        "country": "China",
+        "lat": 35.31058,
+        "lng": 103.85523
       }
     ]
   },
@@ -10252,6 +10957,30 @@
     ]
   },
   {
+    "id": "higgstec",
+    "name": "HIGGSTEC",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.higgstec.com.tw/zh-tw/home",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "higgstec--taoyuan-city",
+        "label": "",
+        "address": "5F-1, No. 146, Wenxing Road, 333",
+        "city": "Taoyuan City",
+        "country": "Taiwan",
+        "lat": 24.993,
+        "lng": 121.301
+      }
+    ]
+  },
+  {
     "id": "hightec-edv-systeme",
     "name": "HighTec EDV-Systeme",
     "industry": "Compilers for embedded systems",
@@ -10299,6 +11028,33 @@
         "country": "Germany",
         "lat": 50.04891,
         "lng": 8.4929
+      }
+    ]
+  },
+  {
+    "id": "himax-technologies",
+    "name": "Himax Technologies",
+    "industry": "Embedded Vision, Components",
+    "website": "https://www.himax.com.tw/products/wiseeye-ai-sensing/wiseeye-solutions/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "himax-technologies--tainan-city",
+        "label": "",
+        "address": "No.26, Zilian Road, Xinshi Dist, 744092",
+        "city": "Tainan City",
+        "country": "Taiwan",
+        "lat": 22.99213,
+        "lng": 120.18525
       }
     ]
   },
@@ -10364,6 +11120,54 @@
     ]
   },
   {
+    "id": "hongkong-eurotech-electronics",
+    "name": "HONGKONG EUROTECH ELECTRONICS",
+    "industry": "Electronic Displays, Hardware",
+    "website": "http://www.eurotech-lcd.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "hongkong-eurotech-electronics--hongkong",
+        "label": "",
+        "address": "No.161, L7, Man Kam To, Sheung Shui, 999077",
+        "city": "HongKong",
+        "country": "Hong Kong",
+        "lat": 22.28183,
+        "lng": 114.15828
+      }
+    ]
+  },
+  {
+    "id": "hony-glass-technology",
+    "name": "Hony Glass Technology",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.honyglass.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "hony-glass-technology--new-taipei-city",
+        "label": "",
+        "address": "No. 141 Dingping Rd., 22401",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
+      }
+    ]
+  },
+  {
     "id": "ht-tech-folientastaturen-entwicklungs-u-vertriebs",
     "name": "HT TECH Folientastaturen Entwicklungs- u. Vertriebs",
     "industry": "Systems, Electronic Displays",
@@ -10384,6 +11188,104 @@
         "country": "Austria",
         "lat": 48.03294,
         "lng": 16.2866
+      }
+    ]
+  },
+  {
+    "id": "htec",
+    "name": "HTEC",
+    "industry": "Software Development, IoT Software",
+    "website": "https://www.htec.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "htec--san-mateo",
+        "label": "",
+        "address": "300 8th Avenue, Suite 200, 94401",
+        "city": "San Mateo",
+        "country": "United States",
+        "lat": 37.4969,
+        "lng": -122.33306
+      }
+    ]
+  },
+  {
+    "id": "hunan-future-electronics-technology",
+    "name": "Hunan Future Electronics Technology",
+    "industry": "Components, Electronic Displays",
+    "website": "https://www.future-displays.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "hunan-future-electronics-technology--yongzhou",
+        "label": "",
+        "address": "Yaofeng Industrial Park, Yaodu Avenue North, Jianghua County, Yongzhou City, Hunan Province, China, 425500",
+        "city": "Yongzhou",
+        "country": "China",
+        "lat": 25.78134,
+        "lng": 111.698
+      }
+    ]
+  },
+  {
+    "id": "hunan-pitech-photoelectric-technology",
+    "name": "HUNAN PITECH PHOTOELECTRIC TECHNOLOGY",
+    "industry": "Components, Electronic Displays",
+    "website": "http://www.szpitech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "hunan-pitech-photoelectric-technology--hengyang",
+        "label": "",
+        "address": "1st and 5th floors, Building A4, Mangrove R&D and Innovation Zone, Hengshan Science City, Group 12, Donghu Village, Yueping Town, Yanfeng District, 421001",
+        "city": "Hengyang",
+        "country": "China",
+        "lat": 26.89713,
+        "lng": 112.56662
+      }
+    ]
+  },
+  {
+    "id": "iadiy",
+    "name": "IADIY",
+    "industry": "Components, Hardware",
+    "website": "https://www.iadiy.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "iadiy--taipei-city",
+        "label": "",
+        "address": "4A09 4F, Taipei World Trade Center No. 5, Section 5, Xinyi Rd, Xinyi Taipei City, Taiwan, 110202",
+        "city": "Taipei City",
+        "country": "Taiwan",
+        "lat": 25.03848,
+        "lng": 121.56201
       }
     ]
   },
@@ -10410,6 +11312,32 @@
         "country": "Germany",
         "lat": 52.45728,
         "lng": 10.55331
+      }
+    ]
+  },
+  {
+    "id": "ibase-technology",
+    "name": "IBASE Technology",
+    "industry": "Embedded Computing Modules, Electronic Displays",
+    "website": "https://www.ibase.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ibase-technology--taipei",
+        "label": "",
+        "address": "Bldg. F, 15F-1, No. 3, Yuan Qu St., Nangang, 11503",
+        "city": "Taipei",
+        "country": "Taiwan",
+        "lat": 25.03752,
+        "lng": 121.56368
       }
     ]
   },
@@ -10462,6 +11390,35 @@
         "country": "Germany",
         "lat": 49.92961,
         "lng": 8.3084
+      }
+    ]
+  },
+  {
+    "id": "icop-technology",
+    "name": "ICOP TECHNOLOGY",
+    "industry": "IoT Software, Embedded Computing Modules",
+    "website": "https://www.icop.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "networking",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "icop-technology--new-taipei-city",
+        "label": "",
+        "address": "No.15, Wugong 5th Rd., 248020",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.06359,
+        "lng": 121.45472
       }
     ]
   },
@@ -10526,6 +11483,33 @@
     ]
   },
   {
+    "id": "iei-integration",
+    "name": "IEI Integration",
+    "industry": "Embedded Computing Modules, Software",
+    "website": "https://www.ieiworld.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "hardware",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "iei-integration--new-taipei-city",
+        "label": "",
+        "address": "No. 29 , ZhongXing Rd. XizhiDist., 221",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
+      }
+    ]
+  },
+  {
     "id": "igalia",
     "name": "Igalia",
     "industry": "Open source software consultancy",
@@ -10572,6 +11556,33 @@
         "country": "Spain",
         "lat": 41.47079,
         "lng": 2.08488
+      }
+    ]
+  },
+  {
+    "id": "ikotek-usa",
+    "name": "Ikotek USA",
+    "industry": "Hardware Development, Testing Services",
+    "website": "https://www.ikotek.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "hardware",
+      "test",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ikotek-usa--san-diego",
+        "label": "",
+        "address": "9920 PACIFIC HEIGHTS BLVD STE 150 #7025 SAN DIEGO, 92121",
+        "city": "San Diego",
+        "country": "United States",
+        "lat": 32.71571,
+        "lng": -117.16383
       }
     ]
   },
@@ -10634,6 +11645,30 @@
         "country": "Netherlands",
         "lat": 51.41346,
         "lng": 5.45633
+      }
+    ]
+  },
+  {
+    "id": "imozne",
+    "name": "iMozne",
+    "industry": "Hardware, Complete Systems for Various Applications",
+    "website": "https://www.imozengroup.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "imozne--new-taipei-city",
+        "label": "",
+        "address": "8F, No.18, Zhongxing S. St., Sanching Dist., 241017",
+        "city": "New Taipei city",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
       }
     ]
   },
@@ -10797,6 +11832,86 @@
     ]
   },
   {
+    "id": "inhand-networks",
+    "name": "InHand Networks",
+    "industry": "Communications and M2M Modules, Embedded Computing Modules",
+    "website": "https://www.inhand.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "inhand-networks--chantilly",
+        "label": "",
+        "address": "3650 Concorde Pkwy, Suite 200, 20151",
+        "city": "Chantilly",
+        "country": "United States",
+        "lat": 38.88522,
+        "lng": -77.44868
+      }
+    ]
+  },
+  {
+    "id": "innoaiot",
+    "name": "INNOAIOT",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.innoaiot.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "innoaiot--shenzhen",
+        "label": "",
+        "address": "5/F, 1st Bld, Xiangxiang Industrial Park, Shiyan Subdistrict, Baoan Dist, Shenzhen, China, 518108",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "innodisk",
+    "name": "Innodisk",
+    "industry": "Communications and M2M Modules, Memory Modules",
+    "website": "https://www.innodisk.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "rf",
+      "software",
+      "hardware",
+      "security",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "innodisk--new-taipei-city",
+        "label": "",
+        "address": "5F., No. 237, Sec. 1, Datong Rd., 221",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
+      }
+    ]
+  },
+  {
     "id": "innoflight",
     "name": "Innoflight",
     "industry": "Flight computers, radios, crypto units",
@@ -10850,6 +11965,62 @@
         "country": "Italy",
         "lat": 42.4077,
         "lng": 12.84965
+      }
+    ]
+  },
+  {
+    "id": "instrumentation-technologies",
+    "name": "Instrumentation Technologies",
+    "industry": "Software Development, Embedded Computing Modules",
+    "website": "https://www.i-tech.si/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "rf",
+      "software",
+      "hardware",
+      "test",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "instrumentation-technologies--solkan",
+        "label": "",
+        "address": "Velika pot 22, 5250",
+        "city": "Solkan",
+        "country": "Slovenia",
+        "lat": 45.96791,
+        "lng": 13.63815
+      }
+    ]
+  },
+  {
+    "id": "integrity-security-services",
+    "name": "INTEGRITY Security Services",
+    "industry": "System and Application Software, Embedded Software for Data Security",
+    "website": "https://www.securedbyintegrity.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "integrity-security-services--ashburn",
+        "label": "",
+        "address": "20130 Lakeview Center Plaza, Suite 415, 20147",
+        "city": "Ashburn",
+        "country": "United States",
+        "lat": 31.70598,
+        "lng": -83.65356
       }
     ]
   },
@@ -11011,6 +12182,31 @@
     ]
   },
   {
+    "id": "iris-optronics",
+    "name": "IRIS Optronics",
+    "industry": "Hardware, Manufacturing",
+    "website": "https://iris-opt.com/en/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "iris-optronics--tainan-city",
+        "label": "",
+        "address": "3F-3, No. 160, Sec. 1, Guiren 13th Rd., Guiren Dist., 711010",
+        "city": "Tainan City",
+        "country": "Taiwan",
+        "lat": 22.99213,
+        "lng": 120.18525
+      }
+    ]
+  },
+  {
     "id": "iris-technology-corporation",
     "name": "Iris Technology Corporation",
     "industry": "Space-grade power and control electronics",
@@ -11032,6 +12228,31 @@
         "country": "USA",
         "lat": 33.68617,
         "lng": -117.83272
+      }
+    ]
+  },
+  {
+    "id": "ironwood-electronics",
+    "name": "Ironwood Electronics",
+    "industry": "Electromechanical Components, Hardware Development",
+    "website": "https://www.ironwoodelectronics.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ironwood-electronics--eagan",
+        "label": "",
+        "address": "1335 Eagandale Court, 55121",
+        "city": "Eagan",
+        "country": "United States",
+        "lat": 44.85179,
+        "lng": -93.1596
       }
     ]
   },
@@ -11135,6 +12356,55 @@
         "country": "Germany",
         "lat": 50.96803,
         "lng": 7.00982
+      }
+    ]
+  },
+  {
+    "id": "ivo-infovision-optoelectronics-kunshan",
+    "name": "IVO InfoVision Optoelectronics (Kunshan)",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.ivo.com.cn/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ivo-infovision-optoelectronics-kunshan--kunshan",
+        "label": "",
+        "address": "No. 1 Longteng Rd., Kunshan City，Jiangsu，China, 215333",
+        "city": "Kunshan",
+        "country": "China",
+        "lat": 31.38693,
+        "lng": 120.97647
+      }
+    ]
+  },
+  {
+    "id": "iwave-global",
+    "name": "iWave Global",
+    "industry": "Embedded Computing Modules, Hardware Development",
+    "website": "https://www.iwave-global.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "iwave-global--ras-al-khaimah",
+        "label": "",
+        "address": "T1-5F-7B, RAKEZ Center, 00000",
+        "city": "Ras Al Khaimah",
+        "country": "United Arab Emirates",
+        "lat": 25.77377,
+        "lng": 55.93823
       }
     ]
   },
