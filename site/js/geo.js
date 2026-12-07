@@ -48,6 +48,7 @@ export async function transitArea({ pin, kinds, minutes, departure, walk }) {
     maxTravelTime: String(minutes),
     transitModes: kinds.flatMap((k) => TRANSIT[k].modes).join(','),
     maxPreTransitTime: String(walk * 60), // seconds on foot to the first stop
+    useRoutedTransfers: 'true', // walk between stops along real streets; without it many changes are missed
   });
   // Transitous identifies browser apps by the Referer, so send the page address, not just the domain
   const res = await fetch(`${config.transitUrl}?${query}`, { referrerPolicy: 'no-referrer-when-downgrade' });
