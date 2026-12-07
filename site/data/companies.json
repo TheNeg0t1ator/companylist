@@ -106,7 +106,7 @@
     "name": "AdaCore",
     "industry": "Tools for high-integrity embedded software",
     "website": "https://www.adacore.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.adacore.com/careers",
     "email": "",
     "phone": "",
     "tags": [
@@ -479,7 +479,7 @@
     "name": "Axelera AI",
     "industry": "AI accelerator chips",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://axelera.ai/careers",
     "email": "",
     "phone": "",
     "tags": [
@@ -496,6 +496,96 @@
         "country": "Netherlands",
         "lat": 51.41001,
         "lng": 5.4546
+      },
+      {
+        "id": "axelera-ai--netherlands",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Netherlands",
+        "lat": null,
+        "lng": null
+      },
+      {
+        "id": "axelera-ai--belgium",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Belgium",
+        "lat": null,
+        "lng": null
+      },
+      {
+        "id": "axelera-ai--estonia",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Estonia",
+        "lat": null,
+        "lng": null
+      },
+      {
+        "id": "axelera-ai--switzerland",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Switzerland",
+        "lat": null,
+        "lng": null
+      },
+      {
+        "id": "axelera-ai--france",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "France",
+        "lat": null,
+        "lng": null
+      },
+      {
+        "id": "axelera-ai--bristol",
+        "label": "",
+        "address": "",
+        "city": "Bristol",
+        "country": "United Kingdom",
+        "lat": 51.44301,
+        "lng": -2.58166
+      },
+      {
+        "id": "axelera-ai--cardiff",
+        "label": "",
+        "address": "",
+        "city": "Cardiff",
+        "country": "United Kingdom",
+        "lat": 51.48165,
+        "lng": -3.17919
+      },
+      {
+        "id": "axelera-ai--london",
+        "label": "",
+        "address": "",
+        "city": "London",
+        "country": "United Kingdom",
+        "lat": 51.50745,
+        "lng": -0.12777
+      },
+      {
+        "id": "axelera-ai--florence",
+        "label": "",
+        "address": "",
+        "city": "Florence",
+        "country": "Italy",
+        "lat": 43.7698,
+        "lng": 11.25564
+      },
+      {
+        "id": "axelera-ai--italy",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Italy",
+        "lat": null,
+        "lng": null
       }
     ]
   },
@@ -529,7 +619,7 @@
     "name": "Beckhoff Automation",
     "industry": "Industrial automation hardware and software",
     "website": "https://www.beckhoff.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.beckhoff.com/en-en/company/job-opportunities/",
     "email": "",
     "phone": "",
     "tags": [
@@ -569,7 +659,7 @@
     "name": "Bosch",
     "industry": "Automotive, industrial and consumer technology",
     "website": "https://www.bosch.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.bosch.com/careers/",
     "email": "",
     "phone": "",
     "tags": [
@@ -654,7 +744,7 @@
     "name": "Brightsight",
     "industry": "Security evaluation lab",
     "website": "https://www.brightsight.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.brightsight.com/careers",
     "email": "",
     "phone": "",
     "tags": [
@@ -832,7 +922,7 @@
     "name": "Cicor Group",
     "industry": "Electronics manufacturing and engineering services",
     "website": "https://www.cicor.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.cicor.com/en/wearecicor/",
     "email": "",
     "phone": "",
     "tags": [
@@ -884,7 +974,7 @@
     "name": "ClickTouch",
     "industry": "Human-machine interfaces and membrane keyboards",
     "website": "https://www.clicktouch.eu/",
-    "careersUrl": "",
+    "careersUrl": "https://clicktouch.eu/en/job/",
     "email": "",
     "phone": "",
     "tags": [
@@ -934,7 +1024,7 @@
     "name": "congatec",
     "industry": "Computer-on-modules",
     "website": "https://www.congatec.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.congatec.com/en/congatec/career/career-at-congatec/",
     "email": "",
     "phone": "",
     "tags": [
@@ -1066,7 +1156,7 @@
     "name": "CSEM",
     "industry": "Research and technology centre for microtechnology",
     "website": "https://www.csem.ch/",
-    "careersUrl": "",
+    "careersUrl": "https://www.csem.ch/en/jobs/",
     "email": "",
     "phone": "",
     "tags": [
@@ -1156,7 +1246,7 @@
     "name": "Dekimo",
     "industry": "Electronics and embedded software design services",
     "website": "https://www.dekimo.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.dekimo.com/jobs/",
     "email": "",
     "phone": "",
     "tags": [
@@ -1175,6 +1265,15 @@
         "country": "Belgium",
         "lat": 51.02716,
         "lng": 3.76899
+      },
+      {
+        "id": "dekimo--eindhoven",
+        "label": "",
+        "address": "",
+        "city": "Eindhoven",
+        "country": "Netherlands",
+        "lat": 51.43926,
+        "lng": 5.47863
       }
     ]
   },
@@ -1212,7 +1311,7 @@
     "name": "Dolphin Semiconductor",
     "industry": "Power management and data conversion IP",
     "website": "https://www.dolphin-semiconductor.com/",
-    "careersUrl": "",
+    "careersUrl": "https://careers.dolphin-semiconductor.com/",
     "email": "",
     "phone": "",
     "tags": [
@@ -1316,7 +1415,7 @@
     "name": "dSPACE",
     "industry": "Simulation and validation tools",
     "website": "https://www.dspace.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.dspace.com/en/pub/home/career.cfm",
     "email": "",
     "phone": "",
     "tags": [
@@ -1342,7 +1441,7 @@
     "name": "e-peas",
     "industry": "Energy harvesting power management ICs",
     "website": "https://www.e-peas.com/",
-    "careersUrl": "",
+    "careersUrl": "https://e-peas.com/careers/",
     "email": "",
     "phone": "",
     "tags": [
@@ -1439,7 +1538,7 @@
     "name": "ED&A",
     "industry": "Embedded electronics design and production",
     "website": "https://www.edna.eu/",
-    "careersUrl": "",
+    "careersUrl": "https://jobs.edna.eu/",
     "email": "",
     "phone": "",
     "tags": [
@@ -1489,7 +1588,7 @@
     "name": "EDGX",
     "industry": "Edge-AI data processing computers for satellites",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://www.edgx.space/join-team",
     "email": "",
     "phone": "",
     "tags": [
@@ -1717,7 +1816,7 @@
     "name": "emlix",
     "industry": "Industrial embedded Linux",
     "website": "https://www.emlix.com/",
-    "careersUrl": "",
+    "careersUrl": "https://emlix.com/de/unternehmen/career/",
     "email": "",
     "phone": "",
     "tags": [
@@ -1743,7 +1842,7 @@
     "name": "Emproof",
     "industry": "Embedded software security",
     "website": "https://www.emproof.com/",
-    "careersUrl": "",
+    "careersUrl": "https://emproof.com/en/careers",
     "email": "",
     "phone": "",
     "tags": [
@@ -1797,7 +1896,7 @@
     "name": "Enclustra",
     "industry": "FPGA modules and design services",
     "website": "https://www.enclustra.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.enclustra.com/en/company/jobs/",
     "email": "",
     "phone": "",
     "tags": [
@@ -1952,7 +2051,7 @@
     "name": "ETAS",
     "industry": "Automotive embedded software",
     "website": "https://www.etas.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.etas.com/en/about-etas/careers-at-etas/careers/overview/",
     "email": "",
     "phone": "",
     "tags": [
@@ -2013,7 +2112,7 @@
     "name": "EVS",
     "industry": "Broadcast video equipment",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://evs.com/company/careers/open-positions",
     "email": "",
     "phone": "",
     "tags": [
@@ -2030,6 +2129,15 @@
         "country": "Belgium",
         "lat": 50.5938,
         "lng": 5.56142
+      },
+      {
+        "id": "evs--liege",
+        "label": "",
+        "address": "",
+        "city": "Liège",
+        "country": "Belgium",
+        "lat": 50.64509,
+        "lng": 5.57361
       }
     ]
   },
@@ -2100,7 +2208,7 @@
     "name": "Ginzinger electronic systems",
     "industry": "Embedded electronics design and manufacturing",
     "website": "https://www.ginzinger.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.ginzinger.com/en/career/",
     "email": "",
     "phone": "",
     "tags": [
@@ -2152,7 +2260,7 @@
     "name": "Granite River Labs Belgium",
     "industry": "Electronics test and compliance lab",
     "website": "https://graniteriverlabs.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.graniteriverlabs.com/en-us/careers",
     "email": "",
     "phone": "",
     "tags": [
@@ -2177,7 +2285,7 @@
     "name": "Grinn",
     "industry": "Embedded product design",
     "website": "https://grinn-global.com/",
-    "careersUrl": "",
+    "careersUrl": "https://grinn-global.com/about/career",
     "email": "",
     "phone": "",
     "tags": [
@@ -2228,7 +2336,7 @@
     "name": "Helbling Technik",
     "industry": "Product development services",
     "website": "https://helbling.ch/",
-    "careersUrl": "",
+    "careersUrl": "https://helbling.ch/en/career/jobs",
     "email": "",
     "phone": "",
     "tags": [
@@ -2270,7 +2378,7 @@
     "name": "hema electronic",
     "industry": "Embedded vision electronics",
     "website": "https://www.hema.de/",
-    "careersUrl": "",
+    "careersUrl": "https://karriere.hema.de/",
     "email": "",
     "phone": "",
     "tags": [
@@ -2345,7 +2453,7 @@
     "name": "Hilscher",
     "industry": "Industrial communication chips and modules",
     "website": "https://www.hilscher.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.hilscher.com/career/job-offers",
     "email": "",
     "phone": "",
     "tags": [
@@ -2371,7 +2479,7 @@
     "name": "IAV",
     "industry": "Automotive engineering services",
     "website": "https://www.iav.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.iav.com/career/",
     "email": "",
     "phone": "",
     "tags": [
@@ -2482,7 +2590,7 @@
     "name": "Igalia",
     "industry": "Open source software consultancy",
     "website": "https://www.igalia.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.igalia.com/jobs/",
     "email": "",
     "phone": "",
     "tags": [
@@ -2660,7 +2768,7 @@
     "name": "Intel",
     "industry": "Processors",
     "website": "https://www.intel.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.intel.com/content/www/us/en/jobs/life-at-intel.html",
     "email": "",
     "phone": "",
     "tags": [
@@ -2739,7 +2847,7 @@
     "name": "intoPIX",
     "industry": "Image-compression IP cores for FPGA and ASIC",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://www.intopix.com/jobs",
     "email": "",
     "phone": "",
     "tags": [
@@ -2791,7 +2899,7 @@
     "name": "ISISPACE",
     "industry": "Satellite platforms and products",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://careers.isispace.nl/",
     "email": "",
     "phone": "",
     "tags": [
@@ -2956,7 +3064,7 @@
     "name": "Kontron",
     "industry": "Embedded boards and systems",
     "website": "https://www.kontron.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.kontron.com/en/group/careers",
     "email": "",
     "phone": "",
     "tags": [
@@ -3009,7 +3117,7 @@
     "name": "Kvaser",
     "industry": "CAN bus interfaces",
     "website": "https://kvaser.com/",
-    "careersUrl": "",
+    "careersUrl": "https://career.kvaser.com/",
     "email": "",
     "phone": "",
     "tags": [
@@ -3035,7 +3143,7 @@
     "name": "Lattice Semiconductor",
     "industry": "Low-power FPGAs",
     "website": "https://www.latticesemi.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.latticesemi.com/careers",
     "email": "",
     "phone": "",
     "tags": [
@@ -3059,7 +3167,7 @@
     "name": "Lauterbach",
     "industry": "Debug and trace tools",
     "website": "https://www.lauterbach.com/",
-    "careersUrl": "",
+    "careersUrl": "https://career.lauterbach.com/",
     "email": "",
     "phone": "",
     "tags": [
@@ -3266,7 +3374,7 @@
     "name": "Menta",
     "industry": "Embedded FPGA IP",
     "website": "https://www.menta-efpga.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.menta-efpga.com/efpga-careers/",
     "email": "",
     "phone": "",
     "tags": [
@@ -3342,7 +3450,7 @@
     "name": "MicroSys Electronics",
     "industry": "Embedded modules and boards",
     "website": "https://www.microsys.de/",
-    "careersUrl": "",
+    "careersUrl": "https://microsys.de/career/",
     "email": "",
     "phone": "",
     "tags": [
@@ -3394,7 +3502,7 @@
     "name": "MinDCet",
     "industry": "Rad-hard power and mixed-signal ASIC design, test and screening",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://www.mindcet.com/careers",
     "email": "",
     "phone": "",
     "tags": [
@@ -3713,7 +3821,7 @@
     "name": "NXP Semiconductors",
     "industry": "Semiconductors",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://www.nxp.com/company/about-nxp/careers:CAREERS",
     "email": "",
     "phone": "",
     "tags": [
@@ -3765,7 +3873,7 @@
     "name": "onsemi",
     "industry": "Power and sensing semiconductors",
     "website": "https://www.onsemi.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.onsemi.com/careers/professionals/career-opportunities",
     "email": "",
     "phone": "",
     "tags": [
@@ -3844,7 +3952,7 @@
     "name": "Pengutronix",
     "industry": "Embedded Linux consulting",
     "website": "https://pengutronix.de/",
-    "careersUrl": "",
+    "careersUrl": "https://pengutronix.de/de/jobs.html",
     "email": "",
     "phone": "",
     "tags": [
@@ -3895,7 +4003,7 @@
     "name": "Phytec",
     "industry": "System-on-modules and embedded products",
     "website": "https://www.phytec.de/",
-    "careersUrl": "",
+    "careersUrl": "https://www.phytec.de/unternehmen/karriere/",
     "email": "",
     "phone": "",
     "tags": [
@@ -3920,7 +4028,7 @@
     "name": "Pico Technology",
     "industry": "PC oscilloscopes and test instruments",
     "website": "https://www.picotech.com/",
-    "careersUrl": "",
+    "careersUrl": "https://careers.picotech.com/",
     "email": "",
     "phone": "",
     "tags": [
@@ -4049,7 +4157,7 @@
     "name": "Prophesee",
     "industry": "Event-based vision sensors",
     "website": "https://www.prophesee.ai/",
-    "careersUrl": "",
+    "careersUrl": "https://careers.prophesee.ai/",
     "email": "",
     "phone": "",
     "tags": [
@@ -4074,7 +4182,7 @@
     "name": "Psicontrol",
     "industry": "Electronic controls design and manufacturing",
     "website": "https://www.psicontrol.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.psicontrol.com/en/working-psicontrol",
     "email": "",
     "phone": "",
     "tags": [
@@ -4142,6 +4250,42 @@
         "country": "Belgium",
         "lat": 51.1951,
         "lng": 4.31949
+      },
+      {
+        "id": "qinetiq-space--malvern",
+        "label": "",
+        "address": "",
+        "city": "Malvern",
+        "country": "United Kingdom",
+        "lat": 52.11596,
+        "lng": -2.3259
+      },
+      {
+        "id": "qinetiq-space--amesbury",
+        "label": "",
+        "address": "",
+        "city": "Amesbury",
+        "country": "United Kingdom",
+        "lat": 51.17069,
+        "lng": -1.77061
+      },
+      {
+        "id": "qinetiq-space--london",
+        "label": "",
+        "address": "",
+        "city": "London",
+        "country": "United Kingdom",
+        "lat": 51.50745,
+        "lng": -0.12777
+      },
+      {
+        "id": "qinetiq-space--farnborough",
+        "label": "",
+        "address": "",
+        "city": "Farnborough",
+        "country": "United Kingdom",
+        "lat": 51.29187,
+        "lng": -0.75398
       }
     ]
   },
@@ -4176,7 +4320,7 @@
     "name": "Qt Group",
     "industry": "Software development framework and tools",
     "website": "https://www.qt.io/",
-    "careersUrl": "",
+    "careersUrl": "https://www.qt.io/careers",
     "email": "",
     "phone": "",
     "tags": [
@@ -4228,7 +4372,7 @@
     "name": "Qualinx",
     "industry": "Low-power GNSS and IoT chips",
     "website": "https://qualinx.io/",
-    "careersUrl": "",
+    "careersUrl": "https://www.qualinx.io/careers/jobs",
     "email": "",
     "phone": "",
     "tags": [
@@ -4526,7 +4670,7 @@
     "name": "SEALSQ & IC'Alps",
     "industry": "Secure microcontrollers and ASIC design",
     "website": "https://www.sealsq.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.sealsq.com/about/careers/job-offers",
     "email": "",
     "phone": "",
     "tags": [
@@ -4576,7 +4720,7 @@
     "name": "SEGGER",
     "industry": "Embedded development tools and software",
     "website": "https://www.segger.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.segger.com/about-us/job-offers/",
     "email": "",
     "phone": "",
     "tags": [
@@ -4668,7 +4812,7 @@
     "name": "Sequans Communications",
     "industry": "Cellular IoT chips and RF transceivers",
     "website": "https://sequans.com/",
-    "careersUrl": "",
+    "careersUrl": "https://sequans.com/careers/",
     "email": "",
     "phone": "",
     "tags": [
@@ -4721,7 +4865,7 @@
     "name": "Siemens",
     "industry": "Industrial technology and design software",
     "website": "https://www.siemens.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.siemens.com/en-gb/company/jobs/",
     "email": "",
     "phone": "",
     "tags": [
@@ -4747,7 +4891,7 @@
     "name": "Silicon Austria Labs",
     "industry": "Research centre for electronic systems",
     "website": "https://www.silicon-austria-labs.com/",
-    "careersUrl": "",
+    "careersUrl": "https://career.silicon-austria-labs.com/",
     "email": "",
     "phone": "",
     "tags": [
@@ -4766,6 +4910,15 @@
         "country": "Austria",
         "lat": 47.05875,
         "lng": 15.45776
+      },
+      {
+        "id": "silicon-austria-labs--linz",
+        "label": "",
+        "address": "",
+        "city": "Linz",
+        "country": "Austria",
+        "lat": 48.30591,
+        "lng": 14.2862
       }
     ]
   },
@@ -4800,7 +4953,7 @@
     "name": "Simera Sense",
     "industry": "Optical payloads and on-board image processing",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://simera-sense.com/careers/",
     "email": "",
     "phone": "",
     "tags": [
@@ -4827,7 +4980,7 @@
     "name": "Sioux",
     "industry": "Embedded / high-tech engineering",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://vacancy.sioux.eu/",
     "email": "",
     "phone": "",
     "tags": [
@@ -4844,6 +4997,42 @@
         "country": "Netherlands",
         "lat": 51.48751,
         "lng": 5.48935
+      },
+      {
+        "id": "sioux--enschede",
+        "label": "",
+        "address": "",
+        "city": "Enschede",
+        "country": "Netherlands",
+        "lat": 52.22336,
+        "lng": 6.8706
+      },
+      {
+        "id": "sioux--arnhem",
+        "label": "",
+        "address": "",
+        "city": "Arnhem",
+        "country": "Netherlands",
+        "lat": 51.98426,
+        "lng": 5.91086
+      },
+      {
+        "id": "sioux--apeldoorn",
+        "label": "",
+        "address": "",
+        "city": "Apeldoorn",
+        "country": "Netherlands",
+        "lat": 52.17957,
+        "lng": 5.93008
+      },
+      {
+        "id": "sioux--erlangen",
+        "label": "",
+        "address": "",
+        "city": "Erlangen",
+        "country": "Germany",
+        "lat": 49.58916,
+        "lng": 10.98121
       }
     ]
   },
@@ -4892,7 +5081,7 @@
     "name": "Sofics",
     "industry": "Chip IP (I/O and ESD)",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://sofics.com/careers/",
     "email": "",
     "phone": "",
     "tags": [
@@ -4944,7 +5133,7 @@
     "name": "Solectrix",
     "industry": "Embedded systems design house",
     "website": "https://solectrix.de/en/",
-    "careersUrl": "",
+    "careersUrl": "https://solectrix.de/en/career/",
     "email": "",
     "phone": "",
     "tags": [
@@ -5100,7 +5289,7 @@
     "name": "Spacebel",
     "industry": "Space software, including on-board flight software",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://career.spacebel.com/en/index.aspx",
     "email": "",
     "phone": "",
     "tags": [
@@ -5127,7 +5316,7 @@
     "name": "Spectricity",
     "industry": "Spectral image sensors",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://spectricity.com/about-us/careers/",
     "email": "",
     "phone": "",
     "tags": [
@@ -5307,7 +5496,7 @@
     "name": "Synopsys",
     "industry": "Chip design and simulation software",
     "website": "https://www.synopsys.com/",
-    "careersUrl": "",
+    "careersUrl": "https://careers.synopsys.com/",
     "email": "",
     "phone": "",
     "tags": [
@@ -5325,6 +5514,24 @@
         "country": "Germany",
         "lat": 49.86855,
         "lng": 8.63992
+      },
+      {
+        "id": "synopsys--munich",
+        "label": "",
+        "address": "",
+        "city": "Munich",
+        "country": "Germany",
+        "lat": 48.13711,
+        "lng": 11.57538
+      },
+      {
+        "id": "synopsys--vienna",
+        "label": "",
+        "address": "",
+        "city": "Vienna",
+        "country": "Austria",
+        "lat": 48.20835,
+        "lng": 16.3725
       }
     ]
   },
@@ -5333,7 +5540,7 @@
     "name": "SYS TEC electronic",
     "industry": "Embedded control electronics",
     "website": "https://www.systec-electronic.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.systec-electronic.com/unternehmen/karriere",
     "email": "",
     "phone": "",
     "tags": [
@@ -5384,7 +5591,7 @@
     "name": "TE Connectivity",
     "industry": "Connectors, sensors and antennas",
     "website": "https://www.te.com/",
-    "careersUrl": "",
+    "careersUrl": "https://careers.te.com/",
     "email": "",
     "phone": "",
     "tags": [
@@ -5410,7 +5617,7 @@
     "name": "Technolution",
     "industry": "Electronics and embedded-systems development partner, hardware plus software",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://www.technolution.com/career/",
     "email": "",
     "phone": "",
     "tags": [
@@ -5729,7 +5936,7 @@
     "name": "The Antenna Company",
     "industry": "Antenna solutions",
     "website": "https://antennacompany.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.antennacompany.com/about/careers/",
     "email": "",
     "phone": "",
     "tags": [
@@ -5780,7 +5987,7 @@
     "name": "TQ-Systems",
     "industry": "Embedded modules and electronics services",
     "website": "https://www.tq-group.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.tq-group.com/de/unternehmen/karriere/stellenangebote/",
     "email": "",
     "phone": "",
     "tags": [
@@ -5798,6 +6005,15 @@
         "country": "Germany",
         "lat": 48.05956,
         "lng": 11.23802
+      },
+      {
+        "id": "tq-systems--durach",
+        "label": "",
+        "address": "",
+        "city": "Durach",
+        "country": "Germany",
+        "lat": 47.69649,
+        "lng": 10.36655
       }
     ]
   },
@@ -5806,7 +6022,7 @@
     "name": "Trenz Electronic",
     "industry": "FPGA and SoC modules",
     "website": "https://www.trenz-electronic.de/",
-    "careersUrl": "",
+    "careersUrl": "https://www.trenz-electronic.de/Unternehmen/Karriere/",
     "email": "",
     "phone": "",
     "tags": [
@@ -5832,7 +6048,7 @@
     "name": "TUSK IC",
     "industry": "RF and mm-wave integrated circuit design",
     "website": "",
-    "careersUrl": "",
+    "careersUrl": "https://tusk-ic.com/careers/",
     "email": "",
     "phone": "",
     "tags": [
@@ -6025,7 +6241,7 @@
     "name": "Vision Components",
     "industry": "Embedded vision cameras",
     "website": "https://www.vision-components.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.vision-components.com/jobs/",
     "email": "",
     "phone": "",
     "tags": [
@@ -6076,7 +6292,7 @@
     "name": "Wind River",
     "industry": "Embedded operating systems",
     "website": "https://www.windriver.com/",
-    "careersUrl": "",
+    "careersUrl": "https://www.windriver.com/company/careers",
     "email": "",
     "phone": "",
     "tags": [

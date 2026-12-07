@@ -1052,5 +1052,2323 @@
     "details": "",
     "addedOn": "",
     "checkedOn": ""
+  },
+  {
+    "id": "aerospacelab--rf-and-emc-integration-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "RF and EMC Integration Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/rf-and-emc-integration-engineer-504",
+    "tags": [
+      "rf",
+      "test",
+      "hardware"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--satellite-software-architect",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Satellite Software Architect",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/satellite-software-architect-460",
+    "tags": [
+      "software",
+      "space"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--payload-calibration-validation-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Payload Calibration & Validation Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/payload-calibration-validation-engineer-502",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--pcb-technology-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "PCB Technology Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/pcb-technology-engineer-464",
+    "tags": [
+      "pcb",
+      "hardware"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--satellite-verification-validation-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Satellite Verification & Validation Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/satellite-verification-validation-engineer-368",
+    "tags": [
+      "test",
+      "space"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--satellite-verification-validation-engineer-mission-leading-t",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Satellite Verification & Validation Engineer - Mission Leading & Test Scripting",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/satellite-verification-validation-engineer-mission-leading-test-scripting-428",
+    "tags": [
+      "test",
+      "space"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--satellite-verification-validation-engineer-mission-leading-t-2",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Satellite Verification & Validation Engineer - Mission Leading & Test Specifications",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/satellite-verification-validation-engineer-mission-leading-test-specifications-429",
+    "tags": [
+      "test",
+      "space"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--satellite-verification-validation-engineer-subsystems-testin",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Satellite Verification & Validation Engineer - Subsystems Testing",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/satellite-verification-validation-engineer-subsystems-testing-455",
+    "tags": [
+      "test",
+      "space"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--5g-ntn-ran-software-architect",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "5G NTN RAN Software Architect",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/5g-ntn-ran-software-architect-406",
+    "tags": [
+      "software",
+      "rf"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--rf-systems-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "RF Systems Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/rf-systems-engineer-385",
+    "tags": [
+      "rf",
+      "systems"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--sdr-dsp-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "SDR/DSP Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/sdr-dsp-engineer-384",
+    "tags": [
+      "dsp"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--telecommunication-systems-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [],
+    "title": "Telecommunication Systems Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/telecommunication-systems-engineer-386",
+    "tags": [
+      "systems"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--space-opto-mechatronics-test-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Space Opto-Mechatronics Test Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/space-opto-mechatronics-test-engineer-282",
+    "tags": [
+      "test",
+      "space"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--antenna-systems-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Antenna Systems Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/antenna-systems-engineer-403",
+    "tags": [
+      "rf",
+      "systems"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--junior-software-engineer-5g-ntn-ran-l2-l3",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Junior Software Engineer – 5G NTN RAN (L2/L3)",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/junior-software-engineer-5g-ntn-ran-l2-l3-400",
+    "tags": [
+      "software",
+      "rf"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--network-software-engineer-space-segment",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Network Software Engineer (Space Segment)",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/network-software-engineer-space-segment-503",
+    "tags": [
+      "software",
+      "space"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "aerospacelab--senior-software-engineer-5g-ntn-ran-l2-l3",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--charleroi"
+    ],
+    "title": "Senior Software Engineer – 5G NTN RAN (L2/L3)",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.ectro.space/careers/senior-software-engineer-5g-ntn-ran-l2-l3-399",
+    "tags": [
+      "software",
+      "rf"
+    ],
+    "description": "Advertised in Charleroi, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "axelera-ai--director-hardware-engineering-ai-infrastructure-systems",
+    "companyId": "axelera-ai",
+    "locationIds": [
+      "axelera-ai--netherlands",
+      "axelera-ai--belgium",
+      "axelera-ai--eindhoven",
+      "axelera-ai--estonia",
+      "axelera-ai--switzerland",
+      "axelera-ai--france"
+    ],
+    "title": "Director - Hardware Engineering, AI Infrastructure Systems",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://jobs.ashbyhq.com/axelera/0122a0ab-3f54-4ade-a21f-4e30425e1aa2",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Netherlands; Belgium; Eindhoven, Netherlands; Estonia; Switzerland; France. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "axelera-ai--senior-test-engineer",
+    "companyId": "axelera-ai",
+    "locationIds": [
+      "axelera-ai--bristol",
+      "axelera-ai--cardiff",
+      "axelera-ai--london"
+    ],
+    "title": "Senior Test Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://jobs.ashbyhq.com/axelera/c95abee9-4fdc-4d07-8b63-8e379c634032",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Bristol, United Kingdom; Cardiff, United Kingdom; London, United Kingdom. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "axelera-ai--hardware-lab-engineer-internship",
+    "companyId": "axelera-ai",
+    "locationIds": [
+      "axelera-ai--florence"
+    ],
+    "title": "Hardware Lab Engineer - Internship",
+    "type": "vacancy",
+    "level": "internship",
+    "status": "open",
+    "url": "https://jobs.ashbyhq.com/axelera/cac5f1c7-2eb7-4bfe-b67f-dfc23dc59c16",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Florence, Italy. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "axelera-ai--senior-electrical-engineer-ai-accelerator-boards",
+    "companyId": "axelera-ai",
+    "locationIds": [
+      "axelera-ai--florence",
+      "axelera-ai--italy"
+    ],
+    "title": "Senior Electrical Engineer - AI Accelerator Boards",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://jobs.ashbyhq.com/axelera/bfe152b3-9086-4e39-b229-e04d0fadad7c",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Florence, Italy; Italy. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "barco--digital-hardware-engineer",
+    "companyId": "barco",
+    "locationIds": [
+      "barco--kortrijk"
+    ],
+    "title": "Digital Hardware Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://jobs.barco.com/job/Kortrijk-Digital-Hardware-Engineer/1424763833/",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Kortrijk, Belgium. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "csem--rf-ic-design-engineer",
+    "companyId": "csem",
+    "locationIds": [],
+    "title": "RF IC Design Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.csem.ch/en/jobs/198217",
+    "tags": [
+      "asic",
+      "rf"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "csem--digital-radio-ic-design-engineer",
+    "companyId": "csem",
+    "locationIds": [],
+    "title": "Digital Radio IC Design Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.csem.ch/en/jobs/169830",
+    "tags": [
+      "asic"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "csem--senior-rf-ic-design-engineer",
+    "companyId": "csem",
+    "locationIds": [],
+    "title": "Senior RF IC Design Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.csem.ch/en/jobs/198807",
+    "tags": [
+      "asic",
+      "rf"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "csem--senior-ic-layout-engineer",
+    "companyId": "csem",
+    "locationIds": [],
+    "title": "Senior IC Layout Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.csem.ch/en/jobs/186062",
+    "tags": [
+      "asic",
+      "pcb",
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "dekimo--hardware-developer-essen",
+    "companyId": "dekimo",
+    "locationIds": [],
+    "title": "Hardware developer – Essen",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.dekimo.com/jobs/development/essen/hardware-developer-essen/",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "dekimo--prototype-production-test-engineer-gent",
+    "companyId": "dekimo",
+    "locationIds": [
+      "dekimo--ghent"
+    ],
+    "title": "Prototype Production & Test Engineer – Gent",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.dekimo.com/jobs/development/gent/prototype-production-engineer-gent/",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Ghent, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "dekimo--embedded-software-engineer-eindhoven",
+    "companyId": "dekimo",
+    "locationIds": [
+      "dekimo--eindhoven"
+    ],
+    "title": "Embedded Software Engineer – Eindhoven",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.dekimo.com/jobs/consultancy/experts-eindhoven/embedded-software-engineer-2/",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "dolphin-semiconductor--verification-engineer",
+    "companyId": "dolphin-semiconductor",
+    "locationIds": [
+      "dolphin-semiconductor--meylan"
+    ],
+    "title": "Verification Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.dolphin-semiconductor.com/jobs/8367565-verification-engineer-w-m",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Meylan, France. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "dolphin-semiconductor--digital-design-engineer",
+    "companyId": "dolphin-semiconductor",
+    "locationIds": [
+      "dolphin-semiconductor--meylan"
+    ],
+    "title": "Digital Design Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.dolphin-semiconductor.com/jobs/2854265-digital-design-engineer-w-m",
+    "tags": [
+      "asic"
+    ],
+    "description": "Advertised in Meylan, France. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "dream-chip--soc-functional-safety-architect",
+    "companyId": "dream-chip",
+    "locationIds": [],
+    "title": "SoC Functional Safety Architect",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.dreamchip.de/job-pages/soc-functional-safety-architect",
+    "tags": [
+      "asic"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "dream-chip--soc-architect",
+    "companyId": "dream-chip",
+    "locationIds": [],
+    "title": "SOC Architect",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.dreamchip.de/job-pages/soc-architect",
+    "tags": [
+      "asic"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "e-peas--field-application-engineer",
+    "companyId": "e-peas",
+    "locationIds": [],
+    "title": "Field Application Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://e-peas.com/jobs/field-application-engineer/",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ed-a--hardware-design-engineer",
+    "companyId": "ed-a",
+    "locationIds": [
+      "ed-a--kalmthout"
+    ],
+    "title": "Hardware Design Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://jobs.edna.eu/nl/vacature/104/hardware-design-engineer",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Kalmthout, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ensilica--test-development-engineer",
+    "companyId": "ensilica",
+    "locationIds": [
+      "ensilica--abingdon"
+    ],
+    "title": "Test Development Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://ensilica.bamboohr.com/careers/223",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Abingdon, United Kingdom. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "evs--fpga-design-engineer",
+    "companyId": "evs",
+    "locationIds": [
+      "evs--liege"
+    ],
+    "title": "FPGA Design Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://evs.com/company/careers/open-positions/fpga-design-engineer-1244-enus",
+    "tags": [
+      "fpga"
+    ],
+    "description": "Advertised in Liège, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ginzinger-electronic-systems--hardware-entwicklung",
+    "companyId": "ginzinger-electronic-systems",
+    "locationIds": [],
+    "title": "Hardware-Entwicklung",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.ginzinger.com/de/karriere/hardware-entwicklung-m/w/d/",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "grinn--hardware-design-engineer",
+    "companyId": "grinn",
+    "locationIds": [],
+    "title": "Hardware Design Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://grinn-global.com/about/career/hardware-design-engineer-2",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "helbling-technik--embedded-hardware-lifecycle-engineer-consumer-electronics",
+    "companyId": "helbling-technik",
+    "locationIds": [],
+    "title": "Embedded Hardware Lifecycle Engineer / Consumer Electronics",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://helbling.ch/en/career/jobs/1265-embedded-hardware-lifecycle-engineer",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "helbling-technik--junior-embedded-software-engineer",
+    "companyId": "helbling-technik",
+    "locationIds": [],
+    "title": "Junior Embedded Software Engineer",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "open",
+    "url": "https://helbling.ch/en/career/jobs/1206-junior-embedded-software-engineer",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "helbling-technik--labortechnikerin-labortechniker-fur-hardware-unterhaltungsel",
+    "companyId": "helbling-technik",
+    "locationIds": [],
+    "title": "Labortechnikerin / Labortechniker für Hardware – Unterhaltungselektronik",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://helbling.ch/en/career/jobs/labortechnikerin-labortechniker",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "helbling-technik--electronics-engineer-r-d-industrielle-gerate",
+    "companyId": "helbling-technik",
+    "locationIds": [],
+    "title": "Electronics Engineer (R&D) – Industrielle Geräte",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://helbling.ch/en/career/jobs/1254-electronics-engineer-r-d",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "helbling-technik--systems-engineer-mit-embedded-elektronik-hardware-oder-mecha",
+    "companyId": "helbling-technik",
+    "locationIds": [],
+    "title": "Systems Engineer mit Embedded Elektronik-Hardware oder Mechatronik Hintergrund",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://helbling.ch/en/career/jobs/1207-systems-engineer",
+    "tags": [
+      "embedded",
+      "hardware",
+      "systems"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "hema-electronic--softwareentwickler-embedded-vision-fpga",
+    "companyId": "hema-electronic",
+    "locationIds": [],
+    "title": "Softwareentwickler Embedded Vision & FPGA",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://karriere.hema.de/jobs/stellenanzeige/id/2229",
+    "tags": [
+      "embedded",
+      "fpga",
+      "software",
+      "imaging"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "hilscher--hardware-developer",
+    "companyId": "hilscher",
+    "locationIds": [],
+    "title": "Hardware Developer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.hilscher.com/career/hardware-developer-m/f/d",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "icsense--asic-test-team-lead",
+    "companyId": "icsense",
+    "locationIds": [],
+    "title": "ASIC Test Team Lead",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.icsense.com/careers/asic-test-team-lead/",
+    "tags": [
+      "asic",
+      "test"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "igalia--kernel-developer",
+    "companyId": "igalia",
+    "locationIds": [],
+    "title": "Kernel Developer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.igalia.com/jobs/kernel_developer",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "isispace--rf-engineer-senior",
+    "companyId": "isispace",
+    "locationIds": [
+      "isispace--delft"
+    ],
+    "title": "RF Engineer - Senior",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.isispace.nl/o/rf-engineer-senior",
+    "tags": [
+      "rf"
+    ],
+    "description": "Advertised in Delft, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "menta--sta-software-engineer",
+    "companyId": "menta",
+    "locationIds": [],
+    "title": "STA Software Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.menta-efpga.com/job-offer/sta-software-engineer/",
+    "tags": [
+      "asic",
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "menta--eda-software-engineer",
+    "companyId": "menta",
+    "locationIds": [],
+    "title": "EDA Software Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.menta-efpga.com/job-offer/eda-software-engineer/",
+    "tags": [
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "menta--senior-hardware-verification-engineer",
+    "companyId": "menta",
+    "locationIds": [],
+    "title": "Senior Hardware & Verification Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.menta-efpga.com/job-offer/jobs-hardware-verification-engineer-efpga/",
+    "tags": [
+      "test",
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "microsys-electronics--embedded-software-developer-system-on-modules",
+    "companyId": "microsys-electronics",
+    "locationIds": [],
+    "title": "Embedded Software Developer – System on Modules",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://microsys.de/job/embedded-software-developer-m-f-d-system-on-modules/",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "pengutronix--bsp-integration",
+    "companyId": "pengutronix",
+    "locationIds": [],
+    "title": "BSP Integration",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://pengutronix.de/de/jobs/bsp_integrator.html",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "phytec--elektroniker-in-testautomatisierung-embedded-linux",
+    "companyId": "phytec",
+    "locationIds": [],
+    "title": "Elektroniker*in Testautomatisierung – Embedded Linux",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.phytec.de/unternehmen/karriere/fachinformatikerin-testautomatisierung-embedded-linux/",
+    "tags": [
+      "embedded",
+      "hardware",
+      "test"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "phytec--senior-embedded-linux-entwickler-in",
+    "companyId": "phytec",
+    "locationIds": [],
+    "title": "Senior Embedded Linux-Entwickler*in",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.phytec.de/unternehmen/karriere/senior-embedded-linux-entwickler-m/w/d/",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--imaging-system-architect",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Imaging System Architect",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/system-architect",
+    "tags": [
+      "systems",
+      "imaging"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--digital-electronics-engineer-precision-solutions",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Digital Electronics Engineer - Precision Solutions",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/digital-electronics-engineer-precision-solutions",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--digital-electronics-engineer",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Digital Electronics Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/digital-electronics-engineer",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--production-test-engineer",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Production Test Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/production-test-engineer",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--system-architect-power-conversion",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "System Architect Power Conversion",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/system-architect-power-conversion",
+    "tags": [
+      "systems"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--embedded-software-engineer-precision-solutions",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Embedded Software Engineer Precision Solutions",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/embedded-software-engineer-precision-solutions",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--system-engineer-compliance-safety",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "System Engineer – Compliance & Safety",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/system-engineer-compliance-safety",
+    "tags": [
+      "systems"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--system-engineer",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "System Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/system-engineer",
+    "tags": [
+      "systems"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--system-architect-embedded-computing",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "System Architect - Embedded Computing",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/system-architect-embedded-computing-systems",
+    "tags": [
+      "embedded",
+      "systems"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--electronics-engineer-precision-solutions",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Electronics Engineer - Precision Solutions",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/electronics-engineer-precision-solutions",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--embedded-software-engineer-production-engineering",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Embedded Software Engineer - Production Engineering",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/embedded-software-engineer-production-engineering",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--electronics-engineer-analog-design",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Electronics Engineer analog design",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/nl/vacatures/electronics-engineer-analog-design",
+    "tags": [
+      "analog",
+      "hardware"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--power-electronics-engineer",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Power Electronics Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/nl/vacatures/electrical-engineer-power-conversion",
+    "tags": [
+      "power",
+      "hardware"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--production-test-automation-engineer",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Production Test Automation Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/nl/vacatures/production-test-automation-engineer",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--senior-electronics-engineer-power-conversion",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Senior Electronics Engineer Power Conversion",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/nl/vacatures/senior-electronics-engineer-power-conversion",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prodrive-technologies--system-architect-mechatronics",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "System Architect Mechatronics",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/nl/vacatures/system-architect-advanced-cameras",
+    "tags": [
+      "systems"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prophesee--embedded-system-engineer",
+    "companyId": "prophesee",
+    "locationIds": [
+      "prophesee--paris"
+    ],
+    "title": "Embedded System Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prophesee.ai/jobs/8813275-embedded-system-engineer",
+    "tags": [
+      "embedded",
+      "systems"
+    ],
+    "description": "Advertised in Paris, France. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prophesee--hardware-engineer",
+    "companyId": "prophesee",
+    "locationIds": [
+      "prophesee--paris"
+    ],
+    "title": "Hardware Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prophesee.ai/jobs/8695898-hardware-engineer",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Paris, France. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prophesee--application-engineer",
+    "companyId": "prophesee",
+    "locationIds": [
+      "prophesee--paris"
+    ],
+    "title": "Application Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prophesee.ai/jobs/8692822-application-engineer",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Paris, France. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prophesee--digital-ic-verification-engineer",
+    "companyId": "prophesee",
+    "locationIds": [
+      "prophesee--paris"
+    ],
+    "title": "Digital IC Verification Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.prophesee.ai/jobs/8692730-digital-ic-verification-engineer",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Paris, France. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "prophesee--senior-hardware-electronics-engineer",
+    "companyId": "prophesee",
+    "locationIds": [
+      "prophesee--paris"
+    ],
+    "title": "Senior Hardware / Electronics Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.prophesee.ai/jobs/8749426-senior-hardware-electronics-engineer",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Paris, France. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qinetiq-space--embedded-software-engineer",
+    "companyId": "qinetiq-space",
+    "locationIds": [
+      "qinetiq-space--malvern"
+    ],
+    "title": "Embedded Software Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineer-Engl/1460682333/",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Advertised in Malvern, United Kingdom. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qinetiq-space--software-embedded-software-engineer-opportunities-edv-requir",
+    "companyId": "qinetiq-space",
+    "locationIds": [
+      "qinetiq-space--malvern"
+    ],
+    "title": "Software & Embedded Software Engineer Opportunities -eDV Required",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.qinetiq.com/job/Malvern-Software-&-Embedded-Software-Engineer-Opportunities-eDV-Required-Engl/1400230533/",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Advertised in Malvern, United Kingdom. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qinetiq-space--emc-engineer",
+    "companyId": "qinetiq-space",
+    "locationIds": [
+      "qinetiq-space--amesbury"
+    ],
+    "title": "EMC Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.qinetiq.com/job/Amesbury-EMC-Engineer-Engl/1449421233/",
+    "tags": [
+      "test",
+      "hardware"
+    ],
+    "description": "Advertised in Amesbury, United Kingdom. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qinetiq-space--senior-rf-test-environment-engineer",
+    "companyId": "qinetiq-space",
+    "locationIds": [
+      "qinetiq-space--london"
+    ],
+    "title": "Senior RF Test Environment Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.qinetiq.com/job/London-Senior-RF-Test-Environment-Engineer-Engl/1446011033/",
+    "tags": [
+      "rf",
+      "test"
+    ],
+    "description": "Advertised in London, United Kingdom. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qinetiq-space--senior-embedded-software-engineer",
+    "companyId": "qinetiq-space",
+    "locationIds": [
+      "qinetiq-space--farnborough"
+    ],
+    "title": "Senior Embedded Software Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.qinetiq.com/job/Farnborough-Senior-Embedded-Software-Engineer-Engl/1463125633/",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Advertised in Farnborough, United Kingdom. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qualinx--senior-embedded-software-engineer",
+    "companyId": "qualinx",
+    "locationIds": [
+      "qualinx--delft"
+    ],
+    "title": "Senior Embedded Software Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://qualinx.recruitee.com/o/senior-embedded-software-engineer-1",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Advertised in Delft, Netherlands. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qualinx--test-engineer",
+    "companyId": "qualinx",
+    "locationIds": [
+      "qualinx--delft"
+    ],
+    "title": "Test Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://qualinx.recruitee.com/o/test-engineer-1",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Delft, Netherlands. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qualinx--senior-digital-validation-engineer",
+    "companyId": "qualinx",
+    "locationIds": [
+      "qualinx--delft"
+    ],
+    "title": "Senior Digital Validation Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://qualinx.recruitee.com/o/senior-digital-validation-engineer",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Delft, Netherlands. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qualinx--senior-gnss-software-architect-principal-gnss-engineer",
+    "companyId": "qualinx",
+    "locationIds": [
+      "qualinx--delft"
+    ],
+    "title": "Senior GNSS Software Architect / Principal GNSS Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://qualinx.recruitee.com/o/senior-gnss-software-architect-principal-gnss-engineer",
+    "tags": [
+      "software"
+    ],
+    "description": "Advertised in Delft, Netherlands. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qualinx--senior-communication-system-engineer",
+    "companyId": "qualinx",
+    "locationIds": [
+      "qualinx--delft"
+    ],
+    "title": "Senior Communication System Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://qualinx.recruitee.com/o/senior-communication-system-engineer-3",
+    "tags": [
+      "systems"
+    ],
+    "description": "Advertised in Delft, Netherlands. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "qualinx--soc-architect",
+    "companyId": "qualinx",
+    "locationIds": [
+      "qualinx--delft"
+    ],
+    "title": "SoC Architect",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://qualinx.recruitee.com/o/soc-architect-1",
+    "tags": [
+      "asic"
+    ],
+    "description": "Advertised in Delft, Netherlands. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "septentrio--internship-embedded-software-ecosystems-integrator-leuven",
+    "companyId": "septentrio",
+    "locationIds": [
+      "septentrio--leuven"
+    ],
+    "title": "Internship | Embedded Software Ecosystems Integrator | Leuven",
+    "type": "vacancy",
+    "level": "internship",
+    "status": "open",
+    "url": "https://jobsatseptentrio.hire.trakstar.com/jobs/fk0psdc/",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Advertised in Leuven, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "septentrio--internship-hardware-product-innovation-leuven",
+    "companyId": "septentrio",
+    "locationIds": [
+      "septentrio--leuven"
+    ],
+    "title": "Internship | Hardware Product Innovation | Leuven",
+    "type": "vacancy",
+    "level": "internship",
+    "status": "open",
+    "url": "https://jobsatseptentrio.hire.trakstar.com/jobs/fk0psdg/",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Leuven, Belgium. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ses--engineer-pcb-layout-design-meosphere",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "Engineer, PCB Layout Design, meoSphere",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-Engineer%2C-PCB-Layout-Design%2C-meoSphere/1403973833/",
+    "tags": [
+      "pcb",
+      "hardware"
+    ],
+    "description": "Advertised in Betzdorf, Luxembourg. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ses--senior-engineer-systems-engineering-requirements-iris2",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "Senior Engineer, Systems Engineering Requirements, IRIS2",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-Systems-Engineering-Requirements%2C-IRIS2/1405560533/",
+    "tags": [
+      "systems"
+    ],
+    "description": "Advertised in Betzdorf, Luxembourg. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ses--senior-engineer-rf-performance-ran-simulation-iris2",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "Senior Engineer, RF/Performance RAN Simulation, IRIS2",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-RFPerformance-RAN-Simulation%2C-IRIS2/1409396333/",
+    "tags": [
+      "rf"
+    ],
+    "description": "Advertised in Betzdorf, Luxembourg. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ses--senior-architect-systems-verification-validation-meosphere",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "Senior Architect, Systems Verification & Validation, meoSphere",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-Senior-Architect%2C-Systems-Verification-&-Validation%2C-meoSphere/1441159433/",
+    "tags": [
+      "test"
+    ],
+    "description": "Advertised in Betzdorf, Luxembourg. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ses--senior-engineer-5g-ntn-integration-verification-meosphere",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "(Senior) Engineer, 5G NTN Integration & Verification, meoSphere",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-5G-NTN-Integration-&-Verification%2C-meoSphere/1380527333/",
+    "tags": [
+      "test",
+      "rf"
+    ],
+    "description": "Advertised in Betzdorf, Luxembourg. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ses--senior-engineer-fpga-meo-1",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "Senior Engineer, FPGA, MEO 1",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-FPGA%2C-MEO-1/1400380933/",
+    "tags": [
+      "fpga"
+    ],
+    "description": "Advertised in Betzdorf, Luxembourg. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ses--senior-engineer-in-test-embedded-software-meosphere",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "(Senior) Engineer in Test Embedded Software, meoSphere",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer-in-Test-Embedded-Software%2C-meoSphere/1448244733/",
+    "tags": [
+      "embedded",
+      "software",
+      "test"
+    ],
+    "description": "Advertised in Betzdorf, Luxembourg. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "ses--senior-satcom-system-engineer-5g-ntn-iris2",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "(Senior) Satcom System Engineer (5G NTN), IRIS2",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Satcom-System-Engineer-%285G-NTN%29%2C-IRIS2/1366287433/",
+    "tags": [
+      "systems",
+      "rf"
+    ],
+    "description": "Advertised in Betzdorf, Luxembourg. Found automatically on the company's job board; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "silicon-austria-labs--senior-r-d-service-engineer-ic-design-flow",
+    "companyId": "silicon-austria-labs",
+    "locationIds": [
+      "silicon-austria-labs--linz"
+    ],
+    "title": "Senior R&D Service Engineer: IC Design Flow",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://career.silicon-austria-labs.com/Senior-RD-Service-Engineer-IC-Design-Flow-all-genders-eng-j112.html",
+    "tags": [
+      "asic"
+    ],
+    "description": "Advertised in Linz, Austria. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "sioux--software-engineer-c-c-java",
+    "companyId": "sioux",
+    "locationIds": [
+      "sioux--eindhoven"
+    ],
+    "title": "Software Engineer C#/C++/JAVA",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_engineer_c_c_java_357281_31.html",
+    "tags": [
+      "software"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "sioux--software-designer-c-c-java",
+    "companyId": "sioux",
+    "locationIds": [
+      "sioux--eindhoven"
+    ],
+    "title": "Software Designer C# / C++ / JAVA",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_designer_c_c_java_357268_31.html",
+    "tags": [
+      "software"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "sioux--software-architect",
+    "companyId": "sioux",
+    "locationIds": [
+      "sioux--eindhoven"
+    ],
+    "title": "Software Architect",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_architect_357277_31.html",
+    "tags": [
+      "software"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "sioux--senior-software-test-engineer",
+    "companyId": "sioux",
+    "locationIds": [
+      "sioux--eindhoven"
+    ],
+    "title": "Senior Software Test Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://vacancy.sioux.eu/vacancies/vacancy_senior_software_test_engineer_357275_31.html",
+    "tags": [
+      "test",
+      "software"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "sioux--senior-software-engineer-c-c-java",
+    "companyId": "sioux",
+    "locationIds": [
+      "sioux--eindhoven"
+    ],
+    "title": "Senior Software Engineer C#/C++/JAVA",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://vacancy.sioux.eu/vacancies/vacancy_senior_software_engineer_c_c_java_357279_31.html",
+    "tags": [
+      "software"
+    ],
+    "description": "Advertised in Eindhoven, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "sioux--senior-embedded-software-engineer",
+    "companyId": "sioux",
+    "locationIds": [
+      "sioux--enschede",
+      "sioux--arnhem",
+      "sioux--apeldoorn"
+    ],
+    "title": "Senior Embedded Software Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://vacancy.sioux.eu/vacancies/vacancy_senior_embedded_software_engineer_357069_31.html",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Advertised in Enschede, Netherlands; Arnhem, Netherlands; Apeldoorn, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "sioux--senior-software-engineer-high-tech-systems",
+    "companyId": "sioux",
+    "locationIds": [
+      "sioux--enschede",
+      "sioux--arnhem"
+    ],
+    "title": "Senior Software Engineer | High-Tech Systems",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://vacancy.sioux.eu/vacancies/vacancy_senior_software_engineer_high_tech_systems_357021_31.html",
+    "tags": [
+      "software"
+    ],
+    "description": "Advertised in Enschede, Netherlands; Arnhem, Netherlands. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "sioux--software-architect-semiconductor-industry",
+    "companyId": "sioux",
+    "locationIds": [
+      "sioux--erlangen"
+    ],
+    "title": "Software Architect | Semiconductor Industry",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://vacancy.sioux.eu/vacancies/vacancy_software_architect_semiconductor_industry_m_f_w_356681_31.html",
+    "tags": [
+      "software"
+    ],
+    "description": "Advertised in Erlangen, Germany. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "spacebel--software-architect",
+    "companyId": "spacebel",
+    "locationIds": [],
+    "title": "SOFTWARE ARCHITECT",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://career.spacebel.com/en/vacature/124792/software-architect/",
+    "tags": [
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "spacebel--project-engineer-experimente-c",
+    "companyId": "spacebel",
+    "locationIds": [],
+    "title": "Project engineer expérimenté (C++)",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://career.spacebel.com/en/vacature/124788/project-engineer-experimente-c--/",
+    "tags": [
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "spacebel--embedded-software-developer-rtes-c-language",
+    "companyId": "spacebel",
+    "locationIds": [],
+    "title": "Embedded Software Developer (RTES - C Language)",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://career.spacebel.com/fr/vacature/124787/embedded-software-developer-rtes--c-language-/",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "spacebel--junior-software-developer",
+    "companyId": "spacebel",
+    "locationIds": [],
+    "title": "Junior Software Developer",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "open",
+    "url": "https://career.spacebel.com/nl/vacature/116797/junior-software-developer/",
+    "tags": [
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "synopsys--asic-digital-design-architect",
+    "companyId": "synopsys",
+    "locationIds": [
+      "synopsys--munich",
+      "synopsys--vienna"
+    ],
+    "title": "ASIC Digital Design, Architect",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.synopsys.com/job/munich/asic-digital-design-architect/44408/104303309488",
+    "tags": [
+      "asic"
+    ],
+    "description": "Advertised in Munich, Germany; Vienna, Austria. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "sys-tec-electronic--abschlussarbeiten-im-bereich-softwareentwicklung",
+    "companyId": "sys-tec-electronic",
+    "locationIds": [],
+    "title": "Abschlussarbeiten im Bereich Softwareentwicklung",
+    "type": "vacancy",
+    "level": "internship",
+    "status": "open",
+    "url": "https://www.systec-electronic.com/unternehmen/karriere/abschlussarbeit",
+    "tags": [
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "tq-systems--entwicklungsingenieur-leistungselektronik",
+    "companyId": "tq-systems",
+    "locationIds": [],
+    "title": "Entwicklungsingenieur Leistungselektronik",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.tq-group.com/de/unternehmen/karriere/stellenangebot/entwicklungsingenieur-leistungselektronik-mwd-50001640-1473/",
+    "tags": [
+      "power",
+      "hardware",
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "tq-systems--ingenieur-elektronikentwicklung-embedded",
+    "companyId": "tq-systems",
+    "locationIds": [],
+    "title": "Ingenieur Elektronikentwicklung Embedded",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.tq-group.com/de/unternehmen/karriere/stellenangebot/ingenieur-elektronikentwicklung-embedded-mwd-50013681-1571/",
+    "tags": [
+      "embedded",
+      "hardware",
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "tq-systems--elektriker-elektrofachkraft-elektroniker-vollzeit-oder-teilz",
+    "companyId": "tq-systems",
+    "locationIds": [],
+    "title": "Elektriker / Elektrofachkraft / Elektroniker Vollzeit oder Teilzeit",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.tq-group.com/de/unternehmen/karriere/stellenangebot/elektriker-elektrofachkraft-elektroniker-mwd-vollzeit-oder-teilzeit-202521-1582/",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "tq-systems--softwareentwickler-embedded-microcontroller",
+    "companyId": "tq-systems",
+    "locationIds": [],
+    "title": "Softwareentwickler Embedded / Microcontroller",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.tq-group.com/de/unternehmen/karriere/stellenangebot/softwareentwickler-embedded-microcontroller-mwd-50013968-1645/",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "tq-systems--mitarbeiter-produktion-elektronik-fertigung-bestuckung-aoi-l",
+    "companyId": "tq-systems",
+    "locationIds": [
+      "tq-systems--durach"
+    ],
+    "title": "Mitarbeiter Produktion Elektronik Fertigung – Bestückung / AOI / Löten",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.tq-group.com/de/unternehmen/karriere/stellenangebot/mitarbeiter-produktion-elektronik-fertigung-bestueckung-aoi-loeten-mwd-202612-1655/",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Advertised in Durach, Germany. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "trenz-electronic--fpga-embedded-design-enwickler-in",
+    "companyId": "trenz-electronic",
+    "locationIds": [],
+    "title": "FPGA/Embedded Design Enwickler:in",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.trenz-electronic.de/Unternehmen/Karriere/FPGA-Embedded-Design-Enwickler-in/",
+    "tags": [
+      "embedded",
+      "fpga"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "trenz-electronic--hardware-entwickler-in",
+    "companyId": "trenz-electronic",
+    "locationIds": [],
+    "title": "Hardware Entwickler:in",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.trenz-electronic.de/Unternehmen/Karriere/Hardware-Entwickler-in/",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "trenz-electronic--elektroniker-in-gerate-systeme",
+    "companyId": "trenz-electronic",
+    "locationIds": [],
+    "title": "Elektroniker:in Geräte & Systeme",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.trenz-electronic.de/Unternehmen/Karriere/Elektroniker-in-Geraete-Systeme/",
+    "tags": [
+      "hardware"
+    ],
+    "description": "Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "id": "vision-components--linux-software-developer-entwickler-embedded-vision",
+    "companyId": "vision-components",
+    "locationIds": [
+      "vision-components--ettlingen"
+    ],
+    "title": "Linux Software Developer/Entwickler Embedded Vision",
+    "type": "vacancy",
+    "level": "",
+    "status": "open",
+    "url": "https://www.vision-components.com/jobs/linux-developer-entwickler-mipi-m-w-d/",
+    "tags": [
+      "embedded",
+      "software",
+      "imaging"
+    ],
+    "description": "Advertised in Ettlingen, Germany. Found automatically on the company's careers page; see the link for the details.",
+    "details": "",
+    "addedOn": "2026-12-07",
+    "checkedOn": "2026-12-07"
   }
 ]
