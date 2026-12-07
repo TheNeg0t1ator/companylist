@@ -102,6 +102,32 @@
     ]
   },
   {
+    "id": "adacore",
+    "name": "AdaCore",
+    "industry": "Tools for high-integrity embedded software",
+    "website": "https://www.adacore.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "embedded",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "adacore--paris",
+        "label": "",
+        "address": "46 rue d'Amsterdam, 75009",
+        "city": "Paris",
+        "country": "France",
+        "lat": 48.87858,
+        "lng": 2.32705
+      }
+    ]
+  },
+  {
     "id": "advanced-space-power-equipment-asp",
     "name": "Advanced Space Power Equipment (ASP)",
     "industry": "Power conditioning and distribution units",
@@ -203,6 +229,84 @@
     ]
   },
   {
+    "id": "altera",
+    "name": "Altera",
+    "industry": "FPGAs",
+    "website": "https://www.altera.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "asic"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "altera--marlow",
+        "label": "",
+        "address": "Eclipse Building, SL7 1YL",
+        "city": "Marlow",
+        "country": "United Kingdom",
+        "lat": 51.57187,
+        "lng": -0.77697
+      }
+    ]
+  },
+  {
+    "id": "amd",
+    "name": "AMD",
+    "industry": "Processors and FPGAs",
+    "website": "https://www.amd.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "asic",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "amd--austin",
+        "label": "",
+        "address": "7171 Southwest Parkway, TX 78735",
+        "city": "Austin",
+        "country": "United States",
+        "lat": 30.25116,
+        "lng": -97.86254
+      }
+    ]
+  },
+  {
+    "id": "analog-devices",
+    "name": "Analog Devices",
+    "industry": "Analog and mixed-signal semiconductors",
+    "website": "https://www.analog.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "analog",
+      "asic",
+      "rf",
+      "power"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "analog-devices--hayes",
+        "label": "",
+        "address": "4th Floor, The Record Store, UB3 1EP",
+        "city": "Hayes",
+        "country": "United Kingdom",
+        "lat": 51.50772,
+        "lng": -0.41815
+      }
+    ]
+  },
+  {
     "id": "antwerp-space",
     "name": "Antwerp Space",
     "industry": "Satellite communication hardware",
@@ -294,6 +398,31 @@
     ],
     "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
     "locations": []
+  },
+  {
+    "id": "aries-embedded",
+    "name": "ARIES Embedded",
+    "industry": "FPGA and CPU system-on-modules",
+    "website": "https://www.aries-embedded.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "fpga"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "aries-embedded--furstenfeldbruck",
+        "label": "",
+        "address": "Schöngeisinger Straße 84, 82256",
+        "city": "Fürstenfeldbruck",
+        "country": "Germany",
+        "lat": 48.17621,
+        "lng": 11.2468
+      }
+    ]
   },
   {
     "id": "ast-advanced-space-technologies",
@@ -396,6 +525,32 @@
     ]
   },
   {
+    "id": "beckhoff-automation",
+    "name": "Beckhoff Automation",
+    "industry": "Industrial automation hardware and software",
+    "website": "https://www.beckhoff.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "beckhoff-automation--verl",
+        "label": "",
+        "address": "Hülshorstweg 20, 33415",
+        "city": "Verl",
+        "country": "Germany",
+        "lat": 51.87899,
+        "lng": 8.47277
+      }
+    ]
+  },
+  {
     "id": "beyond-gravity",
     "name": "Beyond Gravity",
     "industry": "Equipment maker with electronics departments",
@@ -408,6 +563,32 @@
     ],
     "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
     "locations": []
+  },
+  {
+    "id": "bosch",
+    "name": "Bosch",
+    "industry": "Automotive, industrial and consumer technology",
+    "website": "https://www.bosch.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "automotive",
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "bosch--gerlingen",
+        "label": "",
+        "address": "",
+        "city": "Gerlingen",
+        "country": "Germany",
+        "lat": 48.79839,
+        "lng": 9.06244
+      }
+    ]
   },
   {
     "id": "bradford-space",
@@ -469,6 +650,57 @@
     ]
   },
   {
+    "id": "brightsight",
+    "name": "Brightsight",
+    "industry": "Security evaluation lab",
+    "website": "https://www.brightsight.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "security",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "brightsight--delft",
+        "label": "",
+        "address": "Brassersplein 2, 2612 CT",
+        "city": "Delft",
+        "country": "Netherlands",
+        "lat": 52.02609,
+        "lng": 4.35728
+      }
+    ]
+  },
+  {
+    "id": "bruco-ic",
+    "name": "Bruco IC",
+    "industry": "RF and mixed-signal ASIC design",
+    "website": "https://www.bruco-ic.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "rf",
+      "analog"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "bruco-ic--borne",
+        "label": "",
+        "address": "Oostermaat 2, 7623 CS",
+        "city": "Borne",
+        "country": "Netherlands",
+        "lat": 52.30927,
+        "lng": 6.74616
+      }
+    ]
+  },
+  {
     "id": "c3s-electronics-development",
     "name": "C3S Electronics Development",
     "industry": "CubeSat platforms and space electronics",
@@ -489,6 +721,32 @@
         "country": "Hungary",
         "lat": 47.47088,
         "lng": 19.08414
+      }
+    ]
+  },
+  {
+    "id": "cadence-design-systems",
+    "name": "Cadence Design Systems",
+    "industry": "Electronic design automation",
+    "website": "https://www.cadence.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "pcb",
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "cadence-design-systems--feldkirchen",
+        "label": "",
+        "address": "Mozartstraße 2, 85622",
+        "city": "Feldkirchen",
+        "country": "Germany",
+        "lat": 48.15167,
+        "lng": 11.72323
       }
     ]
   },
@@ -520,6 +778,82 @@
     ]
   },
   {
+    "id": "cea",
+    "name": "CEA",
+    "industry": "Public research organisation",
+    "website": "https://www.cea.fr/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "asic"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "cea--paris",
+        "label": "",
+        "address": "25 rue Leblanc, 75015",
+        "city": "Paris",
+        "country": "France",
+        "lat": 48.84,
+        "lng": 2.27371
+      }
+    ]
+  },
+  {
+    "id": "celus",
+    "name": "CELUS",
+    "industry": "Electronics design automation software",
+    "website": "https://www.celus.io/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "pcb"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "celus--munich",
+        "label": "",
+        "address": "Ridlerstraße 57, 80339",
+        "city": "Munich",
+        "country": "Germany",
+        "lat": 48.13457,
+        "lng": 11.5304
+      }
+    ]
+  },
+  {
+    "id": "cicor-group",
+    "name": "Cicor Group",
+    "industry": "Electronics manufacturing and engineering services",
+    "website": "https://www.cicor.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "manufacturing",
+      "pcb",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "cicor-group--bronschhofen",
+        "label": "",
+        "address": "Gebenloostrasse 15, 9552",
+        "city": "Bronschhofen",
+        "country": "Switzerland",
+        "lat": 47.48376,
+        "lng": 9.03062
+      }
+    ]
+  },
+  {
     "id": "cistelaier",
     "name": "Cistelaier",
     "industry": "PCB manufacturer, rigid and rigid-flex",
@@ -542,6 +876,81 @@
         "country": "Italy",
         "lat": 44.66566,
         "lng": 10.9366
+      }
+    ]
+  },
+  {
+    "id": "clicktouch",
+    "name": "ClickTouch",
+    "industry": "Human-machine interfaces and membrane keyboards",
+    "website": "https://www.clicktouch.eu/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "clicktouch--gavere",
+        "label": "",
+        "address": "Legen Heirweg 37, 9890",
+        "city": "Gavere",
+        "country": "Belgium",
+        "lat": 50.93291,
+        "lng": 3.6414
+      }
+    ]
+  },
+  {
+    "id": "cologne-chip",
+    "name": "Cologne Chip",
+    "industry": "FPGA chips",
+    "website": "https://www.colognechip.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "asic"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "cologne-chip--cologne",
+        "label": "",
+        "address": "Eintrachtstraße 113, 50668",
+        "city": "Cologne",
+        "country": "Germany",
+        "lat": 50.94523,
+        "lng": 6.95219
+      }
+    ]
+  },
+  {
+    "id": "congatec",
+    "name": "congatec",
+    "industry": "Computer-on-modules",
+    "website": "https://www.congatec.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "congatec--deggendorf",
+        "label": "",
+        "address": "Auwiesenstraße 5, 94469",
+        "city": "Deggendorf",
+        "country": "Germany",
+        "lat": 48.84878,
+        "lng": 12.98074
       }
     ]
   },
@@ -653,6 +1062,32 @@
     ]
   },
   {
+    "id": "csem",
+    "name": "CSEM",
+    "industry": "Research and technology centre for microtechnology",
+    "website": "https://www.csem.ch/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "embedded",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "csem--neuchatel",
+        "label": "",
+        "address": "Rue Jaquet-Droz 1, 2002",
+        "city": "Neuchâtel",
+        "country": "Switzerland",
+        "lat": 46.99749,
+        "lng": 6.9476
+      }
+    ]
+  },
+  {
     "id": "cubespace",
     "name": "CubeSpace",
     "industry": "Attitude control systems and sensors",
@@ -691,6 +1126,59 @@
     "locations": []
   },
   {
+    "id": "dave-embedded-systems",
+    "name": "DAVE Embedded Systems",
+    "industry": "Custom embedded solutions",
+    "website": "https://www.dave.eu/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "space"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "dave-embedded-systems--porcia",
+        "label": "",
+        "address": "Via Talponedo 29/A, 33080",
+        "city": "Porcia",
+        "country": "Italy",
+        "lat": 45.96242,
+        "lng": 12.59544
+      }
+    ]
+  },
+  {
+    "id": "dekimo",
+    "name": "Dekimo",
+    "industry": "Electronics and embedded software design services",
+    "website": "https://www.dekimo.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "hardware",
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "dekimo--ghent",
+        "label": "",
+        "address": "Brusselsesteenweg 708, 9050",
+        "city": "Ghent",
+        "country": "Belgium",
+        "lat": 51.02716,
+        "lng": 3.76899
+      }
+    ]
+  },
+  {
     "id": "deltatec",
     "name": "DELTATEC",
     "industry": "Electronics design house (space, imaging, video)",
@@ -716,6 +1204,58 @@
         "country": "Belgium",
         "lat": 50.66158,
         "lng": 5.52863
+      }
+    ]
+  },
+  {
+    "id": "dolphin-semiconductor",
+    "name": "Dolphin Semiconductor",
+    "industry": "Power management and data conversion IP",
+    "website": "https://www.dolphin-semiconductor.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog",
+      "power"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "dolphin-semiconductor--meylan",
+        "label": "",
+        "address": "1bis Chemin du Pré Carré, 38240",
+        "city": "Meylan",
+        "country": "France",
+        "lat": 45.2073,
+        "lng": 5.78169
+      }
+    ]
+  },
+  {
+    "id": "dptechnics",
+    "name": "DPTechnics",
+    "industry": "IoT hardware and software modules",
+    "website": "https://www.dptechnics.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "telecom"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "dptechnics--knokke-heist",
+        "label": "",
+        "address": "Westkapellestraat 396/44, 8300",
+        "city": "Knokke-Heist",
+        "country": "Belgium",
+        "lat": 51.32458,
+        "lng": 3.27381
       }
     ]
   },
@@ -768,6 +1308,58 @@
         "country": "Germany",
         "lat": 53.05589,
         "lng": 8.78151
+      }
+    ]
+  },
+  {
+    "id": "dspace",
+    "name": "dSPACE",
+    "industry": "Simulation and validation tools",
+    "website": "https://www.dspace.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "automotive",
+      "test",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "dspace--paderborn",
+        "label": "",
+        "address": "Rathenaustraße 26, 33102",
+        "city": "Paderborn",
+        "country": "Germany",
+        "lat": 51.72097,
+        "lng": 8.73712
+      }
+    ]
+  },
+  {
+    "id": "e-peas",
+    "name": "e-peas",
+    "industry": "Energy harvesting power management ICs",
+    "website": "https://www.e-peas.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog",
+      "power"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "e-peas--louvain-la-neuve",
+        "label": "",
+        "address": "Boulevard Baudouin 1er 19, 1348",
+        "city": "Louvain-la-Neuve",
+        "country": "Belgium",
+        "lat": 50.66215,
+        "lng": 4.61982
       }
     ]
   },
@@ -843,6 +1435,32 @@
     ]
   },
   {
+    "id": "ed-a",
+    "name": "ED&A",
+    "industry": "Embedded electronics design and production",
+    "website": "https://www.edna.eu/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ed-a--kalmthout",
+        "label": "",
+        "address": "Franseweg 20, 2920",
+        "city": "Kalmthout",
+        "country": "Belgium",
+        "lat": 51.36478,
+        "lng": 4.50017
+      }
+    ]
+  },
+  {
     "id": "edge-aerospace",
     "name": "Edge Aerospace",
     "industry": "Space-qualified computing and data-networking units (DPUs)",
@@ -888,6 +1506,30 @@
         "country": "Belgium",
         "lat": 51.02989,
         "lng": 3.73743
+      }
+    ]
+  },
+  {
+    "id": "efinix",
+    "name": "Efinix",
+    "industry": "FPGAs",
+    "website": "https://www.efinixinc.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "efinix--cupertino",
+        "label": "",
+        "address": "20400 Stevens Creek Boulevard, Suite 200, CA 95014",
+        "city": "Cupertino",
+        "country": "United States",
+        "lat": 37.32289,
+        "lng": -122.03229
       }
     ]
   },
@@ -994,6 +1636,31 @@
     ]
   },
   {
+    "id": "embecosm",
+    "name": "Embecosm",
+    "industry": "Compiler and embedded software services",
+    "website": "https://www.embecosm.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "embecosm--southampton",
+        "label": "",
+        "address": "22 London Road, SO15 2AF",
+        "city": "Southampton",
+        "country": "United Kingdom",
+        "lat": 50.91081,
+        "lng": -1.40482
+      }
+    ]
+  },
+  {
     "id": "embedded-brains",
     "name": "embedded brains",
     "industry": "RTEMS real-time OS, board support, software qualification",
@@ -1046,6 +1713,58 @@
     ]
   },
   {
+    "id": "emlix",
+    "name": "emlix",
+    "industry": "Industrial embedded Linux",
+    "website": "https://www.emlix.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "emlix--gottingen",
+        "label": "",
+        "address": "Berliner Straße 12, 37073",
+        "city": "Göttingen",
+        "country": "Germany",
+        "lat": 51.53711,
+        "lng": 9.92936
+      }
+    ]
+  },
+  {
+    "id": "emproof",
+    "name": "Emproof",
+    "industry": "Embedded software security",
+    "website": "https://www.emproof.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "security",
+      "embedded",
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "emproof--eindhoven",
+        "label": "",
+        "address": "",
+        "city": "Eindhoven",
+        "country": "Netherlands",
+        "lat": 51.43926,
+        "lng": 5.47863
+      }
+    ]
+  },
+  {
     "id": "emtronix",
     "name": "EmTroniX",
     "industry": "Satellite electronics",
@@ -1070,6 +1789,83 @@
         "country": "Luxembourg",
         "lat": 49.56791,
         "lng": 5.93434
+      }
+    ]
+  },
+  {
+    "id": "enclustra",
+    "name": "Enclustra",
+    "industry": "FPGA modules and design services",
+    "website": "https://www.enclustra.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "embedded",
+      "pcb"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "enclustra--zurich",
+        "label": "",
+        "address": "Räffelstrasse 28, 8045",
+        "city": "Zurich",
+        "country": "Switzerland",
+        "lat": 47.36323,
+        "lng": 8.51242
+      }
+    ]
+  },
+  {
+    "id": "engicam",
+    "name": "Engicam",
+    "industry": "Computer-on-modules and HMI",
+    "website": "https://www.engicam.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "engicam--scandicci",
+        "label": "",
+        "address": "Via Ilio Barontini 5/3, 50018",
+        "city": "Scandicci",
+        "country": "Italy",
+        "lat": 43.76843,
+        "lng": 11.13368
+      }
+    ]
+  },
+  {
+    "id": "ensilica",
+    "name": "EnSilica",
+    "industry": "Custom ASIC design and supply",
+    "website": "https://www.ensilica.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "rf",
+      "analog"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ensilica--abingdon",
+        "label": "",
+        "address": "100 Park Drive, Milton Park, OX14 4RY",
+        "city": "Abingdon",
+        "country": "United Kingdom",
+        "lat": 51.67148,
+        "lng": -1.27797
       }
     ]
   },
@@ -1123,6 +1919,92 @@
         "country": "France",
         "lat": 43.59958,
         "lng": 1.54342
+      }
+    ]
+  },
+  {
+    "id": "espros-photonics",
+    "name": "ESPROS Photonics",
+    "industry": "Optical sensor chips and time-of-flight",
+    "website": "https://www.espros.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "imaging",
+      "asic"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "espros-photonics--sargans",
+        "label": "",
+        "address": "St. Gallerstrasse 135, 7320",
+        "city": "Sargans",
+        "country": "Switzerland",
+        "lat": 47.05965,
+        "lng": 9.45461
+      }
+    ]
+  },
+  {
+    "id": "etas",
+    "name": "ETAS",
+    "industry": "Automotive embedded software",
+    "website": "https://www.etas.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "automotive",
+      "software",
+      "embedded",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "etas--stuttgart",
+        "label": "",
+        "address": "Borsigstraße 24, 70469",
+        "city": "Stuttgart",
+        "country": "Germany",
+        "lat": 48.81716,
+        "lng": 9.17222
+      }
+    ]
+  },
+  {
+    "id": "eurocircuits",
+    "name": "Eurocircuits",
+    "industry": "PCB manufacturing and assembly",
+    "website": "https://www.eurocircuits.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "eurocircuits--mechelen",
+        "label": "",
+        "address": "Antwerpsesteenweg 66, 2800",
+        "city": "Mechelen",
+        "country": "Belgium",
+        "lat": 51.04461,
+        "lng": 4.46984
+      },
+      {
+        "id": "eurocircuits--baesweiler",
+        "label": "",
+        "address": "Peter-Debye-Straße 4, 52499",
+        "city": "Baesweiler",
+        "country": "Germany",
+        "lat": 50.91605,
+        "lng": 6.17238
       }
     ]
   },
@@ -1214,6 +2096,32 @@
     ]
   },
   {
+    "id": "ginzinger-electronic-systems",
+    "name": "Ginzinger electronic systems",
+    "industry": "Embedded electronics design and manufacturing",
+    "website": "https://www.ginzinger.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ginzinger-electronic-systems--weng-im-innkreis",
+        "label": "",
+        "address": "Gewerbegebiet Pirath 16, 4952",
+        "city": "Weng im Innkreis",
+        "country": "Austria",
+        "lat": 48.24943,
+        "lng": 13.20802
+      }
+    ]
+  },
+  {
     "id": "gomspace",
     "name": "GomSpace",
     "industry": "CubeSat platforms, radios, power and computing modules",
@@ -1265,6 +2173,31 @@
     ]
   },
   {
+    "id": "grinn",
+    "name": "Grinn",
+    "industry": "Embedded product design",
+    "website": "https://grinn-global.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "grinn--wroc-aw",
+        "label": "",
+        "address": "Strzegomska 140a, 54-429",
+        "city": "Wrocław",
+        "country": "Poland",
+        "lat": 51.11313,
+        "lng": 16.97632
+      }
+    ]
+  },
+  {
     "id": "group-acb",
     "name": "Group ACB",
     "industry": "PCB manufacturer for space and defence",
@@ -1291,6 +2224,33 @@
     ]
   },
   {
+    "id": "helbling-technik",
+    "name": "Helbling Technik",
+    "industry": "Product development services",
+    "website": "https://helbling.ch/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "imaging",
+      "mechanical"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "helbling-technik--wil",
+        "label": "",
+        "address": "Hubstrasse 24, 9500",
+        "city": "Wil",
+        "country": "Switzerland",
+        "lat": 47.46161,
+        "lng": 9.04066
+      }
+    ]
+  },
+  {
     "id": "helsing",
     "name": "Helsing",
     "industry": "Defense",
@@ -1304,6 +2264,32 @@
     ],
     "notes": "",
     "locations": []
+  },
+  {
+    "id": "hema-electronic",
+    "name": "hema electronic",
+    "industry": "Embedded vision electronics",
+    "website": "https://www.hema.de/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "imaging",
+      "fpga"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "hema-electronic--aalen",
+        "label": "",
+        "address": "Röntgenstraße 31, 73431",
+        "city": "Aalen",
+        "country": "Germany",
+        "lat": 48.82351,
+        "lng": 10.07371
+      }
+    ]
   },
   {
     "id": "hexagon",
@@ -1326,6 +2312,108 @@
         "country": "Switzerland",
         "lat": 47.37445,
         "lng": 8.54104
+      }
+    ]
+  },
+  {
+    "id": "hightec-edv-systeme",
+    "name": "HighTec EDV-Systeme",
+    "industry": "Compilers for embedded systems",
+    "website": "https://hightec-rt.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "hightec-edv-systeme--saarbrucken",
+        "label": "",
+        "address": "Europaallee 19, 66113",
+        "city": "Saarbrücken",
+        "country": "Germany",
+        "lat": 49.24293,
+        "lng": 6.98384
+      }
+    ]
+  },
+  {
+    "id": "hilscher",
+    "name": "Hilscher",
+    "industry": "Industrial communication chips and modules",
+    "website": "https://www.hilscher.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "networking",
+      "asic"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "hilscher--hattersheim",
+        "label": "",
+        "address": "Rheinstraße 15, 65795",
+        "city": "Hattersheim",
+        "country": "Germany",
+        "lat": 50.04891,
+        "lng": 8.4929
+      }
+    ]
+  },
+  {
+    "id": "iav",
+    "name": "IAV",
+    "industry": "Automotive engineering services",
+    "website": "https://www.iav.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "automotive",
+      "embedded",
+      "systems"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "iav--gifhorn",
+        "label": "",
+        "address": "Rockwellstraße 12, 38518",
+        "city": "Gifhorn",
+        "country": "Germany",
+        "lat": 52.45728,
+        "lng": 10.55331
+      }
+    ]
+  },
+  {
+    "id": "ic-haus",
+    "name": "iC-Haus",
+    "industry": "Mixed-signal ICs",
+    "website": "https://www.ichaus.de/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ic-haus--bodenheim",
+        "label": "",
+        "address": "Am Kümmerling 18, 55294",
+        "city": "Bodenheim",
+        "country": "Germany",
+        "lat": 49.92961,
+        "lng": 8.3084
       }
     ]
   },
@@ -1386,6 +2474,56 @@
         "country": "Norway",
         "lat": 59.955,
         "lng": 10.76211
+      }
+    ]
+  },
+  {
+    "id": "igalia",
+    "name": "Igalia",
+    "industry": "Open source software consultancy",
+    "website": "https://www.igalia.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "igalia--a-coruna",
+        "label": "",
+        "address": "Bugallal Marchesi 22, 15008",
+        "city": "A Coruña",
+        "country": "Spain",
+        "lat": 43.34546,
+        "lng": -8.41385
+      }
+    ]
+  },
+  {
+    "id": "ignion",
+    "name": "Ignion",
+    "industry": "Chip antenna technology",
+    "website": "https://ignion.io/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ignion--sant-cugat-del-valles",
+        "label": "",
+        "address": "Carrer Jesús Serra Santamans 2, 08174",
+        "city": "Sant Cugat del Vallès",
+        "country": "Spain",
+        "lat": 41.47079,
+        "lng": 2.08488
       }
     ]
   },
@@ -1514,6 +2652,31 @@
         "country": "USA",
         "lat": 32.90156,
         "lng": -117.1907
+      }
+    ]
+  },
+  {
+    "id": "intel",
+    "name": "Intel",
+    "industry": "Processors",
+    "website": "https://www.intel.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "intel--santa-clara",
+        "label": "",
+        "address": "2200 Mission College Blvd, CA 95052",
+        "city": "Santa Clara",
+        "country": "United States",
+        "lat": 37.38783,
+        "lng": -121.96337
       }
     ]
   },
@@ -1673,6 +2836,32 @@
     ]
   },
   {
+    "id": "keysight-technologies",
+    "name": "Keysight Technologies",
+    "industry": "Test and measurement equipment",
+    "website": "https://www.keysight.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "test",
+      "rf",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "keysight-technologies--novi",
+        "label": "",
+        "address": "28350 Cabot Drive, Suite 100, MI 48377",
+        "city": "Novi",
+        "country": "United States",
+        "lat": 42.48059,
+        "lng": -83.47549
+      }
+    ]
+  },
+  {
     "id": "klepsydra-technologies",
     "name": "Klepsydra Technologies",
     "industry": "High-performance on-board data processing and AI runtime",
@@ -1763,6 +2952,32 @@
     ]
   },
   {
+    "id": "kontron",
+    "name": "Kontron",
+    "industry": "Embedded boards and systems",
+    "website": "https://www.kontron.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "systems"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "kontron--augsburg",
+        "label": "",
+        "address": "Lise-Meitner-Straße 3-5, 86156",
+        "city": "Augsburg",
+        "country": "Germany",
+        "lat": 48.38362,
+        "lng": 10.85272
+      }
+    ]
+  },
+  {
     "id": "kp-labs",
     "name": "KP Labs",
     "industry": "On-board computers, data processing units, on-board AI software",
@@ -1786,6 +3001,108 @@
         "country": "Poland",
         "lat": 50.27817,
         "lng": 18.68577
+      }
+    ]
+  },
+  {
+    "id": "kvaser",
+    "name": "Kvaser",
+    "industry": "CAN bus interfaces",
+    "website": "https://kvaser.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "automotive",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "kvaser--molndal",
+        "label": "",
+        "address": "Aminogatan 25A, 431 53",
+        "city": "Mölndal",
+        "country": "Sweden",
+        "lat": 57.64032,
+        "lng": 12.00503
+      }
+    ]
+  },
+  {
+    "id": "lattice-semiconductor",
+    "name": "Lattice Semiconductor",
+    "industry": "Low-power FPGAs",
+    "website": "https://www.latticesemi.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "lattice-semiconductor--hillsboro",
+        "label": "",
+        "address": "5555 NE Moore Court, OR 97124",
+        "city": "Hillsboro",
+        "country": "United States",
+        "lat": 45.52692,
+        "lng": -122.92679
+      }
+    ]
+  },
+  {
+    "id": "lauterbach",
+    "name": "Lauterbach",
+    "industry": "Debug and trace tools",
+    "website": "https://www.lauterbach.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "hardware",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "lauterbach--hohenkirchen-siegertsbrunn",
+        "label": "",
+        "address": "Altlaufstraße 40, 85635",
+        "city": "Höhenkirchen-Siegertsbrunn",
+        "country": "Germany",
+        "lat": 48.02303,
+        "lng": 11.71589
+      }
+    ]
+  },
+  {
+    "id": "linutronix",
+    "name": "Linutronix",
+    "industry": "Real-time Linux",
+    "website": "https://www.linutronix.de/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "linutronix--uhldingen-muhlhofen",
+        "label": "",
+        "address": "Bahnhofstraße 3, 88690",
+        "city": "Uhldingen-Mühlhofen",
+        "country": "Germany",
+        "lat": 47.73485,
+        "lng": 9.24377
       }
     ]
   },
@@ -1867,6 +3184,32 @@
     ]
   },
   {
+    "id": "mathworks",
+    "name": "MathWorks",
+    "industry": "Engineering and simulation software",
+    "website": "https://www.mathworks.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "dsp",
+      "systems"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "mathworks--munich",
+        "label": "",
+        "address": "Weihenstephaner Straße 6, 81673",
+        "city": "Munich",
+        "country": "Germany",
+        "lat": 48.12994,
+        "lng": 11.62315
+      }
+    ]
+  },
+  {
     "id": "mb-elettronica",
     "name": "MB Elettronica",
     "industry": "Electronics manufacturing with design and engineering support",
@@ -1919,6 +3262,31 @@
     ]
   },
   {
+    "id": "menta",
+    "name": "Menta",
+    "industry": "Embedded FPGA IP",
+    "website": "https://www.menta-efpga.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "asic"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "menta--sophia-antipolis",
+        "label": "",
+        "address": "2405 route des Dolines, 06560",
+        "city": "Sophia Antipolis",
+        "country": "France",
+        "lat": 43.62502,
+        "lng": 7.04716
+      }
+    ]
+  },
+  {
     "id": "microchip-technology",
     "name": "Microchip Technology",
     "industry": "Rad-tolerant FPGAs, microcontrollers, power and timing parts",
@@ -1941,6 +3309,56 @@
         "country": "USA",
         "lat": 33.30407,
         "lng": -111.88356
+      }
+    ]
+  },
+  {
+    "id": "micron-technology",
+    "name": "Micron Technology",
+    "industry": "Memory and storage chips",
+    "website": "https://www.micron.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "micron-technology--boise",
+        "label": "",
+        "address": "8000 South Federal Way, ID 83707",
+        "city": "Boise",
+        "country": "United States",
+        "lat": 43.53014,
+        "lng": -116.15082
+      }
+    ]
+  },
+  {
+    "id": "microsys-electronics",
+    "name": "MicroSys Electronics",
+    "industry": "Embedded modules and boards",
+    "website": "https://www.microsys.de/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "microsys-electronics--sauerlach",
+        "label": "",
+        "address": "Mühlweg 1, 82054",
+        "city": "Sauerlach",
+        "country": "Germany",
+        "lat": 47.96784,
+        "lng": 11.66171
       }
     ]
   },
@@ -2075,6 +3493,32 @@
     ]
   },
   {
+    "id": "newtec",
+    "name": "NewTec",
+    "industry": "Functional safety and embedded engineering",
+    "website": "https://www.newtec.de/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "systems",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "newtec--pfaffenhofen-an-der-roth",
+        "label": "",
+        "address": "Buchenweg 3, 89284",
+        "city": "Pfaffenhofen an der Roth",
+        "country": "Germany",
+        "lat": 48.35914,
+        "lng": 10.16013
+      }
+    ]
+  },
+  {
     "id": "nextage-b-v",
     "name": "Nextage B.V.",
     "industry": "Avionics engineering, software, automated test systems; developing its own single-board computers",
@@ -2150,6 +3594,32 @@
         "country": "Poland",
         "lat": 51.04716,
         "lng": 17.09088
+      }
+    ]
+  },
+  {
+    "id": "nordic-semiconductor",
+    "name": "Nordic Semiconductor",
+    "industry": "Wireless microcontrollers",
+    "website": "https://www.nordicsemi.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "rf",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "nordic-semiconductor--trondheim",
+        "label": "",
+        "address": "Otto Nielsens veg 12, 7052",
+        "city": "Trondheim",
+        "country": "Norway",
+        "lat": 63.42208,
+        "lng": 10.43778
       }
     ]
   },
@@ -2291,6 +3761,33 @@
     ]
   },
   {
+    "id": "onsemi",
+    "name": "onsemi",
+    "industry": "Power and sensing semiconductors",
+    "website": "https://www.onsemi.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "analog",
+      "power",
+      "asic",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "onsemi--london",
+        "label": "",
+        "address": "1 Bow Churchyard, EC4M 9DQ",
+        "city": "London",
+        "country": "United Kingdom",
+        "lat": 51.5136,
+        "lng": -0.09405
+      }
+    ]
+  },
+  {
     "id": "panasonic-industry-europe",
     "name": "Panasonic Industry Europe",
     "industry": "PCB laminate materials (Megtron, Felios), passives",
@@ -2339,6 +3836,134 @@
         "country": "Hungary",
         "lat": 47.48185,
         "lng": 19.14491
+      }
+    ]
+  },
+  {
+    "id": "pengutronix",
+    "name": "Pengutronix",
+    "industry": "Embedded Linux consulting",
+    "website": "https://pengutronix.de/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "pengutronix--hildesheim",
+        "label": "",
+        "address": "Steuerwalder Straße 21, 31137",
+        "city": "Hildesheim",
+        "country": "Germany",
+        "lat": 52.16134,
+        "lng": 9.94708
+      }
+    ]
+  },
+  {
+    "id": "phoenix-contact",
+    "name": "Phoenix Contact",
+    "industry": "Industrial connection and automation technology",
+    "website": "https://www.phoenixcontact.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "networking",
+      "power"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "phoenix-contact--blomberg",
+        "label": "",
+        "address": "Flachsmarktstraße 8, 32825",
+        "city": "Blomberg",
+        "country": "Germany",
+        "lat": 51.9349,
+        "lng": 9.10469
+      }
+    ]
+  },
+  {
+    "id": "phytec",
+    "name": "Phytec",
+    "industry": "System-on-modules and embedded products",
+    "website": "https://www.phytec.de/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "phytec--mainz",
+        "label": "",
+        "address": "Barcelona-Allee 1, 55129",
+        "city": "Mainz",
+        "country": "Germany",
+        "lat": 49.94733,
+        "lng": 8.26029
+      }
+    ]
+  },
+  {
+    "id": "pico-technology",
+    "name": "Pico Technology",
+    "industry": "PC oscilloscopes and test instruments",
+    "website": "https://www.picotech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "test",
+      "hardware",
+      "rf"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "pico-technology--st-neots",
+        "label": "",
+        "address": "James House, Eaton Socon, PE19 8YP",
+        "city": "St Neots",
+        "country": "United Kingdom",
+        "lat": 52.20886,
+        "lng": -0.28769
+      }
+    ]
+  },
+  {
+    "id": "presto-engineering",
+    "name": "Presto Engineering",
+    "industry": "ASIC design and semiconductor services",
+    "website": "https://www.presto-eng.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "test",
+      "analog"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "presto-engineering--meyreuil",
+        "label": "",
+        "address": "Rue de la Carrière de Bachasson, 13590",
+        "city": "Meyreuil",
+        "country": "France",
+        "lat": 43.49013,
+        "lng": 5.52985
       }
     ]
   },
@@ -2420,6 +4045,57 @@
     ]
   },
   {
+    "id": "prophesee",
+    "name": "Prophesee",
+    "industry": "Event-based vision sensors",
+    "website": "https://www.prophesee.ai/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "imaging",
+      "asic"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "prophesee--paris",
+        "label": "",
+        "address": "74 rue du Faubourg Saint-Antoine, 75012",
+        "city": "Paris",
+        "country": "France",
+        "lat": 48.85164,
+        "lng": 2.37419
+      }
+    ]
+  },
+  {
+    "id": "psicontrol",
+    "name": "Psicontrol",
+    "industry": "Electronic controls design and manufacturing",
+    "website": "https://www.psicontrol.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "psicontrol--ieper",
+        "label": "",
+        "address": "Steverlyncklaan 15, 8900",
+        "city": "Ieper",
+        "country": "Belgium",
+        "lat": 50.8458,
+        "lng": 2.90362
+      }
+    ]
+  },
+  {
     "id": "pvs",
     "name": "PVS",
     "industry": "Audio over Ethernet",
@@ -2466,6 +4142,109 @@
         "country": "Belgium",
         "lat": 51.1951,
         "lng": 4.31949
+      }
+    ]
+  },
+  {
+    "id": "qoitech",
+    "name": "Qoitech",
+    "industry": "Power profiling tools",
+    "website": "https://www.qoitech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "power",
+      "test",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "qoitech--lund",
+        "label": "",
+        "address": "Raffinadgatan 2, 222 35",
+        "city": "Lund",
+        "country": "Sweden",
+        "lat": 55.71084,
+        "lng": 13.18419
+      }
+    ]
+  },
+  {
+    "id": "qt-group",
+    "name": "Qt Group",
+    "industry": "Software development framework and tools",
+    "website": "https://www.qt.io/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "embedded",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "qt-group--espoo",
+        "label": "",
+        "address": "Miestentie 7, 02150",
+        "city": "Espoo",
+        "country": "Finland",
+        "lat": 60.17886,
+        "lng": 24.83068
+      }
+    ]
+  },
+  {
+    "id": "qualcomm",
+    "name": "Qualcomm",
+    "industry": "Wireless and processor chips",
+    "website": "https://www.qualcomm.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "rf",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "qualcomm--san-diego",
+        "label": "",
+        "address": "5775 Morehouse Drive, CA 92121",
+        "city": "San Diego",
+        "country": "United States",
+        "lat": 32.89594,
+        "lng": -117.19582
+      }
+    ]
+  },
+  {
+    "id": "qualinx",
+    "name": "Qualinx",
+    "industry": "Low-power GNSS and IoT chips",
+    "website": "https://qualinx.io/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "rf"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "qualinx--delft",
+        "label": "",
+        "address": "Molengraaffsingel 8, 2629 JD",
+        "city": "Delft",
+        "country": "Netherlands",
+        "lat": 51.99281,
+        "lng": 4.38515
       }
     ]
   },
@@ -2544,6 +4323,32 @@
         "country": "Sweden",
         "lat": 59.85861,
         "lng": 17.63874
+      }
+    ]
+  },
+  {
+    "id": "raspberry-pi",
+    "name": "Raspberry Pi",
+    "industry": "Single-board computers and microcontrollers",
+    "website": "https://www.raspberrypi.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "asic"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "raspberry-pi--cambridge",
+        "label": "",
+        "address": "194 Cambridge Science Park, CB4 0AB",
+        "city": "Cambridge",
+        "country": "United Kingdom",
+        "lat": 52.23713,
+        "lng": 0.1455
       }
     ]
   },
@@ -2717,6 +4522,81 @@
     ]
   },
   {
+    "id": "sealsq-ic-alps",
+    "name": "SEALSQ & IC'Alps",
+    "industry": "Secure microcontrollers and ASIC design",
+    "website": "https://www.sealsq.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "sealsq-ic-alps--meyreuil",
+        "label": "",
+        "address": "Arteparc de Bachasson, Bât. A, 13590",
+        "city": "Meyreuil",
+        "country": "France",
+        "lat": 43.48674,
+        "lng": 5.49522
+      }
+    ]
+  },
+  {
+    "id": "seco",
+    "name": "SECO",
+    "industry": "Embedded computers and IoT",
+    "website": "https://www.seco.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "seco--arezzo",
+        "label": "",
+        "address": "Via Achille Grandi 20, 52100",
+        "city": "Arezzo",
+        "country": "Italy",
+        "lat": 43.45917,
+        "lng": 11.82261
+      }
+    ]
+  },
+  {
+    "id": "segger",
+    "name": "SEGGER",
+    "industry": "Embedded development tools and software",
+    "website": "https://www.segger.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "segger--monheim-am-rhein",
+        "label": "",
+        "address": "Ecolab-Allee 5, 40789",
+        "city": "Monheim am Rhein",
+        "country": "Germany",
+        "lat": 51.1121,
+        "lng": 6.90398
+      }
+    ]
+  },
+  {
     "id": "selha-group",
     "name": "Selha Group",
     "industry": "RF and microwave electronics",
@@ -2730,6 +4610,32 @@
     ],
     "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
     "locations": []
+  },
+  {
+    "id": "semtech",
+    "name": "Semtech",
+    "industry": "Analog chips and IoT modules",
+    "website": "https://www.semtech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "analog",
+      "telecom"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "semtech--camarillo",
+        "label": "",
+        "address": "200 Flynn Road, CA 93012",
+        "city": "Camarillo",
+        "country": "United States",
+        "lat": 34.21833,
+        "lng": -119.02243
+      }
+    ]
   },
   {
     "id": "septentrio",
@@ -2758,6 +4664,32 @@
     ]
   },
   {
+    "id": "sequans-communications",
+    "name": "Sequans Communications",
+    "industry": "Cellular IoT chips and RF transceivers",
+    "website": "https://sequans.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "asic",
+      "telecom"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "sequans-communications--colombes",
+        "label": "",
+        "address": "15-55 boulevard Charles de Gaulle, 92700",
+        "city": "Colombes",
+        "country": "France",
+        "lat": 48.91313,
+        "lng": 2.23056
+      }
+    ]
+  },
+  {
     "id": "ses",
     "name": "SES",
     "industry": "Satellite operator",
@@ -2781,6 +4713,85 @@
         "country": "Luxembourg",
         "lat": 49.69407,
         "lng": 6.33064
+      }
+    ]
+  },
+  {
+    "id": "siemens",
+    "name": "Siemens",
+    "industry": "Industrial technology and design software",
+    "website": "https://www.siemens.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "hardware",
+      "pcb"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "siemens--munich",
+        "label": "",
+        "address": "Leopoldstraße 164, 80804",
+        "city": "Munich",
+        "country": "Germany",
+        "lat": 48.17154,
+        "lng": 11.58693
+      }
+    ]
+  },
+  {
+    "id": "silicon-austria-labs",
+    "name": "Silicon Austria Labs",
+    "industry": "Research centre for electronic systems",
+    "website": "https://www.silicon-austria-labs.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "rf",
+      "embedded",
+      "power"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "silicon-austria-labs--graz",
+        "label": "",
+        "address": "Sandgasse 34, 8010",
+        "city": "Graz",
+        "country": "Austria",
+        "lat": 47.05875,
+        "lng": 15.45776
+      }
+    ]
+  },
+  {
+    "id": "silicon-labs",
+    "name": "Silicon Labs",
+    "industry": "Wireless microcontrollers",
+    "website": "https://www.silabs.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "rf",
+      "asic"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "silicon-labs--austin",
+        "label": "",
+        "address": "400 West Cesar Chavez Street, TX 78701",
+        "city": "Austin",
+        "country": "United States",
+        "lat": 30.26499,
+        "lng": -97.74844
       }
     ]
   },
@@ -2925,6 +4936,84 @@
         "country": "Belgium",
         "lat": 50.95301,
         "lng": 5.34999
+      }
+    ]
+  },
+  {
+    "id": "solectrix",
+    "name": "Solectrix",
+    "industry": "Embedded systems design house",
+    "website": "https://solectrix.de/en/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "fpga",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "solectrix--furth",
+        "label": "",
+        "address": "Dieter-Streng-Straße 4, 90766",
+        "city": "Fürth",
+        "country": "Germany",
+        "lat": 49.47937,
+        "lng": 10.94551
+      }
+    ]
+  },
+  {
+    "id": "solid-sands",
+    "name": "Solid Sands",
+    "industry": "Compiler and library qualification",
+    "website": "https://solidsands.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "test",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "solid-sands--amsterdam",
+        "label": "",
+        "address": "Overschiestraat 186, 1062 XK",
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "lat": 52.34505,
+        "lng": 4.83562
+      }
+    ]
+  },
+  {
+    "id": "solidrun",
+    "name": "SolidRun",
+    "industry": "System-on-modules and network boards",
+    "website": "https://www.solid-run.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "solidrun--acre",
+        "label": "",
+        "address": "Mishmar HaYam 1, 2422100",
+        "city": "Acre",
+        "country": "Israel",
+        "lat": 32.92817,
+        "lng": 35.07564
       }
     ]
   },
@@ -3159,6 +5248,160 @@
         "country": "Switzerland",
         "lat": 46.16473,
         "lng": 6.10158
+      }
+    ]
+  },
+  {
+    "id": "streamunlimited",
+    "name": "StreamUnlimited",
+    "industry": "Embedded audio and streaming engineering",
+    "website": "https://streamunlimited.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "consumer",
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "streamunlimited--vienna",
+        "label": "",
+        "address": "Gutheil-Schoder-Gasse 10, 1100",
+        "city": "Vienna",
+        "country": "Austria",
+        "lat": 48.16324,
+        "lng": 16.33685
+      }
+    ]
+  },
+  {
+    "id": "swindon-silicon-systems",
+    "name": "Swindon Silicon Systems",
+    "industry": "Mixed-signal ASICs",
+    "website": "https://www.swindonsilicon.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "swindon-silicon-systems--swindon",
+        "label": "",
+        "address": "Interface Business Park, SN4 8SY",
+        "city": "Swindon",
+        "country": "United Kingdom",
+        "lat": 51.5376,
+        "lng": -1.88687
+      }
+    ]
+  },
+  {
+    "id": "synopsys",
+    "name": "Synopsys",
+    "industry": "Chip design and simulation software",
+    "website": "https://www.synopsys.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "software",
+      "systems"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "synopsys--darmstadt",
+        "label": "",
+        "address": "Birkenweg 14a, 64295",
+        "city": "Darmstadt",
+        "country": "Germany",
+        "lat": 49.86855,
+        "lng": 8.63992
+      }
+    ]
+  },
+  {
+    "id": "sys-tec-electronic",
+    "name": "SYS TEC electronic",
+    "industry": "Embedded control electronics",
+    "website": "https://www.systec-electronic.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "sys-tec-electronic--heinsdorfergrund",
+        "label": "",
+        "address": "Am Windrad 2, 08468",
+        "city": "Heinsdorfergrund",
+        "country": "Germany",
+        "lat": 50.59963,
+        "lng": 12.31557
+      }
+    ]
+  },
+  {
+    "id": "tasking",
+    "name": "TASKING",
+    "industry": "Embedded compilers and debug tools",
+    "website": "https://www.tasking.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "embedded",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "tasking--munich",
+        "label": "",
+        "address": "Streitfeldstraße 19, 81673",
+        "city": "Munich",
+        "country": "Germany",
+        "lat": 48.13166,
+        "lng": 11.61924
+      }
+    ]
+  },
+  {
+    "id": "te-connectivity",
+    "name": "TE Connectivity",
+    "industry": "Connectors, sensors and antennas",
+    "website": "https://www.te.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "rf",
+      "mechanical"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "te-connectivity--middletown",
+        "label": "",
+        "address": "3101 Fulling Mill Road, PA 17057",
+        "city": "Middletown",
+        "country": "United States",
+        "lat": 40.21502,
+        "lng": -74.91733
       }
     ]
   },
@@ -3420,6 +5663,33 @@
     ]
   },
   {
+    "id": "thales",
+    "name": "Thales",
+    "industry": "Aerospace, defence and digital security",
+    "website": "https://www.thalesgroup.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "defense",
+      "space",
+      "security",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "thales--meudon",
+        "label": "",
+        "address": "6 rue de la Verrerie, 92197",
+        "city": "Meudon",
+        "country": "France",
+        "lat": 48.81989,
+        "lng": 2.23642
+      }
+    ]
+  },
+  {
     "id": "thales-alenia-space-belgium",
     "name": "Thales Alenia Space Belgium",
     "industry": "Satellites",
@@ -3455,6 +5725,109 @@
     ]
   },
   {
+    "id": "the-antenna-company",
+    "name": "The Antenna Company",
+    "industry": "Antenna solutions",
+    "website": "https://antennacompany.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "telecom",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "the-antenna-company--eindhoven",
+        "label": "",
+        "address": "High Tech Campus 29, 5656 AE",
+        "city": "Eindhoven",
+        "country": "Netherlands",
+        "lat": 51.41166,
+        "lng": 5.45507
+      }
+    ]
+  },
+  {
+    "id": "toradex",
+    "name": "Toradex",
+    "industry": "System-on-modules",
+    "website": "https://www.toradex.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "toradex--horw",
+        "label": "",
+        "address": "Ebenaustrasse 10, 6048",
+        "city": "Horw",
+        "country": "Switzerland",
+        "lat": 47.01611,
+        "lng": 8.3076
+      }
+    ]
+  },
+  {
+    "id": "tq-systems",
+    "name": "TQ-Systems",
+    "industry": "Embedded modules and electronics services",
+    "website": "https://www.tq-group.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "tq-systems--seefeld",
+        "label": "",
+        "address": "Mühlstraße 2, 82229",
+        "city": "Seefeld",
+        "country": "Germany",
+        "lat": 48.05956,
+        "lng": 11.23802
+      }
+    ]
+  },
+  {
+    "id": "trenz-electronic",
+    "name": "Trenz Electronic",
+    "industry": "FPGA and SoC modules",
+    "website": "https://www.trenz-electronic.de/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "pcb",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "trenz-electronic--hullhorst",
+        "label": "",
+        "address": "Beendorfer Straße 23, 32609",
+        "city": "Hüllhorst",
+        "country": "Germany",
+        "lat": 52.26669,
+        "lng": 8.61283
+      }
+    ]
+  },
+  {
     "id": "tusk-ic",
     "name": "TUSK IC",
     "industry": "RF and mm-wave integrated circuit design",
@@ -3477,6 +5850,32 @@
         "country": "Belgium",
         "lat": 51.20534,
         "lng": 4.42601
+      }
+    ]
+  },
+  {
+    "id": "u-blox",
+    "name": "u-blox",
+    "industry": "Positioning and wireless modules and chips",
+    "website": "https://www.u-blox.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "embedded",
+      "asic"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "u-blox--thalwil",
+        "label": "",
+        "address": "Zürcherstrasse 68, 8800",
+        "city": "Thalwil",
+        "country": "Switzerland",
+        "lat": 47.28487,
+        "lng": 8.5656
       }
     ]
   },
@@ -3506,6 +5905,28 @@
     ]
   },
   {
+    "id": "vectis-ai",
+    "name": "Vectis.ai",
+    "industry": "Embedded world exhibitor",
+    "website": "https://vectis.ai/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "vectis-ai--tervuren",
+        "label": "",
+        "address": "Jezus Eiklaan 125, 3080",
+        "city": "Tervuren",
+        "country": "Belgium",
+        "lat": 50.81048,
+        "lng": 4.49573
+      }
+    ]
+  },
+  {
     "id": "vectronic-aerospace",
     "name": "VECTRONIC Aerospace",
     "industry": "Reaction wheels, star trackers, on-board electronics",
@@ -3529,6 +5950,31 @@
         "country": "Germany",
         "lat": 52.43031,
         "lng": 13.52598
+      }
+    ]
+  },
+  {
+    "id": "verum-software-tools",
+    "name": "Verum Software Tools",
+    "industry": "Model-based software design tools",
+    "website": "https://www.verum.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "embedded"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "verum-software-tools--helmond",
+        "label": "",
+        "address": "Automotive Campus 30, 5708 JZ",
+        "city": "Helmond",
+        "country": "Netherlands",
+        "lat": 51.47441,
+        "lng": 5.624
       }
     ]
   },
@@ -3575,6 +6021,32 @@
     ]
   },
   {
+    "id": "vision-components",
+    "name": "Vision Components",
+    "industry": "Embedded vision cameras",
+    "website": "https://www.vision-components.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "imaging",
+      "embedded",
+      "fpga"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "vision-components--ettlingen",
+        "label": "",
+        "address": "Ottostraße 2, 76275",
+        "city": "Ettlingen",
+        "country": "Germany",
+        "lat": 48.94337,
+        "lng": 8.39352
+      }
+    ]
+  },
+  {
     "id": "watt-well",
     "name": "Watt & Well",
     "industry": "Power electronics",
@@ -3600,6 +6072,31 @@
     ]
   },
   {
+    "id": "wind-river",
+    "name": "Wind River",
+    "industry": "Embedded operating systems",
+    "website": "https://www.windriver.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "wind-river--unterschlei-heim",
+        "label": "",
+        "address": "Emmy-Noether-Ring 24, 85716",
+        "city": "Unterschleißheim",
+        "country": "Germany",
+        "lat": 48.27577,
+        "lng": 11.55807
+      }
+    ]
+  },
+  {
     "id": "work-microwave",
     "name": "WORK Microwave",
     "industry": "RF and microwave electronics",
@@ -3613,6 +6110,58 @@
     ],
     "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
     "locations": []
+  },
+  {
+    "id": "wurth-elektronik-eisos",
+    "name": "Würth Elektronik eiSos",
+    "industry": "Electronic components",
+    "website": "https://www.we-online.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "power",
+      "rf"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "wurth-elektronik-eisos--waldenburg",
+        "label": "",
+        "address": "Max-Eyth-Straße 1, 74638",
+        "city": "Waldenburg",
+        "country": "Germany",
+        "lat": 49.19926,
+        "lng": 9.66264
+      }
+    ]
+  },
+  {
+    "id": "xiphera",
+    "name": "Xiphera",
+    "industry": "Hardware cryptography IP",
+    "website": "https://xiphera.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "asic",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "xiphera--espoo",
+        "label": "",
+        "address": "Tekniikantie 12, 02150",
+        "city": "Espoo",
+        "country": "Finland",
+        "lat": 60.18389,
+        "lng": 24.81426
+      }
+    ]
   },
   {
     "id": "xiphos",
@@ -3637,6 +6186,32 @@
         "country": "Canada",
         "lat": 45.51682,
         "lng": -73.57839
+      }
+    ]
+  },
+  {
+    "id": "xmos",
+    "name": "XMOS",
+    "industry": "Processors for audio and edge systems",
+    "website": "https://www.xmos.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "embedded",
+      "dsp"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "xmos--bristol",
+        "label": "",
+        "address": "5th Floor East, Programme, BS1 2LZ",
+        "city": "Bristol",
+        "country": "United Kingdom",
+        "lat": 51.44301,
+        "lng": -2.58166
       }
     ]
   }
