@@ -19124,6 +19124,62 @@
     ]
   },
   {
+    "id": "red-balloon-security",
+    "name": "Red Balloon Security",
+    "industry": "System and Application Software, Embedded Software for Data Security",
+    "website": "https://www.redballoonsecurity.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "red-balloon-security--new-york",
+        "label": "",
+        "address": "639 11th Ave 4th Floor, 10036",
+        "city": "New York",
+        "country": "United States",
+        "lat": 40.71273,
+        "lng": -74.00602
+      }
+    ]
+  },
+  {
+    "id": "red-pitaya",
+    "name": "Red Pitaya",
+    "industry": "Hardware, Embedded Computing Modules",
+    "website": "https://www.redpitaya.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "analog",
+      "software",
+      "hardware",
+      "test",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "red-pitaya--solkan",
+        "label": "",
+        "address": "Velika pot 21, 5250",
+        "city": "Solkan",
+        "country": "Slovenia",
+        "lat": 45.96791,
+        "lng": 13.6392
+      }
+    ]
+  },
+  {
     "id": "redwire",
     "name": "Redwire",
     "industry": "Satellites",
@@ -19315,6 +19371,80 @@
     ]
   },
   {
+    "id": "rilong-precision-mold",
+    "name": "RILONG PRECISION MOLD",
+    "industry": "System Development, Manufacturing",
+    "website": "https://www.rilong-mold.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "rilong-precision-mold--shenzhen",
+        "label": "",
+        "address": "A506, Building A, Baochengtai Jixiang Industrial Park, No.348 AiNan Road, Longgang District, 518172",
+        "city": "SHENZHEN",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "riselink-technologies",
+    "name": "RiseLink Technologies",
+    "industry": "Components, Systems",
+    "website": "https://riselink.ai/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "riselink-technologies--sacramento",
+        "label": "",
+        "address": "2108 N ST STE N, Sacramento, CA, 95816",
+        "city": "Sacramento",
+        "country": "United States",
+        "lat": 38.58106,
+        "lng": -121.49389
+      }
+    ]
+  },
+  {
+    "id": "ritdisplay",
+    "name": "RITDISPLAY",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.ritdisplay.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ritdisplay--hsinchu-county",
+        "label": "",
+        "address": "No. 12, Kuanfu N. Rd., Hukou, 30351",
+        "city": "Hsinchu County",
+        "country": "Taiwan",
+        "lat": 24.8267,
+        "lng": 121.01283
+      }
+    ]
+  },
+  {
     "id": "riverdi-display-manufacturer",
     "name": "Riverdi - Display Manufacturer",
     "industry": "Manufacturing, Hardware",
@@ -19339,6 +19469,115 @@
         "country": "Poland",
         "lat": 54.41364,
         "lng": 18.47
+      }
+    ]
+  },
+  {
+    "id": "rjy-display",
+    "name": "RJY Display",
+    "industry": "Hardware Development, Communications and M2M Modules",
+    "website": "https://www.rjydisplay.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "rjy-display--shenzhen",
+        "label": "",
+        "address": "",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "robustel",
+    "name": "Robustel",
+    "industry": "Communications and M2M Modules, Hardware",
+    "website": "https://www.robustel.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "software",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "robustel--guangzhou",
+        "label": "",
+        "address": "501, Building #2, 63 Yongan Road, Huangpu District, Guangzhou, 510530",
+        "city": "Guangzhou",
+        "country": "China",
+        "lat": 23.12884,
+        "lng": 113.25896
+      }
+    ]
+  },
+  {
+    "id": "rockchip-electronics",
+    "name": "Rockchip Electronics",
+    "industry": "Components, Embedded Computing Modules",
+    "website": "https://www.rock-chips.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "power",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "rockchip-electronics--fuzhou",
+        "label": "",
+        "address": "No.18 Building, No.89, Software, 350000",
+        "city": "Fuzhou",
+        "country": "China",
+        "lat": 26.0775,
+        "lng": 119.29182
+      }
+    ]
+  },
+  {
+    "id": "rocktouch-enterprise",
+    "name": "RockTouch Enterprise",
+    "industry": "Hardware, Components",
+    "website": "https://www.rocktouch.co/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "rocktouch-enterprise--tainan-city",
+        "label": "",
+        "address": "No. 91, Yanzhong St., Yongkang Dist., 710005",
+        "city": "Tainan City",
+        "country": "Taiwan",
+        "lat": 22.99213,
+        "lng": 120.18525
       }
     ]
   },
@@ -19405,6 +19644,37 @@
         "country": "Germany",
         "lat": 50.9417,
         "lng": 6.95252
+      }
+    ]
+  },
+  {
+    "id": "ropardo-software-engineering",
+    "name": "ROPARDO Software Engineering",
+    "industry": "Software Development, IoT Software",
+    "website": "https://www.ropardo.ro/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "test",
+      "security",
+      "imaging",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ropardo-software-engineering--sibiu",
+        "label": "",
+        "address": "2A Reconstructiei Street, 550129",
+        "city": "Sibiu",
+        "country": "Romania",
+        "lat": 45.79739,
+        "lng": 24.15192
       }
     ]
   },
@@ -19513,6 +19783,32 @@
     ]
   },
   {
+    "id": "ryoyo-electro-shanghai-co-ltd-shenzhen-branch",
+    "name": "Ryoyo Electro (Shanghai) Co., Ltd. Shenzhen Branch",
+    "industry": "Components, Hardware",
+    "website": "https://www.ryoyo.com.hk/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "ryoyo-electro-shanghai-co-ltd-shenzhen-branch--hong-kong",
+        "label": "",
+        "address": "Room 1507-8, The Metropolis Tower 10 Metropolis Drive, Hunghom, 888888",
+        "city": "Hong Kong",
+        "country": "China",
+        "lat": 22.34924,
+        "lng": 114.18578
+      }
+    ]
+  },
+  {
     "id": "s-i-e-system-industrie-electronic",
     "name": "S.I.E - System Industrie Electronic",
     "industry": "Systems, Hardware Development",
@@ -19535,6 +19831,37 @@
         "country": "Austria",
         "lat": 47.42227,
         "lng": 9.67111
+      }
+    ]
+  },
+  {
+    "id": "sag-rfid",
+    "name": "SAG RFID",
+    "industry": "Components, Manufacturing",
+    "website": "https://www.sag-rfid.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "rf",
+      "hardware",
+      "test",
+      "security",
+      "networking",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "sag-rfid--dali-dist-taichung-city",
+        "label": "",
+        "address": "No. 99, Renhuagong 2nd Rd., 412039",
+        "city": "Dali Dist., Taichung City",
+        "country": "Taiwan",
+        "lat": null,
+        "lng": null
       }
     ]
   },
@@ -19609,6 +19936,57 @@
         "country": "USA",
         "lat": 37.38973,
         "lng": -121.92946
+      }
+    ]
+  },
+  {
+    "id": "sapphire-technology",
+    "name": "SAPPHIRE Technology",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.sapphiretech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "sapphire-technology--shatin",
+        "label": "",
+        "address": "Unit 19101919, 19/F., Tower 2, 0000",
+        "city": "Shatin",
+        "country": "Hong Kong",
+        "lat": 22.38155,
+        "lng": 114.19047
+      }
+    ]
+  },
+  {
+    "id": "satoz",
+    "name": "SATOZ",
+    "industry": "Electromechanical Components, Software Development",
+    "website": "https://www.sat-sz.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "software",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "satoz--shenzhen",
+        "label": "",
+        "address": "No.27 Building, No.6 industrial zone, Guangming district, Shenzhen,China, 518132",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
       }
     ]
   },
@@ -19751,6 +20129,33 @@
     ]
   },
   {
+    "id": "sealevel-systems",
+    "name": "Sealevel Systems",
+    "industry": "Interface and Peripheral Modules, Embedded Computing Modules",
+    "website": "https://www.sealevel.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "analog",
+      "hardware",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "sealevel-systems--liberty",
+        "label": "",
+        "address": "2779 Greenville Highway, 29657",
+        "city": "Liberty",
+        "country": "United States",
+        "lat": 34.81086,
+        "lng": -82.65199
+      }
+    ]
+  },
+  {
     "id": "sealsq-ic-alps",
     "name": "SEALSQ & IC'Alps",
     "industry": "Secure microcontrollers and ASIC design",
@@ -19847,6 +20252,32 @@
         "country": "Germany",
         "lat": 48.56071,
         "lng": 8.85533
+      }
+    ]
+  },
+  {
+    "id": "seeed-studio-ai-hardware",
+    "name": "Seeed Studio AI Hardware",
+    "industry": "Hardware, Modules for Localization",
+    "website": "https://www.seeedstudio.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "seeed-studio-ai-hardware--shenzhen",
+        "label": "",
+        "address": "9F, Building G3, TCL International, 518052",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
       }
     ]
   },
@@ -20103,6 +20534,82 @@
     ]
   },
   {
+    "id": "shaanxi-rocktech-electronics-information-technology",
+    "name": "Shaanxi Rocktech Electronics Information Technology",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "http://en.rockemb.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shaanxi-rocktech-electronics-information-technology--xi-an",
+        "label": "",
+        "address": "No. 996, Tiangu 7th Road, New Software City, High-Tech Zone, Xi'an, China",
+        "city": "Xi'an",
+        "country": "China",
+        "lat": 34.261,
+        "lng": 108.94234
+      }
+    ]
+  },
+  {
+    "id": "shanghai-frequen-microelectronics",
+    "name": "Shanghai Frequen Microelectronics",
+    "industry": "Components, Hardware",
+    "website": "https://www.freqchip.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shanghai-frequen-microelectronics--shanghai",
+        "label": "",
+        "address": "5th Floor, Building 8, Lane 912, Bibo Road, Pudong District, 201203",
+        "city": "Shanghai",
+        "country": "China",
+        "lat": 31.23127,
+        "lng": 121.47002
+      }
+    ]
+  },
+  {
+    "id": "shanghai-neardi-technology",
+    "name": "Shanghai Neardi Technology",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.neardi.com/cms/en/index.html",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shanghai-neardi-technology--shanghai",
+        "label": "",
+        "address": "Room 807, Building 1, Lane 1505, Lianhang Road, Minhang District, Shanghai, 201100",
+        "city": "Shanghai",
+        "country": "China",
+        "lat": 31.23127,
+        "lng": 121.47002
+      }
+    ]
+  },
+  {
     "id": "shantou-goworld-display-germany",
     "name": "Shantou Goworld Display Germany",
     "industry": "Hardware, Optoelectronic Modules",
@@ -20123,6 +20630,728 @@
         "country": "Germany",
         "lat": 48.62394,
         "lng": 9.45032
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-anrecson-electronics",
+    "name": "Shenzhen Anrecson Electronics",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.anrecson.com.cn/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-anrecson-electronics--shenzhen",
+        "label": "",
+        "address": "Floor 7, Building 4,Yusheng Industrial Park, (Gushu Crossing), No.467 Section Xixiang, National Highway 107, XixiangStreet, Bao'an District, Shenzhen, 518126, China, 518126",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-av-display",
+    "name": "Shenzhen AV-Display",
+    "industry": "Embedded Computing Modules, Electronic Displays",
+    "website": "https://www.av-display.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-av-display--shenzhen",
+        "label": "",
+        "address": "39, Jin Yuan Road, 518115",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-cdtech-electronics",
+    "name": "SHENZHEN CDTECH ELECTRONICS",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.cdtech-display.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-cdtech-electronics--shenzhen",
+        "label": "",
+        "address": "7F, Bldg 2, Jiancang Technology Park, No.11 Songgang blvd,Bao'an, Shenzhen 518105 China, 518105",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-chenxiang-intelligent-technology",
+    "name": "Shenzhen Chenxiang Intelligent Technology",
+    "industry": "Embedded Computing Modules, Systems",
+    "website": "https://www.cenavapc.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-chenxiang-intelligent-technology--shenzhen",
+        "label": "",
+        "address": "401, No. 99-9 Dayang Road, Rentian Community, Fuhai Street, Bao'an District, 518100",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-coolkit-technology",
+    "name": "Shenzhen Coolkit Technology",
+    "industry": "IoT Software, Software Development",
+    "website": "https://www.coolkit.cn/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-coolkit-technology--shenzhen",
+        "label": "",
+        "address": "B29-4, 2nd Floor, 001,Semi-Basement Guanlong Mingyuan, No.6 Tongfa Road Xili Street, Nanshan District, 518000",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-dingsheng-intelligent-technology-co-ltd-dsipc",
+    "name": "Shenzhen Dingsheng Intelligent Technology Co., Ltd (DSIPC)",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.dsipc.com.cn/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-dingsheng-intelligent-technology-co-ltd-dsipc--shenzhen",
+        "label": "",
+        "address": "Room 404, Building 1, Runzhi R&D Center, No. 5, Xuehua Road, Xingdong Community, Xin'an Subdistrict, Bao'an District",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-edadoc-technology",
+    "name": "ShenZhen EDADOC Technology",
+    "industry": "Components, Hardware",
+    "website": "https://www.pcbdoc.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-edadoc-technology--shenzhen",
+        "label": "",
+        "address": "11 / F, Metro Fintech Building, 981 Shennan Avenue, Nanshan District, 51800",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-elsky-technoglogy",
+    "name": "SHENZHEN ELSKY TECHNOGLOGY",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.miniboard.cn/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-elsky-technoglogy--shenzhen",
+        "label": "",
+        "address": "8F，Building 7,KangliCity,Pingji Ave,Nanwan Street,Longgang District, 518000",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-feasycom",
+    "name": "Shenzhen Feasycom",
+    "industry": "Communications and M2M Modules, Hardware",
+    "website": "https://www.feasycom.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-feasycom--shenzhen",
+        "label": "",
+        "address": "Room 508, Building A, Fenghuang Zhigu,Tiezai Road, Gongle Community, Xixiang Street, Baoan District, Shenzhen, China, 508100",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-giec-digital",
+    "name": "Shenzhen GIEC digital",
+    "industry": "Embedded Computing Modules, Software Development",
+    "website": "http://www.giec.cn/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "security",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-giec-digital--shenzhen",
+        "label": "",
+        "address": "1st & 3rd Building, No. 26 Puzai Road, Pingdi Street, Longgang District, 518117",
+        "city": "SHENZHEN",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-hanzsung-technology",
+    "name": "Shenzhen Hanzsung Technology",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.hanzsung.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-hanzsung-technology--shenzhen",
+        "label": "",
+        "address": "5F, Bldg 6, Hengda Fashion Huigu (Zone A), FuLong Rd, Henglang Community, Dalang Strt, Longhua Dist., 518109",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-jingtai-lcd-module",
+    "name": "SHENZHEN JINGTAI LCD MODULE",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.jingtailcddisplay.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-jingtai-lcd-module--shenzhen",
+        "label": "",
+        "address": "Room 101, Factory Building A, Hengnan First Road, Guxing Community, Xixiang Street, Bao'an District, Shenzhen City, Guangdong Province, 518000",
+        "city": "SHENZHEN",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-kingspec-electronics-technology",
+    "name": "Shenzhen KingSpec Electronics Technology",
+    "industry": "Memory Modules, Hardware",
+    "website": "https://www.yansen-ssd.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-kingspec-electronics-technology--shenzhen",
+        "label": "",
+        "address": "20th/F, Block C, Digital Innovation Center, Minzhi Street, Longhua District., 518000",
+        "city": "SHENZHEN",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-mind-electronics-co",
+    "name": "SHENZHEN MIND ELECTRONICS CO.，",
+    "industry": "Embedded Computing Modules, Electronic Displays",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-mind-electronics-co--shenzhen",
+        "label": "",
+        "address": "Building 3, Fashion Brand Industrial Park, Ebu town, Shenshan Special Cooperation Zone,Shenzhen, 518000",
+        "city": "ShenZhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-minew-technologies",
+    "name": "Shenzhen Minew Technologies",
+    "industry": "Modules for Localization, Hardware",
+    "website": "https://www.minew.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-minew-technologies--shenzhen",
+        "label": "",
+        "address": "3rd Floor,I Building, Gangzhilong S No.6 QingLong Road, Qinghua Communi Longhua District, 518109",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-piesia-electronic-technology",
+    "name": "Shenzhen Piesia Electronic Technology",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://en.piesia.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-piesia-electronic-technology--shenzhen",
+        "label": "",
+        "address": "1-4/F,Building N,Xinwei 3rd Industrial Zone,Dalang Community,Longhua,Baoan District, 518100",
+        "city": "ShenZhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-rogin-electronics",
+    "name": "Shenzhen Rogin Electronics",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.rogin.com.cn/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-rogin-electronics--shenzhen",
+        "label": "",
+        "address": "B5 Building 26, Taoyuan Community, Yuanyiyuan, Xixiang Street, Bao'an District, Shenzhen, China, 518000",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-sinoseen-technology",
+    "name": "ShenZhen Sinoseen Technology",
+    "industry": "Embedded Vision, Hardware",
+    "website": "https://www.sinoseen.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-sinoseen-technology--shenzhen",
+        "label": "",
+        "address": "2nd Floor,Building C,No. 17, Chuangxin Industrial Park, Xintian Community, Guanhu Street, longhua district,shenzhen,China 518110, 518110",
+        "city": "ShenZhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-startek-electronic-technology",
+    "name": "Shenzhen Startek Electronic Technology",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.lcdlcd.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-startek-electronic-technology--shenzhen",
+        "label": "",
+        "address": "5/F,B Building,Hengshou Sci-Tech Park,111 Jinnan Road, Heshuikou Community,Guangming,Shenzhen, 518106,Guangdong,China, 5181006",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-techwinsemi-technology",
+    "name": "SHENZHEN TECHWINSEMI TECHNOLOGY",
+    "industry": "Memory Modules, Hardware",
+    "website": "https://www.twsc.com.cn/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-techwinsemi-technology--shenzhen",
+        "label": "",
+        "address": "Rooms 2301, 2401, 2501, Building 1, No.136 Zhongkang Road, Meilin Futian District, 518000",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-topway-technology",
+    "name": "SHENZHEN TOPWAY TECHNOLOGY",
+    "industry": "Components, Hardware",
+    "website": "https://www.topwaydisplay.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-topway-technology--shenzhen",
+        "label": "",
+        "address": "Bld.20,Zone5,Baiwangxin Industry Park,Songbai Rd.Nanshan Dist.,Shenzhen,Guangdong,China",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-union-image",
+    "name": "Shenzhen Union Image",
+    "industry": "Embedded Vision, Hardware",
+    "website": "https://www.unionimage.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-union-image--shenzhen",
+        "label": "",
+        "address": "Building A2,Dingbaohong Green High-Tech Park, Shiyan Street, Shenzhen, 518100",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-viewe-technology",
+    "name": "Shenzhen VIEWE Technology",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://viewedisplay.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-viewe-technology--shenzhen",
+        "label": "",
+        "address": "Building U3, Junxiang U8 Intelligent Manufacturing Industrial Park, Guxing Community, Xixiang Street, 518126",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-viewtech-electronics-technology",
+    "name": "Shenzhen ViewTech Electronics Technology",
+    "industry": "Memory Modules, Electronic Displays",
+    "website": "https://www.szviewtech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-viewtech-electronics-technology--shenzhen",
+        "label": "",
+        "address": "9F, 3C Block, Hua Qiang Technology Park, Guang Ming District, 518100",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-yisheng-technology",
+    "name": "Shenzhen Yisheng Technology",
+    "industry": "Embedded Computing Modules, IoT Software",
+    "website": "https://www.yishengtc.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-yisheng-technology--shenzhen",
+        "label": "",
+        "address": "6/F, Building H, R&D Center, Lixinhu Hi-Tech Industrial Park, Bao' an District, 518100",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-yousee-technology",
+    "name": "Shenzhen Yousee Technology",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.youseelcd.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-yousee-technology--shenzhen",
+        "label": "",
+        "address": "2F bldg D and 5F bldg C, Xixiang Hong Zhu Yong Qi Sci. Park, Baoan District, 518102",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-zheng-tong-ren-he-technology",
+    "name": "Shenzhen Zheng Tong Ren He Technology",
+    "industry": "Embedded Computing Modules, Manufacturing",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-zheng-tong-ren-he-technology--guangdong",
+        "label": "",
+        "address": "Zheng Tong Ren He Industrial Park, 518110",
+        "city": "Guangdong",
+        "country": "China",
+        "lat": 23.13577,
+        "lng": 113.19827
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-zhunyi-technology",
+    "name": "Shenzhen Zhunyi Technology",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.zhunyikeji.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shenzhen-zhunyi-technology--shenzhen",
+        "label": "",
+        "address": "2/3/7F Dongshan Plant, Huafeng 1st S&T Park, Xixiang Street, Bao''an District, 11111",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "shineworld-innovations",
+    "name": "SHINEWORLD INNOVATIONS",
+    "industry": "Hardware, Components",
+    "website": "https://www.swicn.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "shineworld-innovations--gongdong",
+        "label": "",
+        "address": "#1502, BUILDING A4, R&D CENTER, SONGSHAN LAKE INTELLIGENT VALLEY, LIAOBU, DONGGUAN, GUANGDONG, 523425, CHINA, 523425",
+        "city": "Gongdong",
+        "country": "China",
+        "lat": 25.59492,
+        "lng": 109.17621
       }
     ]
   },
@@ -20242,6 +21471,32 @@
     ]
   },
   {
+    "id": "signal-plus-technology",
+    "name": "SIGNAL PLUS TECHNOLOGY",
+    "industry": "Interface and Peripheral Modules, Hardware",
+    "website": "https://www.zxsignalplus.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "signal-plus-technology--shanghai",
+        "label": "",
+        "address": "Room 603-605, 30th BUILDING , No 69 GUIQING ROAD,XUHUI DISTRICT, 200233",
+        "city": "Shanghai",
+        "country": "China",
+        "lat": 31.23127,
+        "lng": 121.47002
+      }
+    ]
+  },
+  {
     "id": "silex-technology",
     "name": "Silex Technology",
     "industry": "Communications and M2M Modules, Hardware",
@@ -20301,6 +21556,30 @@
         "country": "Austria",
         "lat": 48.30591,
         "lng": 14.2862
+      }
+    ]
+  },
+  {
+    "id": "silicon-creations",
+    "name": "Silicon Creations",
+    "industry": "Services, Hardware Development",
+    "website": "https://www.siliconcr.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "silicon-creations--lawrenceville",
+        "label": "",
+        "address": "1745 North Brown Rd Suite 200, 30043",
+        "city": "Lawrenceville",
+        "country": "United States",
+        "lat": 33.95664,
+        "lng": -83.98901
       }
     ]
   },
