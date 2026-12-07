@@ -25604,6 +25604,88 @@
     ]
   },
   {
+    "id": "vantron-technology",
+    "name": "Vantron Technology",
+    "industry": "Embedded Computing Modules, Communications and M2M Modules",
+    "website": "https://vantrontech.us/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "rf",
+      "hardware",
+      "security",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "vantron-technology--fremont",
+        "label": "",
+        "address": "48434 Milmont Drive Fremont, 48434",
+        "city": "Fremont",
+        "country": "United States",
+        "lat": 37.46837,
+        "lng": -121.92302
+      }
+    ]
+  },
+  {
+    "id": "vayavya-labs-pvt",
+    "name": "Vayavya Labs Pvt",
+    "industry": "Operating Systems, Software Development",
+    "website": "https://vayavyalabs.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "vayavya-labs-pvt--belagavi",
+        "label": "",
+        "address": "\"Mangal\", 3rd Floor, CTS No. 5651 Khanapur Road Goaves Belgaum, Karnataka, 590001",
+        "city": "Belagavi",
+        "country": "India",
+        "lat": 16.15878,
+        "lng": 74.88886
+      }
+    ]
+  },
+  {
+    "id": "vecow",
+    "name": "Vecow",
+    "industry": "Embedded Computing Modules, Interface and Peripheral Modules",
+    "website": "https://www.vecow.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "analog",
+      "software",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "vecow--new-taipei-city",
+        "label": "",
+        "address": "3F, No. 10, Jiankang Rd., 23586",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
+      }
+    ]
+  },
+  {
     "id": "vectis-ai",
     "name": "Vectis.ai",
     "industry": "Embedded world exhibitor",
@@ -25680,6 +25762,55 @@
     ]
   },
   {
+    "id": "verisilicon",
+    "name": "VeriSilicon",
+    "industry": "System and Application Software, Artificial Intelligence",
+    "website": "https://www.verisilicon.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "verisilicon--san-jose",
+        "label": "",
+        "address": "2150 Gold Street, 95002",
+        "city": "San Jose",
+        "country": "United States",
+        "lat": 37.41964,
+        "lng": -121.974
+      }
+    ]
+  },
+  {
+    "id": "versalogic",
+    "name": "VersaLogic",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.versalogic.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "versalogic--tualatin",
+        "label": "",
+        "address": "10230 SW Spokane Ct., 97062",
+        "city": "Tualatin",
+        "country": "United States",
+        "lat": 45.38249,
+        "lng": -122.78184
+      }
+    ]
+  },
+  {
     "id": "verum-software-tools",
     "name": "Verum Software Tools",
     "industry": "Model-based software design tools",
@@ -25705,6 +25836,57 @@
     ]
   },
   {
+    "id": "via-labs",
+    "name": "VIA Labs",
+    "industry": "Components, Hardware Development",
+    "website": "https://www.via-labs.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "via-labs--new-taipei-city",
+        "label": "",
+        "address": "7F., No.529-1, Zhongzheng Rd. Xindian Dist., 231",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
+      }
+    ]
+  },
+  {
+    "id": "via-technologies",
+    "name": "VIA Technologies",
+    "industry": "System and Application Software, Embedded Computing Modules",
+    "website": "https://www.visviatech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "via-technologies--taipei",
+        "label": "",
+        "address": "8F, No. 533, Zhongzheng Rd. Xindian Dist., New Taipei City, 231",
+        "city": "Taipei",
+        "country": "Taiwan",
+        "lat": 25.03752,
+        "lng": 121.56368
+      }
+    ]
+  },
+  {
     "id": "viper-rf",
     "name": "VIPER RF",
     "industry": "RF and microwave electronics",
@@ -25718,6 +25900,35 @@
     ],
     "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
     "locations": []
+  },
+  {
+    "id": "vipulse-technology-kft",
+    "name": "Vipulse Technology KFT",
+    "industry": "Hardware, Components",
+    "website": "https://vipulsetech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "test",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "vipulse-technology-kft--budapest",
+        "label": "",
+        "address": "Szabadság tér 7 Bank Center Granite Tower, H-1054",
+        "city": "Budapest",
+        "country": "Hungary",
+        "lat": 47.49788,
+        "lng": 19.04024
+      }
+    ]
   },
   {
     "id": "virtual-vehicle-research",
@@ -25798,6 +26009,130 @@
     ]
   },
   {
+    "id": "visure-solutions",
+    "name": "Visure Solutions",
+    "industry": "Software, Tools",
+    "website": "https://www.visuresolutions.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "test"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "visure-solutions--san-francisco",
+        "label": "",
+        "address": "100 Pine Street, Suite 1250, 94111",
+        "city": "San Francisco",
+        "country": "United States",
+        "lat": 37.78794,
+        "lng": -122.40752
+      }
+    ]
+  },
+  {
+    "id": "vlg-technology",
+    "name": "VLG TECHNOLOGY",
+    "industry": "Hardware, Components",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "vlg-technology--shenzhen",
+        "label": "",
+        "address": "4/F, B5 Building, Taohuayuan Technology & Innovation Ecological Park, Xixiang, Baoan, 518102",
+        "city": "Shenzhen",
+        "country": "China",
+        "lat": 22.54457,
+        "lng": 114.05454
+      }
+    ]
+  },
+  {
+    "id": "vnopn-technology",
+    "name": "VNOPN TECHNOLOGY",
+    "industry": "Embedded Computing Modules, Hardware",
+    "website": "https://www.vnopn.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "vnopn-technology--xi-an",
+        "label": "",
+        "address": "No. 905B,Building D,Urban Gate,No. 1 Jinye Road,High-tech Zone,Xi'an City,Shaanxi Province,China, 710076",
+        "city": "Xi'an",
+        "country": "China",
+        "lat": 34.261,
+        "lng": 108.94234
+      }
+    ]
+  },
+  {
+    "id": "volburg",
+    "name": "Volburg",
+    "industry": "Manufacturing, Services",
+    "website": "https://www.volburg.lv/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "volburg--salaspils",
+        "label": "",
+        "address": "Meza str 2, LV-2169",
+        "city": "Salaspils",
+        "country": "Latvia",
+        "lat": 56.87384,
+        "lng": 24.33598
+      }
+    ]
+  },
+  {
+    "id": "vxt",
+    "name": "VXT",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.vxt.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "vxt--new-taipei-city",
+        "label": "",
+        "address": "12F, No.736, Zhongzheng Rd., Zhonghe Dist., 23511",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
+      }
+    ]
+  },
+  {
     "id": "wago",
     "name": "WAGO",
     "industry": "Energy Supply Modules, IoT Software",
@@ -25820,6 +26155,31 @@
         "country": "Germany",
         "lat": 52.29857,
         "lng": 8.92214
+      }
+    ]
+  },
+  {
+    "id": "wang-jun-electronics-technology",
+    "name": "Wang Jun Electronics Technology",
+    "industry": "Services, Manufacturing",
+    "website": "https://www.wangjuntech.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "wang-jun-electronics-technology--shanghai",
+        "label": "",
+        "address": "No.366 Huide Road, 201806",
+        "city": "Shanghai",
+        "country": "China",
+        "lat": 31.23127,
+        "lng": 121.47002
       }
     ]
   },
@@ -25849,6 +26209,33 @@
     ]
   },
   {
+    "id": "weebit-nano",
+    "name": "Weebit Nano",
+    "industry": "Memory Modules, System and Application Software",
+    "website": "https://www.weebit-nano.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "hardware",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "weebit-nano--hod-hasharon",
+        "label": "",
+        "address": "24 Hanagar St., 4527713",
+        "city": "Hod Hasharon",
+        "country": "Israel",
+        "lat": 32.1562,
+        "lng": 34.89304
+      }
+    ]
+  },
+  {
     "id": "welectron",
     "name": "Welectron",
     "industry": "Embedded Computing Modules, Hardware",
@@ -25874,6 +26261,34 @@
         "country": "Germany",
         "lat": 49.15753,
         "lng": 8.56895
+      }
+    ]
+  },
+  {
+    "id": "welink-solutions",
+    "name": "WeLink Solutions",
+    "industry": "Hardware, Operating Systems",
+    "website": "https://www.we-link.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "welink-solutions--new-taipei-city",
+        "label": "",
+        "address": "4F., No. 55, Ln 6, Chenglin Rd., 23677",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
       }
     ]
   },
@@ -25925,6 +26340,30 @@
     ]
   },
   {
+    "id": "willtron",
+    "name": "Willtron",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.willtron.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "willtron--new-taipei-city",
+        "label": "",
+        "address": "9F-1, No.230, Zhongxing N. St., Sanchong Dist., 241021",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
+      }
+    ]
+  },
+  {
     "id": "win-source-electronics",
     "name": "win source electronics",
     "industry": "Components, Memory Modules",
@@ -25955,6 +26394,30 @@
     ]
   },
   {
+    "id": "winbond-electronics",
+    "name": "Winbond Electronics",
+    "industry": "Hardware, Components",
+    "website": "https://www.winbond.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "winbond-electronics--hsinchu-county",
+        "label": "",
+        "address": "No. 539, Sec. 2, Wenxing Rd., 30274",
+        "city": "Hsinchu County",
+        "country": "Taiwan",
+        "lat": 24.8267,
+        "lng": 121.01283
+      }
+    ]
+  },
+  {
     "id": "wind-river",
     "name": "Wind River",
     "industry": "Embedded operating systems",
@@ -25976,6 +26439,122 @@
         "country": "Germany",
         "lat": 48.27577,
         "lng": 11.55807
+      }
+    ]
+  },
+  {
+    "id": "winmate",
+    "name": "Winmate",
+    "industry": "Embedded Computing Modules, Hardware Development",
+    "website": "https://www.winmate.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "winmate--new-taipei-city",
+        "label": "",
+        "address": "No. 18, Zhongxing S. St., Sanchong Dist, 24158",
+        "city": "New Taipei City",
+        "country": "Taiwan",
+        "lat": 25.0333,
+        "lng": 121.44059
+      }
+    ]
+  },
+  {
+    "id": "winstar-display",
+    "name": "WINSTAR Display",
+    "industry": "Hardware, Communications and M2M Modules",
+    "website": "https://www.winstar.com.tw/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "rf",
+      "software",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "winstar-display--taichung-city",
+        "label": "",
+        "address": "5F, No.31, Keya Rd., Daya Dist., 428",
+        "city": "Taichung City",
+        "country": "Taiwan",
+        "lat": 24.15858,
+        "lng": 120.64479
+      }
+    ]
+  },
+  {
+    "id": "wiznet",
+    "name": "WIZnet",
+    "industry": "IoT Software, Hardware",
+    "website": "https://www.wiznet.io/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "asic",
+      "rf",
+      "software",
+      "hardware",
+      "security",
+      "networking",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "wiznet--seongnam-si",
+        "label": "",
+        "address": "5F Humax Village, 216, 13595",
+        "city": "Seongnam-Si",
+        "country": "South Korea",
+        "lat": 37.42016,
+        "lng": 127.12621
+      }
+    ]
+  },
+  {
+    "id": "wolfssl",
+    "name": "wolfSSL",
+    "industry": "System and Application Software, Software",
+    "website": "https://www.wolfssl.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "security",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "wolfssl--edmonds",
+        "label": "",
+        "address": "10016 Edmonds Way Suite C-300, 98020",
+        "city": "Edmonds",
+        "country": "United States",
+        "lat": 47.81057,
+        "lng": -122.3775
       }
     ]
   },
@@ -26042,6 +26621,32 @@
         "country": "Germany",
         "lat": 49.19926,
         "lng": 9.66264
+      }
+    ]
+  },
+  {
+    "id": "xinsun-display-integration",
+    "name": "XINSUN DISPLAY INTEGRATION",
+    "industry": "Manufacturing, Hardware",
+    "website": "https://www.xsdisplays.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "hardware",
+      "manufacturing"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "xinsun-display-integration--hsinchu-county",
+        "label": "",
+        "address": "5F., No.32, Chenggong 13th St, 302050",
+        "city": "Hsinchu County",
+        "country": "Taiwan",
+        "lat": 24.8267,
+        "lng": 121.01283
       }
     ]
   },
@@ -26124,6 +26729,65 @@
     ]
   },
   {
+    "id": "xylon",
+    "name": "Xylon",
+    "industry": "Hardware, Hardware Development",
+    "website": "https://www.logicbricks.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "analog",
+      "software",
+      "hardware",
+      "test",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "xylon--zagreb",
+        "label": "",
+        "address": "Vodovodna ulica 20/1, 10000",
+        "city": "Zagreb",
+        "country": "Croatia",
+        "lat": 45.81123,
+        "lng": 15.94742
+      }
+    ]
+  },
+  {
+    "id": "yalantis",
+    "name": "Yalantis",
+    "industry": "Software Development, Hardware Development",
+    "website": "https://yalantis.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "pcb",
+      "software",
+      "hardware",
+      "test",
+      "security"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "yalantis--nicosia",
+        "label": "",
+        "address": "Arch. Makariou , 95, Office 102, 1071",
+        "city": "Nicosia",
+        "country": "Cyprus",
+        "lat": 35.17465,
+        "lng": 33.36388
+      }
+    ]
+  },
+  {
     "id": "yamaichi-electronics-deutschland",
     "name": "Yamaichi Electronics Deutschland",
     "industry": "Electromechanical Components, Hardware",
@@ -26148,6 +26812,56 @@
     ]
   },
   {
+    "id": "yeebo-display",
+    "name": "Yeebo Display",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.yeebodisplay.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "hardware",
+      "imaging"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "yeebo-display--hong-kong",
+        "label": "",
+        "address": "7/F, On Dak Industrial Building, 999077",
+        "city": "Hong Kong",
+        "country": "China",
+        "lat": 22.3631,
+        "lng": 114.13444
+      }
+    ]
+  },
+  {
+    "id": "yes-optoelectronics-group",
+    "name": "Yes Optoelectronics(Group)",
+    "industry": "Electronic Displays, Hardware",
+    "website": "https://www.yes-lcd.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "yes-optoelectronics-group--anshan-liaoning",
+        "label": "",
+        "address": "No. 288 Yueling Road, 114045",
+        "city": "Anshan, Liaoning",
+        "country": "China",
+        "lat": 40.82222,
+        "lng": 122.8275
+      }
+    ]
+  },
+  {
     "id": "ynvisible",
     "name": "Ynvisible",
     "industry": "Electronic Displays, Hardware",
@@ -26168,6 +26882,56 @@
         "country": "Portugal",
         "lat": 38.63579,
         "lng": -9.17917
+      }
+    ]
+  },
+  {
+    "id": "yuan-dean-scientific",
+    "name": "YUAN DEAN SCIENTIFIC",
+    "industry": "Energy Supply Modules, Components",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "hardware"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "yuan-dean-scientific--tainan-city",
+        "label": "",
+        "address": "No. 61, Keji 3rd Rd., Xiangong Vil., 70955",
+        "city": "Tainan City",
+        "country": "Taiwan",
+        "lat": 22.99213,
+        "lng": 120.18525
+      }
+    ]
+  },
+  {
+    "id": "yuge-wireless-internattonal-hong-kong",
+    "name": "YUGE WIRELESS INTERNATTONAL (HONG KONG)",
+    "industry": "Communications and M2M Modules, Hardware",
+    "website": "https://www.yuge-info.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "hardware",
+      "networking"
+    ],
+    "notes": "Exhibitor at embedded world 2027.",
+    "locations": [
+      {
+        "id": "yuge-wireless-internattonal-hong-kong--shanghai",
+        "label": "",
+        "address": "No. 204-1，Building 6, Lane 88, Shengrong Road, Pudong New Area, 200000",
+        "city": "SHANGHAI",
+        "country": "China",
+        "lat": 31.23127,
+        "lng": 121.47002
       }
     ]
   }
