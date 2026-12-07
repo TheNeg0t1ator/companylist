@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  applyDrafts, applyFilters, applyTable, buildRows, emptyDrafts, emptyTracking, haversineKm, inArea, jobMarkdown,
+  applyDrafts, applyFilters, applyTable, buildRows, emptyDrafts, emptyTracking, fillCoordinates, haversineKm, inArea,
+  jobMarkdown, mergeAdditions, staleJobs,
   mergeTracking, pointInGeoJSON, pruneDrafts, rowsToTracking, safeUrl, toCSV, trackingToRows, validateData,
 } from '../site/js/core.js';
 
@@ -104,4 +105,73 @@ test('validation catches broken references and bad links', () => {
   broken.companies[0].website = 'javascript:1';
   assert.equal(validateData(broken).length, 3);
   assert.deepEqual(validateData(data()), []);
+});
+
+const full = () => {
+  const d = data();
+  d.companies = d.companies.map((c) => ({
+    id: c.id, name: c.name, industry: '', website: '', careersUrl: '', email: '', phone: '', tags: c.tags, notes: '', locations: c.locations,
+  }));
+  return d;
+};
+
+test('additions create a company, its location and a listing', () => {
+  const r = mergeAdditions(full(), {
+    companies: [{ name: 'New Co', tags: ['RF'], locations: [{ city: 'Genk', country: 'Belgium' }] }],
+    jobs: [{ companyId: 'New Co', title: 'RF Engineer', url: 'https://x.test/rf', locationIds: ['new-co--genk'] }],
+  }, '2026-12-07');
+  assert.deepEqual(r.errors, []);
+  assert.deepEqual(r.added, { companies: ['New Co'], jobs: ['RF Engineer (New Co)'] });
+  assert.equal(r.companies[0].locations[0].lat, null);
+  assert.deepEqual(r.companies[0].tags, ['rf']);
+  assert.equal(r.jobs[0].id, 'new-co--rf-engineer');
+  assert.equal(r.jobs[0].checkedOn, '2026-12-07');
+});
+
+test('additions update matches instead of duplicating, keeping other fields', () => {
+  const r = mergeAdditions(full(), {
+    companies: [{ name: 'alpha', website: 'https://a.test', locations: [{ city: 'Ghent', country: 'BE' }] }],
+    jobs: [{ companyId: 'a', title: 'fpga engineer', status: 'closed' }],
+  }, '2026-12-07');
+  assert.deepEqual(r.errors, []);
+  assert.deepEqual(r.added, { companies: [], jobs: [] });
+  assert.equal(r.companies[0].id, 'a');
+  assert.equal(r.companies[0].locations.length, 3);
+  assert.deepEqual(r.companies[0].tags, ['space']);
+  assert.equal(r.jobs[0].id, 'a--1');
+  assert.equal(r.jobs[0].url, 'https://x.test');
+  assert.equal(r.jobs[0].status, 'closed');
+});
+
+test('additions report mistakes', () => {
+  const bad = (x) => mergeAdditions(full(), x, '2026-12-07').errors;
+  assert.match(bad({ companies: [{ name: 'X', careers_url: 'https://x.test' }] })[0], /unknown field/);
+  assert.match(bad({ jobs: [{ companyId: 'ghost', title: 'T' }] })[0], /unknown company/);
+  assert.match(bad({ jobs: [{ companyId: 'a', title: 'T', url: 'javascript:1' }] })[0], /url must start/);
+  assert.match(bad({ jobs: [{ companyId: 'a', title: 'T', locationIds: ['a--mars'] }] })[0], /unknown location/);
+  assert.match(bad([])[0], /must be an object/);
+});
+
+test('coordinates are looked up only for places with a town or street', async () => {
+  const companies = [{ name: 'C', locations: [loc('x', null, null), { ...loc('y', null, null), city: '', address: '' }, loc('z', 1, 2)] }];
+  const asked = [];
+  const missed = await fillCoordinates(companies, async (q) => { asked.push(q); return { lat: 5, lng: 6 }; }, 0);
+  assert.deepEqual(asked, ['x, BE']);
+  assert.deepEqual(missed, []);
+  assert.equal(companies[0].locations[0].lat, 5);
+});
+
+test('stale listings are the old or never checked ones that are not closed', () => {
+  const job = (id, checkedOn, status = 'open') => ({ id, checkedOn, status });
+  const due = staleJobs([job('new', '2026-12-01'), job('old', '2026-09-25'), job('never', ''), job('shut', '', 'closed')], 30, '2026-12-07');
+  assert.deepEqual(due.map((j) => j.id), ['never', 'old']);
+  assert.deepEqual(mergeAdditions(full(), { jobs: [{ id: 'a--1' }] }, '2026-12-07').jobs[0].checkedOn, '2026-12-07');
+});
+
+test('an unknown street falls back to the town', async () => {
+  const companies = [{ name: 'C', locations: [{ ...loc('x', null, null), address: 'Nowhere 1' }] }];
+  const asked = [];
+  await fillCoordinates(companies, async (q) => { asked.push(q); return asked.length > 1 ? { lat: 5, lng: 6 } : null; }, 0);
+  assert.deepEqual(asked, ['Nowhere 1, x, BE', 'x, BE']);
+  assert.equal(companies[0].locations[0].lng, 6);
 });

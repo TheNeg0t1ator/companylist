@@ -33,7 +33,39 @@ GitHub Pages sites are public (on a free plan the repository must be public too)
 Until you publish, changes live only in your browser. The site redeploys a minute or two after publishing.
 Without a token, use **Download data files instead** and replace the files in `site/data/`.
 
+**By asking Claude.**
+
+- In Claude Code, with this repository open (desktop, terminal or [claude.ai/code](https://claude.ai/code)):
+  "add Melexis' open embedded vacancies". [`CLAUDE.md`](CLAUDE.md) tells it to research, add, check, commit and push.
+- In any Claude chat that can read web pages: "read `https://<you>.github.io/<repo>/llms.txt` and add …".
+  It returns a JSON file; load it with **Add & data → Import additions**, check the preview and publish.
+
+## Keeping listings up to date
+
+Ask Claude Code, with this repository open: "recheck the listings older than a month". It opens each link, marks
+the listing open, closed or unknown, updates the **Checked** date and pushes. To only see what is due:
+
+```powershell
+npm run stale
+```
+
+## Other ways to add
+
+**From a file.** `npm run add -- additions.json` merges a file in the format of [`site/llms.txt`](site/llms.txt).
+
 **By hand.** Edit the two files below and push.
+
+Everything published is public, including pasted vacancy texts, which belong to whoever wrote them.
+
+## Giving someone you trust access
+
+**Settings → Collaborators → Add people.** They can then push to the repository (there is no review step),
+so Claude Code on their copy works the same way as on yours.
+
+For the site's **Publish** button they need their own token. GitHub's documentation lists fine-grained tokens as
+unable to write to another *person's* repository as a collaborator; if that fails for them, they need a classic
+token with the `public_repo` scope (broader: it covers all their public repositories), or you move the
+repository into a GitHub organisation.
 
 ## Data model
 

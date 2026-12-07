@@ -350,6 +350,184 @@ export function pruneDrafts(data, drafts) {
 export const draftCount = (d) =>
   Object.keys(d.companies).length + Object.keys(d.jobs).length + d.deletedCompanies.length + d.deletedJobs.length;
 
+// ---------- additions files (format described in site/llms.txt) ----------
+
+const COMPANY_TEXT = ['industry', 'website', 'careersUrl', 'email', 'phone', 'notes'];
+const LOCATION_TEXT = ['label', 'address', 'city', 'country'];
+const JOB_TEXT = ['level', 'url', 'description', 'details', 'addedOn', 'checkedOn'];
+const COMPANY_KEYS = ['id', 'name', ...COMPANY_TEXT, 'tags', 'locations'];
+const LOCATION_KEYS = ['id', ...LOCATION_TEXT, 'lat', 'lng'];
+const JOB_KEYS = ['id', 'companyId', 'locationIds', 'title', 'type', 'status', ...JOB_TEXT, 'tags'];
+
+/**
+ * Turn an additions file into the full company and job objects to save.
+ * Matching entries are updated; empty or missing fields keep their old value.
+ */
+export function mergeAdditions(data, additions, today) {
+  const errors = [];
+  const companies = new Map();
+  const jobs = new Map();
+  const added = { companies: [], jobs: [] };
+  const updated = { companies: [], jobs: [] };
+  const result = () => ({ companies: [...companies.values()], jobs: [...jobs.values()], added, updated, errors });
+
+  const isObject = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
+  const list = (value, name) => {
+    if (value === undefined) return [];
+    if (Array.isArray(value) && value.every(isObject)) return value;
+    errors.push(`"${name}" must be a list of objects`);
+    return [];
+  };
+  if (!isObject(additions)) {
+    errors.push('The file must be an object with "companies" and/or "jobs"');
+    return result();
+  }
+  for (const k of Object.keys(additions)) {
+    if (k !== 'companies' && k !== 'jobs') errors.push(`unknown top-level key "${k}"`);
+  }
+  const check = (x, keys, at) => {
+    for (const [k, v] of Object.entries(x)) {
+      if (!keys.includes(k)) errors.push(`${at}: unknown field "${k}"`);
+      else if (!['tags', 'locations', 'locationIds', 'lat', 'lng'].includes(k) && typeof v !== 'string') {
+        errors.push(`${at}: "${k}" must be text`);
+      }
+    }
+    for (const k of ['tags', 'locationIds']) {
+      if (x[k] !== undefined && !(Array.isArray(x[k]) && x[k].every((v) => typeof v === 'string'))) {
+        errors.push(`${at}: "${k}" must be a list of text`);
+      }
+    }
+  };
+  const text = (next, old) => (typeof next === 'string' && next.trim() ? next.trim() : old || '');
+  const tags = (value) => (Array.isArray(value) ? parseTags(value.join(',')) : []);
+
+  const allCompanies = () => new Map([...data.companies.map((c) => [c.id, c]), ...companies]);
+  const findCompany = (ref) => {
+    const all = allCompanies();
+    const key = slug(ref || '');
+    return all.get(ref) || (key ? [...all.values()].find((c) => c.id === key || slug(c.name) === key) : undefined);
+  };
+
+  for (const [i, input] of list(additions.companies, 'companies').entries()) {
+    const at = `companies[${i}]`;
+    check(input, COMPANY_KEYS, at);
+    if (errors.length) continue;
+    const old = findCompany(input.id) || findCompany(input.name);
+    const name = text(input.name, old?.name);
+    const id = old?.id || slug(input.id || name);
+    if (!name || !id) {
+      errors.push(`${at}: a new company needs a name`);
+      continue;
+    }
+    const locations = (old?.locations || []).map((l) => ({ ...l }));
+    for (const [n, loc] of list(input.locations, `${at}.locations`).entries()) {
+      check(loc, LOCATION_KEYS, `${at}.locations[${n}]`);
+      const place = (l) => slug(`${l.city || ''} ${l.country || ''}`);
+      let target = locations.find((l) => (loc.id ? l.id === loc.id : place(loc) && place(l) === place(loc)));
+      const moved = target && ['address', 'city', 'country'].some((k) => text(loc[k]) && text(loc[k]) !== target[k]);
+      if (!target) {
+        const base = loc.id || `${id}--${slug(loc.city || loc.label || loc.country || 'location')}`;
+        target = { id: uniqueId(base, new Set(locations.map((l) => l.id))), label: '', address: '', city: '', country: '', lat: null, lng: null };
+        locations.push(target);
+      }
+      for (const k of LOCATION_TEXT) target[k] = text(loc[k], target[k]);
+      if (Number.isFinite(loc.lat) && Number.isFinite(loc.lng)) Object.assign(target, { lat: loc.lat, lng: loc.lng });
+      else if (moved) Object.assign(target, { lat: null, lng: null }); // old pin no longer matches
+    }
+    const company = { id, name };
+    for (const k of COMPANY_TEXT) company[k] = text(input[k], old?.[k]);
+    const { notes } = company;
+    delete company.notes;
+    Object.assign(company, { tags: [...new Set([...(old?.tags || []), ...tags(input.tags)])], notes, locations });
+    if (!data.companies.some((c) => c.id === id)) {
+      if (!added.companies.includes(name)) added.companies.push(name);
+    } else if (JSON.stringify(company) === JSON.stringify(old)) continue;
+    else if (!updated.companies.includes(name)) updated.companies.push(name);
+    companies.set(id, company);
+  }
+
+  const allJobs = () => [...new Map([...data.jobs.map((j) => [j.id, j]), ...jobs]).values()];
+  for (const [i, input] of list(additions.jobs, 'jobs').entries()) {
+    const at = `jobs[${i}]`;
+    check(input, JOB_KEYS, at);
+    if (errors.length) continue;
+    let old = input.id ? allJobs().find((j) => j.id === input.id) : undefined;
+    const company = findCompany(input.companyId || old?.companyId);
+    if (!company) {
+      errors.push(`${at}: unknown company "${input.companyId || ''}" (add it under "companies" first)`);
+      continue;
+    }
+    const title = text(input.title, old?.title);
+    if (!title) {
+      errors.push(`${at}: a new listing needs a title`);
+      continue;
+    }
+    old ||= allJobs().find((j) => j.companyId === company.id && slug(j.title) === slug(title));
+    const id = old?.id
+      || uniqueId(input.id || `${company.id}--${slug(title).slice(0, 60)}`, new Set(allJobs().map((j) => j.id)));
+    const filled = Object.fromEntries(JOB_TEXT.map((k) => [k, text(input[k], old?.[k])]));
+    const job = {
+      id,
+      companyId: company.id,
+      locationIds: input.locationIds?.length ? input.locationIds : old?.locationIds || [],
+      title,
+      type: text(input.type, old?.type || 'vacancy'),
+      level: filled.level,
+      status: text(input.status, old?.status || 'open'),
+      url: filled.url,
+      tags: input.tags?.length ? tags(input.tags) : old?.tags || [],
+      description: filled.description,
+      details: filled.details,
+      addedOn: filled.addedOn || today,
+      checkedOn: text(input.checkedOn, today),
+    };
+    const published = data.jobs.find((j) => j.id === id);
+    if (!published) added.jobs.push(`${title} (${company.name})`);
+    else if (JSON.stringify(job) === JSON.stringify(published)) continue;
+    else updated.jobs.push(`${title} (${company.name})`);
+    jobs.set(id, job);
+  }
+
+  if (!errors.length) {
+    const drafts = { ...emptyDrafts(), companies: Object.fromEntries(companies), jobs: Object.fromEntries(jobs) };
+    errors.push(...validateData(applyDrafts(data, drafts)));
+  }
+  return result();
+}
+
+/** Fill in missing coordinates, one polite request at a time. Returns places that were not found. */
+export async function fillCoordinates(companies, geocode, pause = 1100) {
+  const missed = [];
+  let first = true;
+  for (const company of companies) {
+    for (const l of company.locations) {
+      if (hasCoords(l) || !(l.address || l.city)) continue; // a bare country gets no pin
+      // try the street first, then settle for the town centre
+      const queries = [...new Set([[l.address, l.city, l.country], [l.city, l.country]]
+        .filter((parts) => parts[0])
+        .map((parts) => parts.filter(Boolean).join(', ')))];
+      let hit = null;
+      for (const query of queries) {
+        if (!first) await new Promise((r) => setTimeout(r, pause));
+        first = false;
+        hit = await geocode(query).catch(() => null);
+        if (hit) break;
+      }
+      if (hit) Object.assign(l, { lat: hit.lat, lng: hit.lng });
+      else missed.push(`${company.name}: ${queries[0]}`);
+    }
+  }
+  return missed;
+}
+
+/** Listings not marked closed whose last check is more than `days` ago (or unknown), oldest first. */
+export function staleJobs(jobs, days, today) {
+  const cutoff = new Date(Date.parse(today) - days * 86400000).toISOString().slice(0, 10);
+  return jobs
+    .filter((j) => j.status !== 'closed' && (!j.checkedOn || j.checkedOn < cutoff))
+    .sort((a, b) => (a.checkedOn || '').localeCompare(b.checkedOn || ''));
+}
+
 // ---------- validation ----------
 
 export function validateData({ companies, jobs }) {

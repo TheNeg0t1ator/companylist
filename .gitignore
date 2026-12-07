@@ -2,5 +2,8 @@
 private/
 my-tracking*.json
 
+# scratch input for "npm run add"
+additions*.json
+
 node_modules/
 .claude/settings.local.json

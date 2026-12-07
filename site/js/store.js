@@ -79,6 +79,17 @@ export const store = {
     this.drafts.deletedJobs = this.drafts.deletedJobs.filter((id) => id !== job.id);
     this.refresh();
   },
+  saveMany(companies, jobs) {
+    for (const c of companies) {
+      this.drafts.companies[c.id] = c;
+      this.drafts.deletedCompanies = this.drafts.deletedCompanies.filter((id) => id !== c.id);
+    }
+    for (const j of jobs) {
+      this.drafts.jobs[j.id] = j;
+      this.drafts.deletedJobs = this.drafts.deletedJobs.filter((id) => id !== j.id);
+    }
+    this.refresh();
+  },
   deleteJob(id) {
     delete this.drafts.jobs[id];
     if (this.published.jobs.some((j) => j.id === id)) this.drafts.deletedJobs.push(id);

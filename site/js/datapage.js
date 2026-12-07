@@ -1,5 +1,6 @@
 // "Data & account" page: add, publish, export, back up, sign in.
 import { account } from './account.js';
+import { importAdditions } from './additions.js';
 import { buildRows, companiesCSV, draftCount, jobsCSV } from './core.js';
 import { download, h, toast } from './dom.js';
 import { editCompany, editJob } from './forms.js';
@@ -107,7 +108,8 @@ export function createDataPage() {
       card('Add',
         h('div', { class: 'actions' },
           h('button', { type: 'button', class: 'primary', onClick: () => editJob(null) }, '+ New listing'),
-          h('button', { type: 'button', onClick: () => editCompany(null) }, '+ New company'))),
+          h('button', { type: 'button', onClick: () => editCompany(null) }, '+ New company'),
+          h('button', { type: 'button', onClick: () => importAdditions() }, 'Import additions (.json)'))),
 
       card(`Publish (${pending} unpublished)`,
         h('p', { class: 'hint' }, 'Changes are kept in this browser until you publish them to the repository.'),
