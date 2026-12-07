@@ -1,0 +1,339 @@
+{
+  "adacore": {
+    "careersUrl": "https://www.adacore.com/careers"
+  },
+  "aerospacelab": {
+    "careersUrl": "https://www.ectro.space/careers"
+  },
+  "antwerp-space": {
+    "website": "https://www.antwerpspace.be/"
+  },
+  "apple": {
+    "careersUrl": "https://www.apple.com/careers/us/"
+  },
+  "axelera-ai": {
+    "website": "https://axelera.ai/",
+    "careersUrl": "https://axelera.ai/careers",
+    "board": {
+      "type": "ashby",
+      "id": "axelera"
+    }
+  },
+  "barco": {
+    "careersUrl": "https://jobs.barco.com/",
+    "board": {
+      "type": "successfactors",
+      "id": "https://jobs.barco.com"
+    }
+  },
+  "beckhoff-automation": {
+    "careersUrl": "https://www.beckhoff.com/en-en/company/job-opportunities/"
+  },
+  "bosch": {
+    "careersUrl": "https://www.bosch.com/careers/"
+  },
+  "bradford-space": {
+    "website": "https://www.bradford-space.com/"
+  },
+  "brightsight": {
+    "careersUrl": "https://www.brightsight.com/careers"
+  },
+  "cicor-group": {
+    "careersUrl": "https://www.cicor.com/en/wearecicor/"
+  },
+  "clicktouch": {
+    "careersUrl": "https://clicktouch.eu/en/job/"
+  },
+  "congatec": {
+    "careersUrl": "https://www.congatec.com/en/congatec/career/career-at-congatec/"
+  },
+  "csem": {
+    "careersUrl": "https://www.csem.ch/en/jobs/"
+  },
+  "dekimo": {
+    "careersUrl": "https://www.dekimo.com/jobs/"
+  },
+  "deltatec": {
+    "careersUrl": "https://jobs.deltatec.be/"
+  },
+  "dolphin-semiconductor": {
+    "careersUrl": "https://careers.dolphin-semiconductor.com/",
+    "board": {
+      "type": "teamtailor",
+      "id": "https://careers.dolphin-semiconductor.com"
+    }
+  },
+  "dream-chip": {
+    "careersUrl": "https://www.dreamchip.de/career"
+  },
+  "dspace": {
+    "careersUrl": "https://www.dspace.com/en/pub/home/career.cfm"
+  },
+  "e-peas": {
+    "careersUrl": "https://e-peas.com/careers/"
+  },
+  "ed-a": {
+    "careersUrl": "https://jobs.edna.eu/"
+  },
+  "edgx": {
+    "website": "https://www.edgx.space/",
+    "careersUrl": "https://www.edgx.space/join-team"
+  },
+  "emlix": {
+    "careersUrl": "https://emlix.com/de/unternehmen/career/"
+  },
+  "emproof": {
+    "careersUrl": "https://emproof.com/en/careers"
+  },
+  "enclustra": {
+    "careersUrl": "https://www.enclustra.com/en/company/jobs/"
+  },
+  "ensilica": {
+    "careersUrl": "https://www.ensilica.com/",
+    "board": {
+      "type": "bamboohr",
+      "id": "ensilica"
+    }
+  },
+  "etas": {
+    "careersUrl": "https://www.etas.com/en/about-etas/careers-at-etas/careers/overview/"
+  },
+  "evs": {
+    "website": "https://evs.com/",
+    "careersUrl": "https://evs.com/company/careers/open-positions"
+  },
+  "ginzinger-electronic-systems": {
+    "careersUrl": "https://www.ginzinger.com/en/career/"
+  },
+  "granite-river-labs-belgium": {
+    "careersUrl": "https://www.graniteriverlabs.com/en-us/careers"
+  },
+  "grinn": {
+    "careersUrl": "https://grinn-global.com/about/career"
+  },
+  "helbling-technik": {
+    "careersUrl": "https://helbling.ch/en/career/jobs"
+  },
+  "hema-electronic": {
+    "careersUrl": "https://karriere.hema.de/"
+  },
+  "hilscher": {
+    "careersUrl": "https://www.hilscher.com/career/job-offers"
+  },
+  "iav": {
+    "careersUrl": "https://www.iav.com/career/",
+    "board": {
+      "type": "workable",
+      "id": "iav-automotive-engineering"
+    }
+  },
+  "icsense": {
+    "careersUrl": "https://www.icsense.com/careers/"
+  },
+  "igalia": {
+    "careersUrl": "https://www.igalia.com/jobs/"
+  },
+  "imec": {
+    "careersUrl": "https://www.imec-int.com/en/careers"
+  },
+  "intel": {
+    "careersUrl": "https://www.intel.com/content/www/us/en/jobs/life-at-intel.html"
+  },
+  "intopix": {
+    "website": "https://www.intopix.com/",
+    "careersUrl": "https://www.intopix.com/jobs"
+  },
+  "isispace": {
+    "website": "https://www.isispace.nl/",
+    "careersUrl": "https://careers.isispace.nl/"
+  },
+  "kontron": {
+    "careersUrl": "https://www.kontron.com/en/group/careers"
+  },
+  "kvaser": {
+    "careersUrl": "https://career.kvaser.com/",
+    "board": {
+      "type": "teamtailor",
+      "id": "https://career.kvaser.com"
+    }
+  },
+  "lattice-semiconductor": {
+    "careersUrl": "https://www.latticesemi.com/careers"
+  },
+  "lauterbach": {
+    "careersUrl": "https://career.lauterbach.com/"
+  },
+  "magics-technologies": {
+    "website": "https://magics.tech/"
+  },
+  "melexis": {
+    "website": "https://www.melexis.com/en"
+  },
+  "menta": {
+    "careersUrl": "https://www.menta-efpga.com/efpga-careers/"
+  },
+  "microsys-electronics": {
+    "careersUrl": "https://microsys.de/career/"
+  },
+  "mindcet": {
+    "website": "https://www.mindcet.com/",
+    "careersUrl": "https://www.mindcet.com/careers"
+  },
+  "nxp-semiconductors": {
+    "website": "https://www.nxp.com/",
+    "careersUrl": "https://www.nxp.com/company/about-nxp/careers:CAREERS"
+  },
+  "onsemi": {
+    "careersUrl": "https://www.onsemi.com/careers/professionals/career-opportunities"
+  },
+  "pengutronix": {
+    "careersUrl": "https://pengutronix.de/de/jobs.html"
+  },
+  "phytec": {
+    "careersUrl": "https://www.phytec.de/unternehmen/karriere/"
+  },
+  "pico-technology": {
+    "careersUrl": "https://careers.picotech.com/",
+    "board": {
+      "type": "bamboohr",
+      "id": "picotech"
+    }
+  },
+  "prodrive-technologies": {
+    "careersUrl": "https://careers.prodrive-technologies.com/"
+  },
+  "prophesee": {
+    "careersUrl": "https://careers.prophesee.ai/",
+    "board": {
+      "type": "teamtailor",
+      "id": "https://careers.prophesee.ai"
+    }
+  },
+  "psicontrol": {
+    "careersUrl": "https://www.psicontrol.com/en/working-psicontrol"
+  },
+  "qinetiq-space": {
+    "careersUrl": "https://careers.qinetiq.com/",
+    "board": {
+      "type": "successfactors",
+      "id": "https://careers.qinetiq.com"
+    }
+  },
+  "qt-group": {
+    "careersUrl": "https://www.qt.io/careers"
+  },
+  "qualinx": {
+    "careersUrl": "https://www.qualinx.io/careers/jobs",
+    "board": {
+      "type": "recruitee",
+      "id": "qualinx"
+    }
+  },
+  "redwire": {
+    "careersUrl": "https://careers.rdw.com/jobs/search/kruibeke-be"
+  },
+  "sealsq-ic-alps": {
+    "careersUrl": "https://www.sealsq.com/about/careers/job-offers"
+  },
+  "segger": {
+    "careersUrl": "https://www.segger.com/about-us/job-offers/"
+  },
+  "septentrio": {
+    "careersUrl": "https://jobsatseptentrio.hire.trakstar.com/"
+  },
+  "sequans-communications": {
+    "careersUrl": "https://sequans.com/careers/"
+  },
+  "ses": {
+    "careersUrl": "https://careers.ses.com/",
+    "board": {
+      "type": "successfactors",
+      "id": "https://careers.ses.com"
+    }
+  },
+  "siemens": {
+    "careersUrl": "https://www.siemens.com/en-gb/company/jobs/"
+  },
+  "silicon-austria-labs": {
+    "careersUrl": "https://career.silicon-austria-labs.com/"
+  },
+  "simera-sense": {
+    "website": "https://simera-sense.com/",
+    "careersUrl": "https://simera-sense.com/careers/",
+    "board": {
+      "type": "breezy",
+      "id": "simera-sense"
+    }
+  },
+  "sioux": {
+    "website": "https://www.siouxtechnologies.com/",
+    "careersUrl": "https://vacancy.sioux.eu/"
+  },
+  "sofics": {
+    "website": "https://www.sofics.com/",
+    "careersUrl": "https://sofics.com/careers/"
+  },
+  "solectrix": {
+    "careersUrl": "https://solectrix.de/en/career/"
+  },
+  "spacebel": {
+    "website": "https://www.spacebel.com/",
+    "careersUrl": "https://career.spacebel.com/en/index.aspx"
+  },
+  "spectricity": {
+    "website": "https://spectricity.com/",
+    "careersUrl": "https://spectricity.com/about-us/careers/"
+  },
+  "spherical": {
+    "careersUrl": "https://spherical.breezy.hr/",
+    "board": {
+      "type": "breezy",
+      "id": "spherical"
+    }
+  },
+  "synopsys": {
+    "careersUrl": "https://careers.synopsys.com/"
+  },
+  "sys-tec-electronic": {
+    "careersUrl": "https://www.systec-electronic.com/unternehmen/karriere"
+  },
+  "te-connectivity": {
+    "careersUrl": "https://careers.te.com/"
+  },
+  "technolution": {
+    "website": "https://www.technolution.com/",
+    "careersUrl": "https://www.technolution.com/career/"
+  },
+  "televic": {
+    "careersUrl": "https://careers.televic.com/?utm_source=televic.com"
+  },
+  "thales": {
+    "careersUrl": "https://thales.wd3.myworkdayjobs.com/Careers",
+    "board": {
+      "type": "workday",
+      "id": "thales.wd3/Careers"
+    }
+  },
+  "thales-alenia-space-belgium": {
+    "skip": true
+  },
+  "the-antenna-company": {
+    "careersUrl": "https://www.antennacompany.com/about/careers/"
+  },
+  "tq-systems": {
+    "careersUrl": "https://www.tq-group.com/de/unternehmen/karriere/stellenangebote/"
+  },
+  "trenz-electronic": {
+    "careersUrl": "https://www.trenz-electronic.de/Unternehmen/Karriere/"
+  },
+  "tusk-ic": {
+    "website": "https://www.tusk-ic.com/",
+    "careersUrl": "https://tusk-ic.com/careers/"
+  },
+  "vision-components": {
+    "careersUrl": "https://www.vision-components.com/jobs/"
+  },
+  "wind-river": {
+    "careersUrl": "https://www.windriver.com/company/careers"
+  }
+}

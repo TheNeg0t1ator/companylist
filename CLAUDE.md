@@ -38,6 +38,13 @@ For "check the old listings", "update the jobs" and the like:
 5. Report what was closed, what is unknown, and any new relevant vacancies seen on the same pages (add those
    only if asked).
 
+## Finding new vacancies
+
+`npm run scrape` (or `npm run scrape -- <company ids>`) reads careers pages and writes `additions-jobs.json`.
+It matches on titles only, so read the list before importing it: drop off-topic titles and wrong places.
+Then apply, check, commit and push as in steps 4 to 7 above. `scrape-report.json` says what each site gave;
+fix a careers page in `scripts/jobs/sources.json`.
+
 ## Privacy
 
 The site is public. Never commit `private/` or put personal data (addresses of people, private contacts,

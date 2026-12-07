@@ -6,6 +6,7 @@
     "start": "node scripts/serve.mjs",
     "add": "node scripts/add.mjs",
     "stale": "node scripts/stale.mjs",
+    "scrape": "node scripts/scrape.mjs",
     "validate": "node scripts/validate.mjs",
     "test": "node --test"
   }

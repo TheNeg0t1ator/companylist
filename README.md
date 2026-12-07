@@ -49,6 +49,26 @@ the listing open, closed or unknown, updates the **Checked** date and pushes. To
 npm run stale
 ```
 
+## Finding new vacancies
+
+```powershell
+npm run scrape
+```
+
+This visits the careers page or job board of every company that has a website, keeps the electronics, embedded,
+firmware, FPGA, PCB, RF, chip and test jobs in Europe, and writes them to `additions-jobs.json`. All Benelux
+matches are kept, and up to five per company elsewhere (`-- --max-elsewhere 20` for more). Name company ids to
+look at only those: `npm run scrape -- melexis easics`. Nothing is published until you import the file:
+
+```powershell
+npm run add -- additions-jobs.json
+```
+
+It also marks a listing closed when it has vanished from a job board that could be read completely.
+It matches on job titles, so skim the result. It cannot see every site: pages built entirely by scripts and
+sites whose `robots.txt` refuses automated visits are skipped; `scrape-report.json` says what happened per
+company. A wrong or missing careers page can be corrected in `scripts/jobs/sources.json`.
+
 ## Other ways to add
 
 **From a file.** `npm run add -- additions.json` merges a file in the format of [`site/llms.txt`](site/llms.txt).

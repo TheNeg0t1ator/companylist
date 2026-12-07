@@ -2,8 +2,9 @@
 private/
 my-tracking*.json
 
-# scratch input for "npm run add"
+# scratch input for "npm run add", and the scraper's report
 additions*.json
+scrape-report.json
 
 node_modules/
 .claude/settings.local.json
