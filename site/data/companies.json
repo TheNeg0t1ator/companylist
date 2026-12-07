@@ -15,11 +15,11 @@
       {
         "id": "2ndspace--faenza",
         "label": "",
-        "address": "",
+        "address": "Corso Mazzini 55, 48018",
         "city": "Faenza",
         "country": "Italy",
-        "lat": 44.28556,
-        "lng": 11.88321
+        "lat": 44.2869,
+        "lng": 11.88067
       }
     ]
   },
@@ -41,11 +41,11 @@
       {
         "id": "3d-plus--buc",
         "label": "",
-        "address": "",
+        "address": "Rue Hélène Boucher 408, 78530",
         "city": "Buc",
         "country": "France",
-        "lat": 48.77393,
-        "lng": 2.1259
+        "lat": 48.76535,
+        "lng": 2.12346
       }
     ]
   },
@@ -68,11 +68,11 @@
       {
         "id": "aac-clyde-space--uppsala",
         "label": "",
-        "address": "",
+        "address": "Dag Hammarskjölds väg 48, 751 83",
         "city": "Uppsala",
         "country": "Sweden",
-        "lat": 59.85861,
-        "lng": 17.63874
+        "lat": 59.84275,
+        "lng": 17.64273
       }
     ]
   },
@@ -93,11 +93,11 @@
       {
         "id": "actia-aerospace--toulouse",
         "label": "",
-        "address": "",
+        "address": "5 Rue Jorge Semprun, 31400",
         "city": "Toulouse",
         "country": "France",
-        "lat": 43.60446,
-        "lng": 1.44424
+        "lat": 43.55215,
+        "lng": 1.45913
       }
     ]
   },
@@ -118,47 +118,11 @@
       {
         "id": "advanced-space-power-equipment-asp--salem",
         "label": "",
-        "address": "",
+        "address": "Am Wasserstall 2, 88682",
         "city": "Salem",
         "country": "Germany",
-        "lat": 47.76667,
-        "lng": 9.29741
-      }
-    ]
-  },
-  {
-    "id": "aerospacelab",
-    "name": "Aerospacelab",
-    "industry": "Satellite maker",
-    "website": "",
-    "careersUrl": "https://www.aerospacelab.com/jobs",
-    "email": "",
-    "phone": "",
-    "tags": [
-      "space",
-      "pcb",
-      "fpga",
-      "embedded"
-    ],
-    "notes": "Space Tech Expo Europe 2026, stand M35. Designs in-house: Yes.",
-    "locations": [
-      {
-        "id": "aerospacelab--mont-saint-guibert",
-        "label": "",
-        "address": "",
-        "city": "Mont-Saint-Guibert",
-        "country": "Belgium",
-        "lat": 50.63656,
-        "lng": 4.6127
-      },
-      {
-        "id": "aerospacelab--france",
-        "label": "",
-        "address": "",
-        "city": "",
-        "country": "France",
-        "lat": null,
-        "lng": null
+        "lat": 47.75554,
+        "lng": 9.30467
       }
     ]
   },
@@ -178,11 +142,11 @@
       {
         "id": "aes-aircraft-elektro-elektronik-system--bremen",
         "label": "",
-        "address": "",
+        "address": "Hanna-Kunath-Straße 33, 28199",
         "city": "Bremen",
         "country": "Germany",
-        "lat": 53.07582,
-        "lng": 8.80716
+        "lat": 53.05291,
+        "lng": 8.7747
       }
     ]
   },
@@ -204,11 +168,11 @@
       {
         "id": "alen-space--nigran",
         "label": "",
-        "address": "",
+        "address": "Rúa das Pontes 6, 36350",
         "city": "Nigrán",
         "country": "Spain",
-        "lat": 42.14252,
-        "lng": -8.78801
+        "lat": 42.13367,
+        "lng": -8.79333
       }
     ]
   },
@@ -230,11 +194,11 @@
       {
         "id": "alpha-data-parallel-systems--edinburgh",
         "label": "",
-        "address": "",
+        "address": "Dundee Street 160, EH11 1DQ",
         "city": "Edinburgh",
         "country": "UK",
-        "lat": 55.95335,
-        "lng": -3.18837
+        "lat": 55.94057,
+        "lng": -3.21973
       }
     ]
   },
@@ -256,11 +220,11 @@
       {
         "id": "antwerp-space--hoboken",
         "label": "",
-        "address": "",
+        "address": "Berkenrodelei 33, 2660",
         "city": "Hoboken",
         "country": "Belgium",
-        "lat": 51.17949,
-        "lng": 4.36178
+        "lat": 51.17872,
+        "lng": 4.34923
       }
     ]
   },
@@ -283,11 +247,11 @@
       {
         "id": "apple--munich",
         "label": "",
-        "address": "",
+        "address": "Arnulfstraße 19, 80335",
         "city": "Munich",
         "country": "Germany",
-        "lat": 48.13711,
-        "lng": 11.57538
+        "lat": 48.14267,
+        "lng": 11.55171
       }
     ]
   },
@@ -308,11 +272,11 @@
       {
         "id": "argotec--turin",
         "label": "",
-        "address": "",
+        "address": "Via Cervino 52, 10155",
         "city": "Turin",
         "country": "Italy",
-        "lat": 45.06776,
-        "lng": 7.68249
+        "lat": 45.09179,
+        "lng": 7.68232
       }
     ]
   },
@@ -398,11 +362,11 @@
       {
         "id": "axelera-ai--eindhoven",
         "label": "",
-        "address": "",
+        "address": "High Tech Campus, 5656 AE",
         "city": "Eindhoven",
         "country": "Netherlands",
-        "lat": 51.43926,
-        "lng": 5.47863
+        "lat": 51.41001,
+        "lng": 5.4546
       }
     ]
   },
@@ -423,11 +387,11 @@
       {
         "id": "barco--kortrijk",
         "label": "",
-        "address": "",
+        "address": "Beneluxpark 21, 8500",
         "city": "Kortrijk",
         "country": "Belgium",
-        "lat": 50.82764,
-        "lng": 3.26599
+        "lat": 50.79823,
+        "lng": 3.2755
       }
     ]
   },
@@ -462,11 +426,11 @@
       {
         "id": "bradford-space--netherlands",
         "label": "",
-        "address": "",
-        "city": "",
+        "address": "De Wijper 26, 4726 TG",
+        "city": "Heerle",
         "country": "Netherlands",
-        "lat": null,
-        "lng": null
+        "lat": 51.51075,
+        "lng": 4.37071
       },
       {
         "id": "bradford-space--luxembourg",
@@ -496,11 +460,11 @@
       {
         "id": "bright-ascension--edinburgh",
         "label": "",
-        "address": "",
+        "address": "Orchard Brae House, 30 Queensferry Road, EH4 2HS",
         "city": "Edinburgh",
         "country": "UK",
-        "lat": 55.95335,
-        "lng": -3.18837
+        "lat": 55.95536,
+        "lng": -3.22351
       }
     ]
   },
@@ -520,11 +484,11 @@
       {
         "id": "c3s-electronics-development--budapest",
         "label": "",
-        "address": "",
+        "address": "Könyves Kálmán körút 12-14, 1097",
         "city": "Budapest",
         "country": "Hungary",
-        "lat": 47.48185,
-        "lng": 19.14491
+        "lat": 47.47088,
+        "lng": 19.08414
       }
     ]
   },
@@ -547,11 +511,11 @@
       {
         "id": "caeleste--mechelen",
         "label": "",
-        "address": "",
+        "address": "Hendrik Consciencestraat 1B, 2800",
         "city": "Mechelen",
         "country": "Belgium",
-        "lat": 51.02814,
-        "lng": 4.48035
+        "lat": 51.01978,
+        "lng": 4.48253
       }
     ]
   },
@@ -573,11 +537,11 @@
       {
         "id": "cistelaier--modena",
         "label": "",
-        "address": "",
+        "address": "Viale Marcello Finzi 587, 41122",
         "city": "Modena",
         "country": "Italy",
-        "lat": 44.53847,
-        "lng": 10.93596
+        "lat": 44.66566,
+        "lng": 10.9366
       }
     ]
   },
@@ -628,11 +592,11 @@
       {
         "id": "creonic--kaiserslautern",
         "label": "",
-        "address": "",
+        "address": "DFKI Plaza, 67663",
         "city": "Kaiserslautern",
         "country": "Germany",
-        "lat": 49.44322,
-        "lng": 7.769
+        "lat": 49.42958,
+        "lng": 7.75146
       }
     ]
   },
@@ -653,7 +617,7 @@
       {
         "id": "creotech-instruments--piaseczno",
         "label": "",
-        "address": "",
+        "address": "ul. Jana Pawła II 66, 05-500",
         "city": "Piaseczno",
         "country": "Poland",
         "lat": 52.07474,
@@ -680,11 +644,11 @@
       {
         "id": "critical-software--coimbra",
         "label": "",
-        "address": "",
+        "address": "Rua do Arnado, 3000-060",
         "city": "Coimbra",
         "country": "Portugal",
-        "lat": 40.21119,
-        "lng": -8.42915
+        "lat": 40.21282,
+        "lng": -8.43419
       }
     ]
   },
@@ -704,7 +668,7 @@
       {
         "id": "cubespace--stellenbosch",
         "label": "",
-        "address": "",
+        "address": "10 Elektron Road, Technopark, 7600",
         "city": "Stellenbosch",
         "country": "South Africa",
         "lat": -33.93444,
@@ -747,11 +711,11 @@
       {
         "id": "deltatec--ans",
         "label": "",
-        "address": "",
+        "address": "Rue Gilles Magnée 92, 4430",
         "city": "Ans",
         "country": "Belgium",
-        "lat": 50.65287,
-        "lng": 5.54061
+        "lat": 50.66158,
+        "lng": 5.52863
       }
     ]
   },
@@ -773,11 +737,11 @@
       {
         "id": "dream-chip--waalre",
         "label": "",
-        "address": "",
+        "address": "Burgemeester Mollaan 70, 5582 CK",
         "city": "Waalre",
         "country": "Netherlands",
-        "lat": 51.38567,
-        "lng": 5.46612
+        "lat": 51.40142,
+        "lng": 5.47651
       }
     ]
   },
@@ -799,11 +763,11 @@
       {
         "id": "dsi-aerospace-technologie--bremen",
         "label": "",
-        "address": "",
+        "address": "Otto-Lilienthal-Straße 1, 28199",
         "city": "Bremen",
         "country": "Germany",
-        "lat": 53.07582,
-        "lng": 8.80716
+        "lat": 53.05589,
+        "lng": 8.78151
       }
     ]
   },
@@ -825,11 +789,56 @@
       {
         "id": "easics--leuven",
         "label": "",
-        "address": "",
+        "address": "Diestsevest 32/2B, 3000",
         "city": "Leuven",
         "country": "Belgium",
-        "lat": 50.8792,
-        "lng": 4.70117
+        "lat": 50.88441,
+        "lng": 4.71146
+      }
+    ]
+  },
+  {
+    "id": "aerospacelab",
+    "name": "Ectro (formerly Aerospacelab)",
+    "industry": "Satellite maker",
+    "website": "https://www.ectro.space/",
+    "careersUrl": "https://www.ectro.space/careers",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space",
+      "pcb",
+      "fpga",
+      "embedded"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand M35. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "aerospacelab--mont-saint-guibert",
+        "label": "",
+        "address": "Rue André Dumont 14b, 1435",
+        "city": "Mont-Saint-Guibert",
+        "country": "Belgium",
+        "lat": 50.65756,
+        "lng": 4.62909
+      },
+      {
+        "id": "aerospacelab--france",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "France",
+        "lat": null,
+        "lng": null
+      },
+      {
+        "id": "aerospacelab--charleroi",
+        "label": "Satellite factory (Marcinelle)",
+        "address": "",
+        "city": "Charleroi",
+        "country": "Belgium",
+        "lat": 50.38204,
+        "lng": 4.4397
       }
     ]
   },
@@ -849,11 +858,11 @@
       {
         "id": "edge-aerospace--luxembourg",
         "label": "",
-        "address": "",
+        "address": "9 Rue du Laboratoire, L-1911 Luxembourg",
         "city": "",
         "country": "Luxembourg",
-        "lat": null,
-        "lng": null
+        "lat": 49.60419,
+        "lng": 6.13669
       }
     ]
   },
@@ -874,11 +883,11 @@
       {
         "id": "edgx--ghent",
         "label": "",
-        "address": "",
+        "address": "Moutstraat 54, 9000",
         "city": "Ghent",
         "country": "Belgium",
-        "lat": 51.05383,
-        "lng": 3.72501
+        "lat": 51.02989,
+        "lng": 3.73743
       }
     ]
   },
@@ -898,11 +907,11 @@
       {
         "id": "eidel--eidsvoll",
         "label": "",
-        "address": "",
+        "address": "Smed Hagens veg 11, 2080",
         "city": "Eidsvoll",
         "country": "Norway",
-        "lat": 60.4163,
-        "lng": 11.25554
+        "lat": 60.3278,
+        "lng": 11.27418
       }
     ]
   },
@@ -924,11 +933,11 @@
       {
         "id": "elekonta-marek--gerlingen",
         "label": "",
-        "address": "",
+        "address": "Carl-Zeiss-Straße 11, 70839",
         "city": "Gerlingen",
         "country": "Germany",
-        "lat": 48.79839,
-        "lng": 9.06244
+        "lat": 48.80794,
+        "lng": 9.07261
       }
     ]
   },
@@ -950,11 +959,11 @@
       {
         "id": "elfi-electronics--agliana",
         "label": "",
-        "address": "",
+        "address": "Via Prato 42, 51031",
         "city": "Agliana",
         "country": "Italy",
-        "lat": 43.90382,
-        "lng": 11.0034
+        "lat": 43.91217,
+        "lng": 10.99317
       }
     ]
   },
@@ -976,7 +985,7 @@
       {
         "id": "elvia-electronics--coutances",
         "label": "",
-        "address": "",
+        "address": "1 Avenue d'Ochsenfurt, 50200",
         "city": "Coutances",
         "country": "France",
         "lat": 49.04779,
@@ -1003,11 +1012,11 @@
       {
         "id": "embedded-brains--puchheim",
         "label": "",
-        "address": "",
+        "address": "Dornierstraße 4, 82178",
         "city": "Puchheim",
         "country": "Germany",
-        "lat": 48.17049,
-        "lng": 11.35264
+        "lat": 48.16218,
+        "lng": 11.3396
       }
     ]
   },
@@ -1040,8 +1049,8 @@
     "id": "emtronix",
     "name": "EmTroniX",
     "industry": "Satellite electronics",
-    "website": "https://emtronix.lu/",
-    "careersUrl": "https://emtronix.lu/jobs/",
+    "website": "https://anywaves.com/",
+    "careersUrl": "https://anywaves.com/about-us/join-us/",
     "email": "",
     "phone": "",
     "tags": [
@@ -1051,16 +1060,16 @@
       "rf",
       "manufacturing"
     ],
-    "notes": "Space Tech Expo Europe 2026, stand J45. Designs in-house: Yes + service.",
+    "notes": "Space Tech Expo Europe 2026, stand J45. Designs in-house: Yes + service. Part of Anywaves since 2026.",
     "locations": [
       {
         "id": "emtronix--hautcharage",
         "label": "",
-        "address": "",
+        "address": "5 Rue Bommel, L-4940",
         "city": "Hautcharage",
         "country": "Luxembourg",
-        "lat": 49.5759,
-        "lng": 5.9098
+        "lat": 49.56791,
+        "lng": 5.93434
       }
     ]
   },
@@ -1109,11 +1118,11 @@
       {
         "id": "erems--flourens",
         "label": "",
-        "address": "",
+        "address": "Chemin de la Madeleine 13, 31130",
         "city": "Flourens",
         "country": "France",
-        "lat": 43.59474,
-        "lng": 1.56209
+        "lat": 43.59958,
+        "lng": 1.54342
       }
     ]
   },
@@ -1130,7 +1139,17 @@
       "fpga"
     ],
     "notes": "",
-    "locations": []
+    "locations": [
+      {
+        "id": "evs--seraing",
+        "label": "",
+        "address": "Rue Bois Saint-Jean 16, 4102",
+        "city": "Seraing",
+        "country": "Belgium",
+        "lat": 50.5938,
+        "lng": 5.56142
+      }
+    ]
   },
   {
     "id": "fentiss",
@@ -1151,11 +1170,11 @@
       {
         "id": "fentiss--valencia",
         "label": "",
-        "address": "",
+        "address": "Camino de Vera s/n, 46022",
         "city": "Valencia",
         "country": "Spain",
-        "lat": 39.46971,
-        "lng": -0.37634
+        "lat": 39.48358,
+        "lng": -0.34758
       }
     ]
   },
@@ -1177,20 +1196,20 @@
       {
         "id": "frontgrade-incl-gaisler--gothenburg",
         "label": "",
-        "address": "",
+        "address": "Kungsgatan 12, 411 19",
         "city": "Gothenburg",
         "country": "Sweden",
-        "lat": 57.70723,
-        "lng": 11.96702
+        "lat": 57.70325,
+        "lng": 11.95962
       },
       {
         "id": "frontgrade-incl-gaisler--colorado-springs",
         "label": "",
-        "address": "",
+        "address": "4350 Centennial Boulevard, CO 80907",
         "city": "Colorado Springs",
         "country": "USA",
-        "lat": 38.83396,
-        "lng": -104.82535
+        "lat": 38.86074,
+        "lng": -104.83216
       }
     ]
   },
@@ -1212,11 +1231,36 @@
       {
         "id": "gomspace--aalborg",
         "label": "",
-        "address": "",
+        "address": "Ribevej, 9220",
         "city": "Aalborg",
         "country": "Denmark",
-        "lat": 57.04626,
-        "lng": 9.92153
+        "lat": 57.02269,
+        "lng": 9.97819
+      }
+    ]
+  },
+  {
+    "id": "granite-river-labs-belgium",
+    "name": "Granite River Labs Belgium",
+    "industry": "Electronics test and compliance lab",
+    "website": "https://graniteriverlabs.com/",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "test",
+      "hardware"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "granite-river-labs-belgium--genk",
+        "label": "",
+        "address": "Rootenstraat 25 box 11, 3600",
+        "city": "Genk",
+        "country": "Belgium",
+        "lat": 50.96521,
+        "lng": 5.50273
       }
     ]
   },
@@ -1238,11 +1282,11 @@
       {
         "id": "group-acb--dendermonde",
         "label": "",
-        "address": "",
+        "address": "Vosmeer 3, 9200",
         "city": "Dendermonde",
         "country": "Belgium",
-        "lat": 51.03123,
-        "lng": 4.09811
+        "lat": 51.03004,
+        "lng": 4.13512
       }
     ]
   },
@@ -1302,20 +1346,20 @@
       {
         "id": "icsense--leuven",
         "label": "",
-        "address": "",
+        "address": "Gaston Geenslaan 14, 3001",
         "city": "Leuven",
         "country": "Belgium",
-        "lat": 50.8792,
-        "lng": 4.70117
+        "lat": 50.865,
+        "lng": 4.66786
       },
       {
         "id": "icsense--ghent",
         "label": "",
-        "address": "",
+        "address": "Technologiepark-Zwijnaarde 122, 9052",
         "city": "Ghent",
         "country": "Belgium",
-        "lat": 51.05383,
-        "lng": 3.72501
+        "lat": 51.01341,
+        "lng": 3.70938
       }
     ]
   },
@@ -1337,11 +1381,11 @@
       {
         "id": "ideas-integrated-detector-electronics--oslo",
         "label": "",
-        "address": "",
+        "address": "Maridalsveien 323C, 0872",
         "city": "Oslo",
         "country": "Norway",
-        "lat": 59.91333,
-        "lng": 10.73897
+        "lat": 59.955,
+        "lng": 10.76211
       }
     ]
   },
@@ -1364,20 +1408,20 @@
       {
         "id": "imec--leuven",
         "label": "",
-        "address": "",
+        "address": "Kapeldreef 75, 3001",
         "city": "Leuven",
         "country": "Belgium",
-        "lat": 50.8792,
-        "lng": 4.70117
+        "lat": 50.86539,
+        "lng": 4.67956
       },
       {
         "id": "imec--eindhoven",
         "label": "",
-        "address": "",
+        "address": "High Tech Campus 31, 5656 AE",
         "city": "Eindhoven",
         "country": "Netherlands",
-        "lat": 51.43926,
-        "lng": 5.47863
+        "lat": 51.41346,
+        "lng": 5.45633
       }
     ]
   },
@@ -1413,11 +1457,11 @@
       {
         "id": "infineon--neubiberg",
         "label": "",
-        "address": "",
+        "address": "Am Campeon 1-15, 85579",
         "city": "Neubiberg",
         "country": "Germany",
-        "lat": 48.07699,
-        "lng": 11.66151
+        "lat": 48.0808,
+        "lng": 11.61534
       }
     ]
   },
@@ -1439,11 +1483,11 @@
       {
         "id": "ingeniars--pisa",
         "label": "",
-        "address": "",
+        "address": "Via Ponte a Piglieri 8, 56121",
         "city": "Pisa",
         "country": "Italy",
-        "lat": 43.71594,
-        "lng": 10.40186
+        "lat": 43.70759,
+        "lng": 10.38501
       }
     ]
   },
@@ -1465,11 +1509,11 @@
       {
         "id": "innoflight--san-diego",
         "label": "",
-        "address": "",
+        "address": "9985 Pacific Heights Blvd, CA 92121",
         "city": "San Diego",
         "country": "USA",
-        "lat": 32.71571,
-        "lng": -117.16383
+        "lat": 32.90156,
+        "lng": -117.1907
       }
     ]
   },
@@ -1493,11 +1537,11 @@
       {
         "id": "intelligentia--benevento",
         "label": "",
-        "address": "",
+        "address": "Via del Pomerio 7, 82100",
         "city": "Benevento",
         "country": "Italy",
-        "lat": 41.24763,
-        "lng": 14.70571
+        "lat": 41.13316,
+        "lng": 14.77778
       }
     ]
   },
@@ -1519,11 +1563,11 @@
       {
         "id": "intersoft-electronics--olen",
         "label": "",
-        "address": "",
+        "address": "Lammerdries-Oost 27, 2250",
         "city": "Olen",
         "country": "Belgium",
-        "lat": 51.14386,
-        "lng": 4.85973
+        "lat": 51.14994,
+        "lng": 4.9137
       }
     ]
   },
@@ -1546,11 +1590,11 @@
       {
         "id": "intopix--mont-saint-guibert",
         "label": "",
-        "address": "",
+        "address": "Rue Émile Francqui 9, 1435",
         "city": "Mont-Saint-Guibert",
         "country": "Belgium",
-        "lat": 50.63656,
-        "lng": 4.6127
+        "lat": 50.659,
+        "lng": 4.62328
       }
     ]
   },
@@ -1571,11 +1615,11 @@
       {
         "id": "iris-technology-corporation--irvine",
         "label": "",
-        "address": "",
+        "address": "2811 McGaw Avenue, CA 92614",
         "city": "Irvine",
         "country": "USA",
-        "lat": 33.6857,
-        "lng": -117.82598
+        "lat": 33.68617,
+        "lng": -117.83272
       }
     ]
   },
@@ -1595,11 +1639,11 @@
       {
         "id": "isispace--delft",
         "label": "",
-        "address": "",
+        "address": "Motorenweg 23, 2623 CR",
         "city": "Delft",
         "country": "Netherlands",
-        "lat": 52.0114,
-        "lng": 4.35839
+        "lat": 51.98931,
+        "lng": 4.36296
       }
     ]
   },
@@ -1620,7 +1664,7 @@
       {
         "id": "jaltek--luton",
         "label": "",
-        "address": "",
+        "address": "Unit 13 Sundon Business Park, Dencora Way, LU3 3HP",
         "city": "Luton",
         "country": "UK",
         "lat": 51.87844,
@@ -1710,11 +1754,11 @@
       {
         "id": "kongsberg-nanoavionics--vilnius",
         "label": "",
-        "address": "",
+        "address": "Mokslininkų g. 2A, 08412",
         "city": "Vilnius",
         "country": "Lithuania",
-        "lat": 54.68705,
-        "lng": 25.28291
+        "lat": 54.7533,
+        "lng": 25.26677
       }
     ]
   },
@@ -1737,11 +1781,11 @@
       {
         "id": "kp-labs--gliwice",
         "label": "",
-        "address": "",
+        "address": "Bojkowska 37J, 44-100",
         "city": "Gliwice",
         "country": "Poland",
-        "lat": 50.29411,
-        "lng": 18.66573
+        "lat": 50.27817,
+        "lng": 18.68577
       }
     ]
   },
@@ -1763,7 +1807,7 @@
       {
         "id": "logitech--lausanne",
         "label": "",
-        "address": "",
+        "address": "EPFL Quartier de l'Innovation, Daniel Borel Innovation Center, 1015",
         "city": "Lausanne",
         "country": "Switzerland",
         "lat": 46.52183,
@@ -1789,11 +1833,11 @@
       {
         "id": "luminex--genk",
         "label": "",
-        "address": "",
+        "address": "Slamstraat 13, 3600",
         "city": "Genk",
         "country": "Belgium",
-        "lat": 50.96549,
-        "lng": 5.50015
+        "lat": 51.01551,
+        "lng": 5.5127
       }
     ]
   },
@@ -1814,11 +1858,11 @@
       {
         "id": "magics-technologies--geel",
         "label": "",
-        "address": "",
+        "address": "Cipalstraat 3, 2440",
         "city": "Geel",
         "country": "Belgium",
-        "lat": 51.16108,
-        "lng": 4.99032
+        "lat": 51.15209,
+        "lng": 4.99544
       }
     ]
   },
@@ -1839,7 +1883,7 @@
       {
         "id": "mb-elettronica--cortona",
         "label": "",
-        "address": "",
+        "address": "Zona Industriale Vallone 35, 52044",
         "city": "Cortona",
         "country": "Italy",
         "lat": 43.2753,
@@ -1866,11 +1910,11 @@
       {
         "id": "melexis--tessenderlo",
         "label": "",
-        "address": "",
+        "address": "Transportstraat 1, 3980",
         "city": "Tessenderlo",
         "country": "Belgium",
-        "lat": 51.06762,
-        "lng": 5.08786
+        "lat": 51.06907,
+        "lng": 5.14379
       }
     ]
   },
@@ -1892,11 +1936,11 @@
       {
         "id": "microchip-technology--chandler",
         "label": "",
-        "address": "",
+        "address": "2355 West Chandler Boulevard, AZ 85224",
         "city": "Chandler",
         "country": "USA",
-        "lat": 33.3062,
-        "lng": -111.84118
+        "lat": 33.30407,
+        "lng": -111.88356
       }
     ]
   },
@@ -1919,11 +1963,11 @@
       {
         "id": "microtec--ramonville-saint-agne",
         "label": "",
-        "address": "",
+        "address": "2 Rue Hermès, 31520",
         "city": "Ramonville-Saint-Agne",
         "country": "France",
-        "lat": 43.54605,
-        "lng": 1.47491
+        "lat": 43.552,
+        "lng": 1.48372
       }
     ]
   },
@@ -1947,11 +1991,11 @@
       {
         "id": "mindcet--leuven",
         "label": "",
-        "address": "",
+        "address": "Romeinse straat 10, 3001",
         "city": "Leuven",
         "country": "Belgium",
-        "lat": 50.8792,
-        "lng": 4.70117
+        "lat": 50.84515,
+        "lng": 4.73603
       }
     ]
   },
@@ -1973,11 +2017,11 @@
       {
         "id": "n7-space--warsaw",
         "label": "",
-        "address": "",
+        "address": "ul. Puławska 145, 02-715",
         "city": "Warsaw",
         "country": "Poland",
-        "lat": 52.23196,
-        "lng": 21.00672
+        "lat": 52.18512,
+        "lng": 21.02383
       }
     ]
   },
@@ -1998,11 +2042,11 @@
       {
         "id": "nanoxplore--sevres",
         "label": "",
-        "address": "",
+        "address": "1 Avenue de la Cristallerie, 92310",
         "city": "Sèvres",
         "country": "France",
-        "lat": 48.82474,
-        "lng": 2.21271
+        "lat": 48.82686,
+        "lng": 2.22343
       }
     ]
   },
@@ -2022,11 +2066,11 @@
       {
         "id": "newspace-systems--somerset-west",
         "label": "",
-        "address": "",
+        "address": "Cyclonite Road 12, 7130",
         "city": "Somerset West",
         "country": "South Africa",
-        "lat": -34.08222,
-        "lng": 18.84893
+        "lat": -34.07694,
+        "lng": 18.81662
       }
     ]
   },
@@ -2075,11 +2119,11 @@
       {
         "id": "nokia--antwerp",
         "label": "",
-        "address": "",
+        "address": "Copernicuslaan 50, 2018",
         "city": "Antwerp",
         "country": "Belgium",
-        "lat": 51.22111,
-        "lng": 4.39971
+        "lat": 51.21416,
+        "lng": 4.42257
       }
     ]
   },
@@ -2101,11 +2145,11 @@
       {
         "id": "nordes--wrocaw",
         "label": "",
-        "address": "",
+        "address": "Ziemniaczana 15, 52-127",
         "city": "Wrocław",
         "country": "Poland",
-        "lat": 51.12631,
-        "lng": 16.9782
+        "lat": 51.04716,
+        "lng": 17.09088
       }
     ]
   },
@@ -2186,11 +2230,11 @@
       {
         "id": "nxgsat--belgium",
         "label": "",
-        "address": "",
-        "city": "",
+        "address": "Maaltebruggestraat 47, 9000",
+        "city": "Ghent",
         "country": "Belgium",
-        "lat": null,
-        "lng": null
+        "lat": 51.03056,
+        "lng": 3.71152
       }
     ]
   },
@@ -2212,11 +2256,11 @@
       {
         "id": "nxp-semiconductors--nijmegen",
         "label": "",
-        "address": "",
+        "address": "Gerstweg 2, 6534 AE",
         "city": "Nijmegen",
         "country": "Netherlands",
-        "lat": 51.84257,
-        "lng": 5.83896
+        "lat": 51.82478,
+        "lng": 5.81726
       }
     ]
   },
@@ -2263,11 +2307,11 @@
       {
         "id": "panasonic-industry-europe--ottobrunn",
         "label": "",
-        "address": "",
+        "address": "Caroline-Herschel-Straße 100, 85521",
         "city": "Ottobrunn",
         "country": "Germany",
-        "lat": 48.06484,
-        "lng": 11.66478
+        "lat": 48.05223,
+        "lng": 11.65555
       }
     ]
   },
@@ -2316,11 +2360,11 @@
       {
         "id": "printech-circuit-labs--chelmsford",
         "label": "",
-        "address": "",
+        "address": "31-35 Haltwhistle Road, South Woodham Ferrers, CM3 5ZA",
         "city": "Chelmsford",
         "country": "UK",
-        "lat": 51.73453,
-        "lng": 0.47305
+        "lat": 51.64839,
+        "lng": 0.60442
       }
     ]
   },
@@ -2367,11 +2411,11 @@
       {
         "id": "prodrive-technologies--eindhoven",
         "label": "",
-        "address": "",
+        "address": "Science Park Eindhoven 5501, 5692 EM Son",
         "city": "Eindhoven",
         "country": "Netherlands",
-        "lat": 51.43926,
-        "lng": 5.47863
+        "lat": 51.50008,
+        "lng": 5.45931
       }
     ]
   },
@@ -2393,11 +2437,11 @@
       {
         "id": "pvs--stevoort",
         "label": "",
-        "address": "",
+        "address": "Kolmenstraat 149, 3512",
         "city": "Stevoort",
         "country": "Belgium",
-        "lat": 50.91596,
-        "lng": 5.24708
+        "lat": 50.92125,
+        "lng": 5.23083
       }
     ]
   },
@@ -2412,16 +2456,16 @@
     "tags": [
       "space"
     ],
-    "notes": "",
+    "notes": "Acquired by Redwire in 2022 (now Redwire Space NV): see Redwire.",
     "locations": [
       {
         "id": "qinetiq-space--kruibeke",
         "label": "",
-        "address": "",
+        "address": "Hogenakkerhoekstraat 9, 9150",
         "city": "Kruibeke",
         "country": "Belgium",
-        "lat": 51.17123,
-        "lng": 4.30911
+        "lat": 51.1951,
+        "lng": 4.31949
       }
     ]
   },
@@ -2443,11 +2487,11 @@
       {
         "id": "quicklogic--san-jose",
         "label": "",
-        "address": "",
+        "address": "2220 Lundy Avenue, CA 95131",
         "city": "San Jose",
         "country": "USA",
-        "lat": 37.33617,
-        "lng": -121.89059
+        "lat": 37.39892,
+        "lng": -121.89061
       }
     ]
   },
@@ -2521,11 +2565,11 @@
       {
         "id": "realtra-space-systems-engineering--dublin",
         "label": "",
-        "address": "",
+        "address": "Clonshaugh Business Park, 17",
         "city": "Dublin",
         "country": "Ireland",
-        "lat": 53.34938,
-        "lng": -6.26056
+        "lat": 53.40412,
+        "lng": -6.21689
       }
     ]
   },
@@ -2546,11 +2590,11 @@
       {
         "id": "redwire--kruibeke",
         "label": "",
-        "address": "",
+        "address": "Hogenakkerhoekstraat 9, 9150",
         "city": "Kruibeke",
         "country": "Belgium",
-        "lat": 51.17123,
-        "lng": 4.30911
+        "lat": 51.1951,
+        "lng": 4.31949
       },
       {
         "id": "redwire--luxembourg",
@@ -2638,7 +2682,7 @@
       {
         "id": "rovsing--skovlunde",
         "label": "",
-        "address": "",
+        "address": "Dyregaardsvej 2, 2740",
         "city": "Skovlunde",
         "country": "Denmark",
         "lat": 55.72306,
@@ -2664,11 +2708,11 @@
       {
         "id": "sanmina--san-jose",
         "label": "",
-        "address": "",
+        "address": "2700 North First Street, CA 95134",
         "city": "San Jose",
         "country": "USA",
-        "lat": 37.33617,
-        "lng": -121.89059
+        "lat": 37.38973,
+        "lng": -121.92946
       }
     ]
   },
@@ -2705,11 +2749,11 @@
       {
         "id": "septentrio--leuven",
         "label": "",
-        "address": "",
+        "address": "Interleuvenlaan 15I, 3001",
         "city": "Leuven",
         "country": "Belgium",
-        "lat": 50.8792,
-        "lng": 4.70117
+        "lat": 50.84851,
+        "lng": 4.73243
       }
     ]
   },
@@ -2732,11 +2776,11 @@
       {
         "id": "ses--betzdorf",
         "label": "",
-        "address": "",
+        "address": "Château de Betzdorf, L-6815",
         "city": "Betzdorf",
         "country": "Luxembourg",
-        "lat": 49.68738,
-        "lng": 6.35079
+        "lat": 49.69407,
+        "lng": 6.33064
       }
     ]
   },
@@ -2759,11 +2803,11 @@
       {
         "id": "simera-sense--leuven",
         "label": "",
-        "address": "",
+        "address": "Technologielaan 9, 3001",
         "city": "Leuven",
         "country": "Belgium",
-        "lat": 50.8792,
-        "lng": 4.70117
+        "lat": 50.85375,
+        "lng": 4.72933
       }
     ]
   },
@@ -2784,11 +2828,11 @@
       {
         "id": "sioux--eindhoven",
         "label": "",
-        "address": "",
+        "address": "Esp 130, 5633 AA",
         "city": "Eindhoven",
         "country": "Netherlands",
-        "lat": 51.43926,
-        "lng": 5.47863
+        "lat": 51.48751,
+        "lng": 5.48935
       }
     ]
   },
@@ -2824,11 +2868,11 @@
       {
         "id": "skylabs--maribor",
         "label": "",
-        "address": "",
+        "address": "Zagrebška cesta 104, 2000",
         "city": "Maribor",
         "country": "Slovenia",
-        "lat": 46.55764,
-        "lng": 15.64559
+        "lat": 46.52245,
+        "lng": 15.66955
       }
     ]
   },
@@ -2845,7 +2889,17 @@
       "analog"
     ],
     "notes": "",
-    "locations": []
+    "locations": [
+      {
+        "id": "sofics--aalter",
+        "label": "",
+        "address": "Sint-Godelievestraat 32, 9880",
+        "city": "Aalter",
+        "country": "Belgium",
+        "lat": 51.11035,
+        "lng": 3.43313
+      }
+    ]
   },
   {
     "id": "soitec",
@@ -2866,11 +2920,11 @@
       {
         "id": "soitec--hasselt",
         "label": "",
-        "address": "Corda Campus",
+        "address": "Kempische Steenweg 293, 3500",
         "city": "Hasselt",
         "country": "Belgium",
-        "lat": 50.93037,
-        "lng": 5.3378
+        "lat": 50.95301,
+        "lng": 5.34999
       }
     ]
   },
@@ -2893,11 +2947,11 @@
       {
         "id": "space-applications-services--zaventem",
         "label": "",
-        "address": "",
+        "address": "Leuvensesteenweg 325, 1932",
         "city": "Zaventem",
         "country": "Belgium",
-        "lat": 50.88062,
-        "lng": 4.473
+        "lat": 50.87051,
+        "lng": 4.46113
       }
     ]
   },
@@ -2919,11 +2973,11 @@
       {
         "id": "space-ic--hannover",
         "label": "",
-        "address": "",
+        "address": "Garbsener Landstraße 10, 30419",
         "city": "Hannover",
         "country": "Germany",
-        "lat": 52.37448,
-        "lng": 9.73855
+        "lat": 52.41279,
+        "lng": 9.6352
       }
     ]
   },
@@ -2944,11 +2998,11 @@
       {
         "id": "space-inventor--aalborg",
         "label": "",
-        "address": "",
+        "address": "Selma Lagerløfs Vej 312, 9220",
         "city": "Aalborg",
         "country": "Denmark",
-        "lat": 57.04626,
-        "lng": 9.92153
+        "lat": 57.01183,
+        "lng": 9.99346
       }
     ]
   },
@@ -2971,11 +3025,11 @@
       {
         "id": "spacebel--angleur",
         "label": "",
-        "address": "",
+        "address": "Rue des Chasseurs Ardennais 6, 4031",
         "city": "Angleur",
         "country": "Belgium",
-        "lat": 50.61312,
-        "lng": 5.59866
+        "lat": 50.59967,
+        "lng": 5.56646
       }
     ]
   },
@@ -2992,7 +3046,17 @@
       "asic"
     ],
     "notes": "",
-    "locations": []
+    "locations": [
+      {
+        "id": "spectricity--mechelen",
+        "label": "",
+        "address": "Stationsstraat 55, 2800",
+        "city": "Mechelen",
+        "country": "Belgium",
+        "lat": 51.017,
+        "lng": 4.48053
+      }
+    ]
   },
   {
     "id": "spherical",
@@ -3013,11 +3077,11 @@
       {
         "id": "spherical--rotterdam",
         "label": "",
-        "address": "",
+        "address": "Schiedamsedijk 39, 3011 ED",
         "city": "Rotterdam",
         "country": "Netherlands",
-        "lat": 51.92444,
-        "lng": 4.47775
+        "lat": 51.91652,
+        "lng": 4.48152
       }
     ]
   },
@@ -3038,11 +3102,11 @@
       {
         "id": "st-engineering-idirect--erpe-mere",
         "label": "",
-        "address": "",
+        "address": "Joseph Cardijnstraat 10, 9420",
         "city": "Erpe-Mere",
         "country": "Belgium",
-        "lat": 50.92264,
-        "lng": 3.94599
+        "lat": 50.93314,
+        "lng": 3.96408
       }
     ]
   },
@@ -3065,7 +3129,7 @@
       {
         "id": "star-dundee--dundee",
         "label": "",
-        "address": "",
+        "address": "STAR House, 166 Nethergate, DD1 4EE",
         "city": "Dundee",
         "country": "UK",
         "lat": 56.46059,
@@ -3090,11 +3154,11 @@
       {
         "id": "stmicroelectronics--geneva",
         "label": "",
-        "address": "",
+        "address": "Chemin du Champ-des-Filles 39, 1228",
         "city": "Geneva",
         "country": "Switzerland",
-        "lat": 46.20176,
-        "lng": 6.1466
+        "lat": 46.16473,
+        "lng": 6.10158
       }
     ]
   },
@@ -3116,11 +3180,11 @@
       {
         "id": "technolution--gouda",
         "label": "",
-        "address": "",
+        "address": "Burgemeester Jamessingel 1, 2803 WV",
         "city": "Gouda",
         "country": "Netherlands",
-        "lat": 52.01812,
-        "lng": 4.71112
+        "lat": 52.0182,
+        "lng": 4.70831
       }
     ]
   },
@@ -3150,20 +3214,20 @@
       {
         "id": "teledyne-incl-e2v--chelmsford",
         "label": "",
-        "address": "",
+        "address": "106 Waterhouse Lane, CM1 2QU",
         "city": "Chelmsford",
         "country": "UK",
-        "lat": 51.73453,
-        "lng": 0.47305
+        "lat": 51.7323,
+        "lng": 0.45613
       },
       {
         "id": "teledyne-incl-e2v--grenoble",
         "label": "",
-        "address": "",
+        "address": "Rue de Rochepleine 4, 38120",
         "city": "Grenoble",
         "country": "France",
-        "lat": 45.18756,
-        "lng": 5.73578
+        "lat": 45.24292,
+        "lng": 5.68207
       }
     ]
   },
@@ -3185,11 +3249,11 @@
       {
         "id": "teledyne-labtech--presteigne",
         "label": "",
-        "address": "",
+        "address": "Broadaxe Business Park, LD8 2UH",
         "city": "Presteigne",
         "country": "UK",
-        "lat": 52.29266,
-        "lng": -3.03053
+        "lat": 52.269,
+        "lng": -3.00614
       }
     ]
   },
@@ -3212,11 +3276,11 @@
       {
         "id": "teletel--athens",
         "label": "",
-        "address": "",
+        "address": "124 Kifissias Avenue, 115 26",
         "city": "Athens",
         "country": "Greece",
-        "lat": 37.97556,
-        "lng": 23.73483
+        "lat": 38.05183,
+        "lng": 23.81049
       }
     ]
   },
@@ -3236,11 +3300,11 @@
       {
         "id": "televic--izegem",
         "label": "",
-        "address": "",
+        "address": "Leo Bekaertlaan 1, 8870",
         "city": "Izegem",
         "country": "Belgium",
-        "lat": 50.91983,
-        "lng": 3.21543
+        "lat": 50.92939,
+        "lng": 3.2023
       }
     ]
   },
@@ -3312,11 +3376,11 @@
       {
         "id": "terma--lystrup",
         "label": "",
-        "address": "",
+        "address": "Hovmarken, 8520",
         "city": "Lystrup",
         "country": "Denmark",
-        "lat": 56.23632,
-        "lng": 10.23838
+        "lat": 56.23381,
+        "lng": 10.24205
       }
     ]
   },
@@ -3338,20 +3402,20 @@
       {
         "id": "texas-instruments--dallas",
         "label": "",
-        "address": "",
+        "address": "12500 TI Boulevard, TX 75243",
         "city": "Dallas",
         "country": "USA",
-        "lat": 32.77627,
-        "lng": -96.79686
+        "lat": 32.91059,
+        "lng": -96.75804
       },
       {
         "id": "texas-instruments--freising",
         "label": "",
-        "address": "",
+        "address": "Haggertystraße 1, 85356",
         "city": "Freising",
         "country": "Germany",
-        "lat": 48.40083,
-        "lng": 11.74396
+        "lat": 48.39596,
+        "lng": 11.77405
       }
     ]
   },
@@ -3382,11 +3446,11 @@
       {
         "id": "thales-alenia-space-belgium--charleroi",
         "label": "",
-        "address": "",
+        "address": "Rue Chapelle Beaussart 101, 6032",
         "city": "Charleroi",
         "country": "Belgium",
-        "lat": 50.41162,
-        "lng": 4.44453
+        "lat": 50.40199,
+        "lng": 4.41692
       }
     ]
   },
@@ -3408,11 +3472,11 @@
       {
         "id": "tusk-ic--antwerp",
         "label": "",
-        "address": "",
+        "address": "Cuperusstraat 5, 2018",
         "city": "Antwerp",
         "country": "Belgium",
-        "lat": 51.22111,
-        "lng": 4.39971
+        "lat": 51.20534,
+        "lng": 4.42601
       }
     ]
   },
@@ -3433,11 +3497,11 @@
       {
         "id": "unibap-space-solutions--uppsala",
         "label": "",
-        "address": "",
+        "address": "Västra Ågatan 16, 753 09",
         "city": "Uppsala",
         "country": "Sweden",
-        "lat": 59.85861,
-        "lng": 17.63874
+        "lat": 59.857,
+        "lng": 17.63863
       }
     ]
   },
@@ -3460,11 +3524,11 @@
       {
         "id": "vectronic-aerospace--berlin",
         "label": "",
-        "address": "",
+        "address": "Carl-Scheele-Straße 12, 12489",
         "city": "Berlin",
         "country": "Germany",
-        "lat": 52.51739,
-        "lng": 13.39513
+        "lat": 52.43031,
+        "lng": 13.52598
       }
     ]
   },
@@ -3502,11 +3566,11 @@
       {
         "id": "viscom--hannover",
         "label": "",
-        "address": "",
+        "address": "Carl-Buderus-Straße 11, 30455",
         "city": "Hannover",
         "country": "Germany",
-        "lat": 52.37448,
-        "lng": 9.73855
+        "lat": 52.35093,
+        "lng": 9.6573
       }
     ]
   },
@@ -3527,11 +3591,11 @@
       {
         "id": "watt-well--pertuis",
         "label": "",
-        "address": "",
+        "address": "121 Rue Louis Lumière, 84120",
         "city": "Pertuis",
         "country": "France",
-        "lat": 43.69515,
-        "lng": 5.50327
+        "lat": 43.67843,
+        "lng": 5.50131
       }
     ]
   },
@@ -3568,11 +3632,11 @@
       {
         "id": "xiphos--montreal",
         "label": "",
-        "address": "",
+        "address": "3981 St-Laurent Boulevard, QC H2W 1Y5",
         "city": "Montreal",
         "country": "Canada",
-        "lat": 45.50318,
-        "lng": -73.56981
+        "lat": 45.51682,
+        "lng": -73.57839
       }
     ]
   }
