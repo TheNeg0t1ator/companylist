@@ -1,0 +1,3579 @@
+[
+  {
+    "id": "2ndspace",
+    "name": "2NDSpace",
+    "industry": "CubeSat platforms and nanosatellite hardware",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand B40. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "2ndspace--faenza",
+        "label": "",
+        "address": "",
+        "city": "Faenza",
+        "country": "Italy",
+        "lat": 44.28556,
+        "lng": 11.88321
+      }
+    ]
+  },
+  {
+    "id": "3d-plus",
+    "name": "3D PLUS",
+    "industry": "Stacked memory and computer modules, camera heads",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "imaging",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand F11. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "3d-plus--buc",
+        "label": "",
+        "address": "",
+        "city": "Buc",
+        "country": "France",
+        "lat": 48.77393,
+        "lng": 2.1259
+      }
+    ]
+  },
+  {
+    "id": "aac-clyde-space",
+    "name": "AAC Clyde Space",
+    "industry": "Small satellites, power systems, on-board computers",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand A35. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "aac-clyde-space--uppsala",
+        "label": "",
+        "address": "",
+        "city": "Uppsala",
+        "country": "Sweden",
+        "lat": 59.85861,
+        "lng": 17.63874
+      }
+    ]
+  },
+  {
+    "id": "actia-aerospace",
+    "name": "ACTIA Aerospace",
+    "industry": "Embedded electronics for space and satcom, design to series production",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand C18. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "actia-aerospace--toulouse",
+        "label": "",
+        "address": "",
+        "city": "Toulouse",
+        "country": "France",
+        "lat": 43.60446,
+        "lng": 1.44424
+      }
+    ]
+  },
+  {
+    "id": "advanced-space-power-equipment-asp",
+    "name": "Advanced Space Power Equipment (ASP)",
+    "industry": "Power conditioning and distribution units",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand F24. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "advanced-space-power-equipment-asp--salem",
+        "label": "",
+        "address": "",
+        "city": "Salem",
+        "country": "Germany",
+        "lat": 47.76667,
+        "lng": 9.29741
+      }
+    ]
+  },
+  {
+    "id": "aerospacelab",
+    "name": "Aerospacelab",
+    "industry": "Satellite maker",
+    "website": "",
+    "careersUrl": "https://www.aerospacelab.com/jobs",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space",
+      "pcb",
+      "fpga",
+      "embedded"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand M35. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "aerospacelab--mont-saint-guibert",
+        "label": "",
+        "address": "",
+        "city": "Mont-Saint-Guibert",
+        "country": "Belgium",
+        "lat": 50.63656,
+        "lng": 4.6127
+      },
+      {
+        "id": "aerospacelab--france",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "France",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
+    "id": "aes-aircraft-elektro-elektronik-system",
+    "name": "AES Aircraft Elektro/Elektronik System",
+    "industry": "Custom certified electronics for aircraft and space",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand H41. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "aes-aircraft-elektro-elektronik-system--bremen",
+        "label": "",
+        "address": "",
+        "city": "Bremen",
+        "country": "Germany",
+        "lat": 53.07582,
+        "lng": 8.80716
+      }
+    ]
+  },
+  {
+    "id": "alen-space",
+    "name": "Alén Space",
+    "industry": "CubeSat platforms and software-defined radio payloads",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand C45. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "alen-space--nigran",
+        "label": "",
+        "address": "",
+        "city": "Nigrán",
+        "country": "Spain",
+        "lat": 42.14252,
+        "lng": -8.78801
+      }
+    ]
+  },
+  {
+    "id": "alpha-data-parallel-systems",
+    "name": "Alpha Data Parallel Systems",
+    "industry": "FPGA processing boards, including space-grade",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "pcb",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand R26. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "alpha-data-parallel-systems--edinburgh",
+        "label": "",
+        "address": "",
+        "city": "Edinburgh",
+        "country": "UK",
+        "lat": 55.95335,
+        "lng": -3.18837
+      }
+    ]
+  },
+  {
+    "id": "antwerp-space",
+    "name": "Antwerp Space",
+    "industry": "Satellite communication hardware",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space",
+      "rf",
+      "telecom"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "antwerp-space--hoboken",
+        "label": "",
+        "address": "",
+        "city": "Hoboken",
+        "country": "Belgium",
+        "lat": 51.17949,
+        "lng": 4.36178
+      }
+    ]
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "industry": "Consumer electronics",
+    "website": "",
+    "careersUrl": "https://jobs.apple.com/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "consumer",
+      "asic",
+      "rf",
+      "embedded"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "apple--munich",
+        "label": "",
+        "address": "",
+        "city": "Munich",
+        "country": "Germany",
+        "lat": 48.13711,
+        "lng": 11.57538
+      }
+    ]
+  },
+  {
+    "id": "argotec",
+    "name": "Argotec",
+    "industry": "Small satellites with in-house avionics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand C47. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "argotec--turin",
+        "label": "",
+        "address": "",
+        "city": "Turin",
+        "country": "Italy",
+        "lat": 45.06776,
+        "lng": 7.68249
+      }
+    ]
+  },
+  {
+    "id": "argus-space",
+    "name": "ARGUS SPACE",
+    "industry": "RF and microwave electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "ast-advanced-space-technologies",
+    "name": "AST Advanced Space Technologies",
+    "industry": "Thruster electronics, power processing units",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand M02. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "ast-advanced-space-technologies--stuhr",
+        "label": "",
+        "address": "",
+        "city": "Stuhr",
+        "country": "Germany",
+        "lat": 53.02735,
+        "lng": 8.74978
+      }
+    ]
+  },
+  {
+    "id": "aurora-avionics",
+    "name": "Aurora Avionics",
+    "industry": "Modular avionics for launch vehicles (founded 2023)",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand check app. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "aurora-avionics--edinburgh",
+        "label": "",
+        "address": "",
+        "city": "Edinburgh",
+        "country": "UK",
+        "lat": 55.95335,
+        "lng": -3.18837
+      }
+    ]
+  },
+  {
+    "id": "axelera-ai",
+    "name": "Axelera AI",
+    "industry": "AI accelerator chips",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "embedded"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "axelera-ai--eindhoven",
+        "label": "",
+        "address": "",
+        "city": "Eindhoven",
+        "country": "Netherlands",
+        "lat": 51.43926,
+        "lng": 5.47863
+      }
+    ]
+  },
+  {
+    "id": "barco",
+    "name": "Barco",
+    "industry": "Visualisation hardware",
+    "website": "",
+    "careersUrl": "https://jobs.barco.com/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "imaging",
+      "embedded"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "barco--kortrijk",
+        "label": "",
+        "address": "",
+        "city": "Kortrijk",
+        "country": "Belgium",
+        "lat": 50.82764,
+        "lng": 3.26599
+      }
+    ]
+  },
+  {
+    "id": "beyond-gravity",
+    "name": "Beyond Gravity",
+    "industry": "Equipment maker with electronics departments",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "bradford-space",
+    "name": "Bradford Space",
+    "industry": "Propulsion, avionics and attitude control",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand G52. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "bradford-space--netherlands",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Netherlands",
+        "lat": null,
+        "lng": null
+      },
+      {
+        "id": "bradford-space--luxembourg",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Luxembourg",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
+    "id": "bright-ascension",
+    "name": "Bright Ascension",
+    "industry": "Flight software framework and mission software",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand D25. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "bright-ascension--edinburgh",
+        "label": "",
+        "address": "",
+        "city": "Edinburgh",
+        "country": "UK",
+        "lat": 55.95335,
+        "lng": -3.18837
+      }
+    ]
+  },
+  {
+    "id": "c3s-electronics-development",
+    "name": "C3S Electronics Development",
+    "industry": "CubeSat platforms and space electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand C38. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "c3s-electronics-development--budapest",
+        "label": "",
+        "address": "",
+        "city": "Budapest",
+        "country": "Hungary",
+        "lat": 47.48185,
+        "lng": 19.14491
+      }
+    ]
+  },
+  {
+    "id": "caeleste",
+    "name": "Caeleste",
+    "industry": "CMOS image sensors",
+    "website": "",
+    "careersUrl": "https://caeleste.be/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog",
+      "imaging",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand S29. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "caeleste--mechelen",
+        "label": "",
+        "address": "",
+        "city": "Mechelen",
+        "country": "Belgium",
+        "lat": 51.02814,
+        "lng": 4.48035
+      }
+    ]
+  },
+  {
+    "id": "cistelaier",
+    "name": "Cistelaier",
+    "industry": "PCB manufacturer, rigid and rigid-flex",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand F25. Designs in-house: No (fabrication).",
+    "locations": [
+      {
+        "id": "cistelaier--modena",
+        "label": "",
+        "address": "",
+        "city": "Modena",
+        "country": "Italy",
+        "lat": 44.53847,
+        "lng": 10.93596
+      }
+    ]
+  },
+  {
+    "id": "connektica",
+    "name": "Connektica",
+    "industry": "Manufacturing/test software for aerospace",
+    "website": "",
+    "careersUrl": "https://connektica.com/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "test",
+      "space"
+    ],
+    "notes": "",
+    "locations": []
+  },
+  {
+    "id": "crane-aerospace-electronics",
+    "name": "Crane Aerospace & Electronics",
+    "industry": "Equipment maker with electronics departments",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "creonic",
+    "name": "Creonic",
+    "industry": "FPGA IP cores for satellite communications",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand 4145. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "creonic--kaiserslautern",
+        "label": "",
+        "address": "",
+        "city": "Kaiserslautern",
+        "country": "Germany",
+        "lat": 49.44322,
+        "lng": 7.769
+      }
+    ]
+  },
+  {
+    "id": "creotech-instruments",
+    "name": "Creotech Instruments",
+    "industry": "Custom electronics manufacturing, small satellites",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand N30. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "creotech-instruments--piaseczno",
+        "label": "",
+        "address": "",
+        "city": "Piaseczno",
+        "country": "Poland",
+        "lat": 52.07474,
+        "lng": 21.02709
+      }
+    ]
+  },
+  {
+    "id": "critical-software",
+    "name": "Critical Software",
+    "industry": "Safety-critical embedded software, verification and validation",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "test",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand C09. Designs in-house: Service.",
+    "locations": [
+      {
+        "id": "critical-software--coimbra",
+        "label": "",
+        "address": "",
+        "city": "Coimbra",
+        "country": "Portugal",
+        "lat": 40.21119,
+        "lng": -8.42915
+      }
+    ]
+  },
+  {
+    "id": "cubespace",
+    "name": "CubeSpace",
+    "industry": "Attitude control systems and sensors",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand A36. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "cubespace--stellenbosch",
+        "label": "",
+        "address": "",
+        "city": "Stellenbosch",
+        "country": "South Africa",
+        "lat": -33.93444,
+        "lng": 18.86917
+      }
+    ]
+  },
+  {
+    "id": "curtiss-wright",
+    "name": "Curtiss-Wright",
+    "industry": "Equipment maker with electronics departments",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "deltatec",
+    "name": "DELTATEC",
+    "industry": "Electronics design house (space, imaging, video)",
+    "website": "",
+    "careersUrl": "https://jobs.deltatec.be/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "fpga",
+      "embedded",
+      "imaging",
+      "space",
+      "software"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand M35. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "deltatec--ans",
+        "label": "",
+        "address": "",
+        "city": "Ans",
+        "country": "Belgium",
+        "lat": 50.65287,
+        "lng": 5.54061
+      }
+    ]
+  },
+  {
+    "id": "dream-chip",
+    "name": "Dream-Chip",
+    "industry": "Chip design, cameras",
+    "website": "",
+    "careersUrl": "https://www.dreamchip.de/career",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "fpga",
+      "imaging"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "dream-chip--waalre",
+        "label": "",
+        "address": "",
+        "city": "Waalre",
+        "country": "Netherlands",
+        "lat": 51.38567,
+        "lng": 5.46612
+      }
+    ]
+  },
+  {
+    "id": "dsi-aerospace-technologie",
+    "name": "DSI Aerospace Technologie",
+    "industry": "Payload data handling, mass memory, on-board computers",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand H23. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "dsi-aerospace-technologie--bremen",
+        "label": "",
+        "address": "",
+        "city": "Bremen",
+        "country": "Germany",
+        "lat": 53.07582,
+        "lng": 8.80716
+      }
+    ]
+  },
+  {
+    "id": "easics",
+    "name": "easics",
+    "industry": "FPGA / ASIC design services",
+    "website": "",
+    "careersUrl": "https://www.easics.com/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "asic",
+      "embedded"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "easics--leuven",
+        "label": "",
+        "address": "",
+        "city": "Leuven",
+        "country": "Belgium",
+        "lat": 50.8792,
+        "lng": 4.70117
+      }
+    ]
+  },
+  {
+    "id": "edge-aerospace",
+    "name": "Edge Aerospace",
+    "industry": "Space-qualified computing and data-networking units (DPUs)",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand J45 (Luxembourg). Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "edge-aerospace--luxembourg",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Luxembourg",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
+    "id": "edgx",
+    "name": "EDGX",
+    "industry": "Edge-AI data processing computers for satellites",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand K41. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "edgx--ghent",
+        "label": "",
+        "address": "",
+        "city": "Ghent",
+        "country": "Belgium",
+        "lat": 51.05383,
+        "lng": 3.72501
+      }
+    ]
+  },
+  {
+    "id": "eidel",
+    "name": "EIDEL",
+    "industry": "Telemetry and data-handling electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand Y30. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "eidel--eidsvoll",
+        "label": "",
+        "address": "",
+        "city": "Eidsvoll",
+        "country": "Norway",
+        "lat": 60.4163,
+        "lng": 11.25554
+      }
+    ]
+  },
+  {
+    "id": "elekonta-marek",
+    "name": "Elekonta Marek",
+    "industry": "PCB manufacturer and development partner",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand W02. Designs in-house: Partly.",
+    "locations": [
+      {
+        "id": "elekonta-marek--gerlingen",
+        "label": "",
+        "address": "",
+        "city": "Gerlingen",
+        "country": "Germany",
+        "lat": 48.79839,
+        "lng": 9.06244
+      }
+    ]
+  },
+  {
+    "id": "elfi-electronics",
+    "name": "Elfi Electronics",
+    "industry": "SMT/THT board assembly, prototypes and small batches",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand Italian pavilion (P10–Q19). Designs in-house: No (assembly).",
+    "locations": [
+      {
+        "id": "elfi-electronics--agliana",
+        "label": "",
+        "address": "",
+        "city": "Agliana",
+        "country": "Italy",
+        "lat": 43.90382,
+        "lng": 11.0034
+      }
+    ]
+  },
+  {
+    "id": "elvia-electronics",
+    "name": "elvia electronics",
+    "industry": "PCB manufacturer for space and defence",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand J21. Designs in-house: No (fabrication).",
+    "locations": [
+      {
+        "id": "elvia-electronics--coutances",
+        "label": "",
+        "address": "",
+        "city": "Coutances",
+        "country": "France",
+        "lat": 49.04779,
+        "lng": -1.44549
+      }
+    ]
+  },
+  {
+    "id": "embedded-brains",
+    "name": "embedded brains",
+    "industry": "RTEMS real-time OS, board support, software qualification",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand C55. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "embedded-brains--puchheim",
+        "label": "",
+        "address": "",
+        "city": "Puchheim",
+        "country": "Germany",
+        "lat": 48.17049,
+        "lng": 11.35264
+      }
+    ]
+  },
+  {
+    "id": "embrya",
+    "name": "EMBRYA",
+    "industry": "AI and machine-learning accelerators for embedded systems",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand D09. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "embrya--toulouse",
+        "label": "",
+        "address": "",
+        "city": "Toulouse",
+        "country": "France",
+        "lat": 43.60446,
+        "lng": 1.44424
+      }
+    ]
+  },
+  {
+    "id": "emtronix",
+    "name": "EmTroniX",
+    "industry": "Satellite electronics",
+    "website": "https://emtronix.lu/",
+    "careersUrl": "https://emtronix.lu/jobs/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space",
+      "embedded",
+      "pcb",
+      "rf",
+      "manufacturing"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand J45. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "emtronix--hautcharage",
+        "label": "",
+        "address": "",
+        "city": "Hautcharage",
+        "country": "Luxembourg",
+        "lat": 49.5759,
+        "lng": 5.9098
+      }
+    ]
+  },
+  {
+    "id": "epc-space",
+    "name": "EPC Space",
+    "industry": "Rad-hard GaN power devices and modules",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand W11. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "epc-space--haverhill",
+        "label": "",
+        "address": "",
+        "city": "Haverhill",
+        "country": "USA",
+        "lat": 42.77778,
+        "lng": -71.07677
+      }
+    ]
+  },
+  {
+    "id": "erems",
+    "name": "EREMS",
+    "industry": "On-board electronics, ground test benches; design, software and board production in-house",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "software",
+      "test",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand C41. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "erems--flourens",
+        "label": "",
+        "address": "",
+        "city": "Flourens",
+        "country": "France",
+        "lat": 43.59474,
+        "lng": 1.56209
+      }
+    ]
+  },
+  {
+    "id": "evs",
+    "name": "EVS",
+    "industry": "Broadcast video equipment",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "imaging",
+      "fpga"
+    ],
+    "notes": "",
+    "locations": []
+  },
+  {
+    "id": "fentiss",
+    "name": "FENTISS",
+    "industry": "XtratuM hypervisor for on-board computers",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand L28. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "fentiss--valencia",
+        "label": "",
+        "address": "",
+        "city": "Valencia",
+        "country": "Spain",
+        "lat": 39.46971,
+        "lng": -0.37634
+      }
+    ]
+  },
+  {
+    "id": "frontgrade-incl-gaisler",
+    "name": "Frontgrade (incl. Gaisler)",
+    "industry": "Rad-hard LEON and RISC-V processors, IP cores, single-board computers",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand N31. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "frontgrade-incl-gaisler--gothenburg",
+        "label": "",
+        "address": "",
+        "city": "Gothenburg",
+        "country": "Sweden",
+        "lat": 57.70723,
+        "lng": 11.96702
+      },
+      {
+        "id": "frontgrade-incl-gaisler--colorado-springs",
+        "label": "",
+        "address": "",
+        "city": "Colorado Springs",
+        "country": "USA",
+        "lat": 38.83396,
+        "lng": -104.82535
+      }
+    ]
+  },
+  {
+    "id": "gomspace",
+    "name": "GomSpace",
+    "industry": "CubeSat platforms, radios, power and computing modules",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand B39. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "gomspace--aalborg",
+        "label": "",
+        "address": "",
+        "city": "Aalborg",
+        "country": "Denmark",
+        "lat": 57.04626,
+        "lng": 9.92153
+      }
+    ]
+  },
+  {
+    "id": "group-acb",
+    "name": "Group ACB",
+    "industry": "PCB manufacturer for space and defence",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand K41. Designs in-house: No (fabrication).",
+    "locations": [
+      {
+        "id": "group-acb--dendermonde",
+        "label": "",
+        "address": "",
+        "city": "Dendermonde",
+        "country": "Belgium",
+        "lat": 51.03123,
+        "lng": 4.09811
+      }
+    ]
+  },
+  {
+    "id": "helsing",
+    "name": "Helsing",
+    "industry": "Defense",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "defense",
+      "software"
+    ],
+    "notes": "",
+    "locations": []
+  },
+  {
+    "id": "hexagon",
+    "name": "Hexagon",
+    "industry": "Robotics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "robotics"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "hexagon--zurich",
+        "label": "",
+        "address": "",
+        "city": "Zürich",
+        "country": "Switzerland",
+        "lat": 47.37445,
+        "lng": 8.54104
+      }
+    ]
+  },
+  {
+    "id": "icsense",
+    "name": "ICsense",
+    "industry": "ASIC design house",
+    "website": "",
+    "careersUrl": "https://www.icsense.com/careers/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "icsense--leuven",
+        "label": "",
+        "address": "",
+        "city": "Leuven",
+        "country": "Belgium",
+        "lat": 50.8792,
+        "lng": 4.70117
+      },
+      {
+        "id": "icsense--ghent",
+        "label": "",
+        "address": "",
+        "city": "Ghent",
+        "country": "Belgium",
+        "lat": 51.05383,
+        "lng": 3.72501
+      }
+    ]
+  },
+  {
+    "id": "ideas-integrated-detector-electronics",
+    "name": "IDEAS (Integrated Detector Electronics)",
+    "industry": "Mixed-signal ASIC design, detector readout electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand Y30. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "ideas-integrated-detector-electronics--oslo",
+        "label": "",
+        "address": "",
+        "city": "Oslo",
+        "country": "Norway",
+        "lat": 59.91333,
+        "lng": 10.73897
+      }
+    ]
+  },
+  {
+    "id": "imec",
+    "name": "imec",
+    "industry": "Research institute, chip technology",
+    "website": "",
+    "careersUrl": "https://www.imec-int.com/en/work-at-imec",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "embedded",
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand K41. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "imec--leuven",
+        "label": "",
+        "address": "",
+        "city": "Leuven",
+        "country": "Belgium",
+        "lat": 50.8792,
+        "lng": 4.70117
+      },
+      {
+        "id": "imec--eindhoven",
+        "label": "",
+        "address": "",
+        "city": "Eindhoven",
+        "country": "Netherlands",
+        "lat": 51.43926,
+        "lng": 5.47863
+      }
+    ]
+  },
+  {
+    "id": "imst",
+    "name": "IMST",
+    "industry": "RF and microwave electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "infineon",
+    "name": "Infineon",
+    "industry": "Rad-hard power devices and memories",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand L47. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "infineon--neubiberg",
+        "label": "",
+        "address": "",
+        "city": "Neubiberg",
+        "country": "Germany",
+        "lat": 48.07699,
+        "lng": 11.66151
+      }
+    ]
+  },
+  {
+    "id": "ingeniars",
+    "name": "Ingeniars",
+    "industry": "FPGA and microelectronics design, SpaceFibre IP and test equipment",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "test",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand P10. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "ingeniars--pisa",
+        "label": "",
+        "address": "",
+        "city": "Pisa",
+        "country": "Italy",
+        "lat": 43.71594,
+        "lng": 10.40186
+      }
+    ]
+  },
+  {
+    "id": "innoflight",
+    "name": "Innoflight",
+    "industry": "Flight computers, radios, crypto units",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "rf",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand D17. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "innoflight--san-diego",
+        "label": "",
+        "address": "",
+        "city": "San Diego",
+        "country": "USA",
+        "lat": 32.71571,
+        "lng": -117.16383
+      }
+    ]
+  },
+  {
+    "id": "intelligentia",
+    "name": "Intelligentia",
+    "industry": "On-board computer software for ESA programmes, verification",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "software",
+      "test",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand Italian pavilion (P10–Q19). Designs in-house: Service.",
+    "locations": [
+      {
+        "id": "intelligentia--benevento",
+        "label": "",
+        "address": "",
+        "city": "Benevento",
+        "country": "Italy",
+        "lat": 41.24763,
+        "lng": 14.70571
+      }
+    ]
+  },
+  {
+    "id": "intersoft-electronics",
+    "name": "Intersoft Electronics",
+    "industry": "Radar",
+    "website": "",
+    "careersUrl": "https://jobs.intersoft-electronics.group/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "fpga",
+      "defense"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "intersoft-electronics--olen",
+        "label": "",
+        "address": "",
+        "city": "Olen",
+        "country": "Belgium",
+        "lat": 51.14386,
+        "lng": 4.85973
+      }
+    ]
+  },
+  {
+    "id": "intopix",
+    "name": "intoPIX",
+    "industry": "Image-compression IP cores for FPGA and ASIC",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "asic",
+      "imaging",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand T15. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "intopix--mont-saint-guibert",
+        "label": "",
+        "address": "",
+        "city": "Mont-Saint-Guibert",
+        "country": "Belgium",
+        "lat": 50.63656,
+        "lng": 4.6127
+      }
+    ]
+  },
+  {
+    "id": "iris-technology-corporation",
+    "name": "Iris Technology Corporation",
+    "industry": "Space-grade power and control electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand T55. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "iris-technology-corporation--irvine",
+        "label": "",
+        "address": "",
+        "city": "Irvine",
+        "country": "USA",
+        "lat": 33.6857,
+        "lng": -117.82598
+      }
+    ]
+  },
+  {
+    "id": "isispace",
+    "name": "ISISPACE",
+    "industry": "Satellite platforms and products",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand B19. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "isispace--delft",
+        "label": "",
+        "address": "",
+        "city": "Delft",
+        "country": "Netherlands",
+        "lat": 52.0114,
+        "lng": 4.35839
+      }
+    ]
+  },
+  {
+    "id": "jaltek",
+    "name": "Jaltek",
+    "industry": "Electronics design plus contract manufacturing under one roof",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand 1811. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "jaltek--luton",
+        "label": "",
+        "address": "",
+        "city": "Luton",
+        "country": "UK",
+        "lat": 51.87844,
+        "lng": -0.41528
+      }
+    ]
+  },
+  {
+    "id": "klepsydra-technologies",
+    "name": "Klepsydra Technologies",
+    "industry": "High-performance on-board data processing and AI runtime",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand C55. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "klepsydra-technologies--zurich",
+        "label": "",
+        "address": "",
+        "city": "Zurich",
+        "country": "Switzerland",
+        "lat": 47.37445,
+        "lng": 8.54104
+      }
+    ]
+  },
+  {
+    "id": "kmsense-aerospace-solutions",
+    "name": "KMSense Aerospace Solutions",
+    "industry": "Attitude sensors and IMUs",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand D34. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "kmsense-aerospace-solutions--netherlands",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Netherlands",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
+    "id": "kongsberg",
+    "name": "Kongsberg",
+    "industry": "Equipment maker with electronics departments",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "kongsberg-nanoavionics",
+    "name": "Kongsberg NanoAvionics",
+    "industry": "Small-satellite buses and avionics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand D30. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "kongsberg-nanoavionics--vilnius",
+        "label": "",
+        "address": "",
+        "city": "Vilnius",
+        "country": "Lithuania",
+        "lat": 54.68705,
+        "lng": 25.28291
+      }
+    ]
+  },
+  {
+    "id": "kp-labs",
+    "name": "KP Labs",
+    "industry": "On-board computers, data processing units, on-board AI software",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand E44, N30. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "kp-labs--gliwice",
+        "label": "",
+        "address": "",
+        "city": "Gliwice",
+        "country": "Poland",
+        "lat": 50.29411,
+        "lng": 18.66573
+      }
+    ]
+  },
+  {
+    "id": "logitech",
+    "name": "Logitech",
+    "industry": "Consumer electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "consumer",
+      "embedded",
+      "pcb"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "logitech--lausanne",
+        "label": "",
+        "address": "",
+        "city": "Lausanne",
+        "country": "Switzerland",
+        "lat": 46.52183,
+        "lng": 6.6327
+      }
+    ]
+  },
+  {
+    "id": "luminex",
+    "name": "Luminex",
+    "industry": "Lighting networks (Art-Net)",
+    "website": "https://www.luminex.be/",
+    "careersUrl": "https://www.luminex.be/company-2-2/jobs-2/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "networking",
+      "embedded",
+      "pcb"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "luminex--genk",
+        "label": "",
+        "address": "",
+        "city": "Genk",
+        "country": "Belgium",
+        "lat": 50.96549,
+        "lng": 5.50015
+      }
+    ]
+  },
+  {
+    "id": "magics-technologies",
+    "name": "Magics Technologies",
+    "industry": "Radiation-hardened integrated circuits",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand R28. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "magics-technologies--geel",
+        "label": "",
+        "address": "",
+        "city": "Geel",
+        "country": "Belgium",
+        "lat": 51.16108,
+        "lng": 4.99032
+      }
+    ]
+  },
+  {
+    "id": "mb-elettronica",
+    "name": "MB Elettronica",
+    "industry": "Electronics manufacturing with design and engineering support",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand M46. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "mb-elettronica--cortona",
+        "label": "",
+        "address": "",
+        "city": "Cortona",
+        "country": "Italy",
+        "lat": 43.2753,
+        "lng": 11.98506
+      }
+    ]
+  },
+  {
+    "id": "melexis",
+    "name": "Melexis",
+    "industry": "Automotive sensors",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "automotive",
+      "asic",
+      "analog",
+      "embedded"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "melexis--tessenderlo",
+        "label": "",
+        "address": "",
+        "city": "Tessenderlo",
+        "country": "Belgium",
+        "lat": 51.06762,
+        "lng": 5.08786
+      }
+    ]
+  },
+  {
+    "id": "microchip-technology",
+    "name": "Microchip Technology",
+    "industry": "Rad-tolerant FPGAs, microcontrollers, power and timing parts",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand R16 (Hall 6). Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "microchip-technology--chandler",
+        "label": "",
+        "address": "",
+        "city": "Chandler",
+        "country": "USA",
+        "lat": 33.3062,
+        "lng": -111.84118
+      }
+    ]
+  },
+  {
+    "id": "microtec",
+    "name": "Microtec",
+    "industry": "Design and manufacture of boards and equipment, test benches",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "test",
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand E09. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "microtec--ramonville-saint-agne",
+        "label": "",
+        "address": "",
+        "city": "Ramonville-Saint-Agne",
+        "country": "France",
+        "lat": 43.54605,
+        "lng": 1.47491
+      }
+    ]
+  },
+  {
+    "id": "mindcet",
+    "name": "MinDCet",
+    "industry": "Rad-hard power and mixed-signal ASIC design, test and screening",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog",
+      "power",
+      "test",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand 4166. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "mindcet--leuven",
+        "label": "",
+        "address": "",
+        "city": "Leuven",
+        "country": "Belgium",
+        "lat": 50.8792,
+        "lng": 4.70117
+      }
+    ]
+  },
+  {
+    "id": "n7-space",
+    "name": "N7 Space",
+    "industry": "Flight software, board support packages, qualification",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand N30. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "n7-space--warsaw",
+        "label": "",
+        "address": "",
+        "city": "Warsaw",
+        "country": "Poland",
+        "lat": 52.23196,
+        "lng": 21.00672
+      }
+    ]
+  },
+  {
+    "id": "nanoxplore",
+    "name": "NanoXplore",
+    "industry": "Radiation-hardened FPGAs and design tools",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand L47. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "nanoxplore--sevres",
+        "label": "",
+        "address": "",
+        "city": "Sèvres",
+        "country": "France",
+        "lat": 48.82474,
+        "lng": 2.21271
+      }
+    ]
+  },
+  {
+    "id": "newspace-systems",
+    "name": "NewSpace Systems",
+    "industry": "Attitude control components and sensors",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand K10. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "newspace-systems--somerset-west",
+        "label": "",
+        "address": "",
+        "city": "Somerset West",
+        "country": "South Africa",
+        "lat": -34.08222,
+        "lng": 18.84893
+      }
+    ]
+  },
+  {
+    "id": "nextage-b-v",
+    "name": "Nextage B.V.",
+    "industry": "Avionics engineering, software, automated test systems; developing its own single-board computers",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "software",
+      "test",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand 2510. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "nextage-b-v--netherlands",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Netherlands",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
+    "id": "nokia",
+    "name": "Nokia",
+    "industry": "Telecom",
+    "website": "",
+    "careersUrl": "https://jobs.nokia.com/en/sites/CX_1/jobs",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "telecom",
+      "networking"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "nokia--antwerp",
+        "label": "",
+        "address": "",
+        "city": "Antwerp",
+        "country": "Belgium",
+        "lat": 51.22111,
+        "lng": 4.39971
+      }
+    ]
+  },
+  {
+    "id": "nordes",
+    "name": "Nordes",
+    "industry": "Electronics manufacturing services, contract assembly",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand Y30. Designs in-house: No (assembly).",
+    "locations": [
+      {
+        "id": "nordes--wrocaw",
+        "label": "",
+        "address": "",
+        "city": "Wrocław",
+        "country": "Poland",
+        "lat": 51.12631,
+        "lng": 16.9782
+      }
+    ]
+  },
+  {
+    "id": "novo-space",
+    "name": "Novo Space",
+    "industry": "Modular SpaceVPX flight computers, FPGA and memory modules",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand S46. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "novo-space--usa",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "USA",
+        "lat": null,
+        "lng": null
+      },
+      {
+        "id": "novo-space--buenos-aires",
+        "label": "",
+        "address": "",
+        "city": "Buenos Aires",
+        "country": "Argentina",
+        "lat": -34.60956,
+        "lng": -58.38879
+      }
+    ]
+  },
+  {
+    "id": "npc-spacemind",
+    "name": "NPC Spacemind",
+    "industry": "CubeSat platforms and subsystems",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand D53. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "npc-spacemind--imola",
+        "label": "",
+        "address": "",
+        "city": "Imola",
+        "country": "Italy",
+        "lat": 44.35351,
+        "lng": 11.71412
+      }
+    ]
+  },
+  {
+    "id": "nxgsat",
+    "name": "nxgsat",
+    "industry": "5G NTN software modem for COTS and SoC platforms",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand K41. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "nxgsat--belgium",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Belgium",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
+    "id": "nxp-semiconductors",
+    "name": "NXP Semiconductors",
+    "industry": "Semiconductors",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "rf",
+      "analog"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "nxp-semiconductors--nijmegen",
+        "label": "",
+        "address": "",
+        "city": "Nijmegen",
+        "country": "Netherlands",
+        "lat": 51.84257,
+        "lng": 5.83896
+      }
+    ]
+  },
+  {
+    "id": "o-c-e-technology",
+    "name": "O.C.E. Technology",
+    "industry": "Rad-hard system-in-package parts, software tools for LEON and RISC-V",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand M34. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "o-c-e-technology--dublin",
+        "label": "",
+        "address": "",
+        "city": "Dublin",
+        "country": "Ireland",
+        "lat": 53.34938,
+        "lng": -6.26056
+      }
+    ]
+  },
+  {
+    "id": "panasonic-industry-europe",
+    "name": "Panasonic Industry Europe",
+    "industry": "PCB laminate materials (Megtron, Felios), passives",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand Z34. Designs in-house: n/a (materials).",
+    "locations": [
+      {
+        "id": "panasonic-industry-europe--ottobrunn",
+        "label": "",
+        "address": "",
+        "city": "Ottobrunn",
+        "country": "Germany",
+        "lat": 48.06484,
+        "lng": 11.66478
+      }
+    ]
+  },
+  {
+    "id": "pcb-design-ltd",
+    "name": "PCB Design Ltd.",
+    "industry": "Independent design house: schematic, PCB layout (many HDI), simulation, embedded software",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand E32. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "pcb-design-ltd--budapest",
+        "label": "",
+        "address": "",
+        "city": "Budapest",
+        "country": "Hungary",
+        "lat": 47.48185,
+        "lng": 19.14491
+      }
+    ]
+  },
+  {
+    "id": "printech-circuit-labs",
+    "name": "Printech Circuit Labs",
+    "industry": "Microwave and specialist PCBs",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "rf",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand M47. Designs in-house: No (fabrication).",
+    "locations": [
+      {
+        "id": "printech-circuit-labs--chelmsford",
+        "label": "",
+        "address": "",
+        "city": "Chelmsford",
+        "country": "UK",
+        "lat": 51.73453,
+        "lng": 0.47305
+      }
+    ]
+  },
+  {
+    "id": "prisma-electronics",
+    "name": "Prisma Electronics",
+    "industry": "Electronics design and manufacturing, harnesses",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand R40. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "prisma-electronics--alexandroupolis",
+        "label": "",
+        "address": "",
+        "city": "Alexandroupolis",
+        "country": "Greece",
+        "lat": 40.84567,
+        "lng": 25.87788
+      }
+    ]
+  },
+  {
+    "id": "prodrive-technologies",
+    "name": "Prodrive Technologies",
+    "industry": "High-tech electronics",
+    "website": "",
+    "careersUrl": "https://careers.prodrive-technologies.com/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "power",
+      "pcb"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "prodrive-technologies--eindhoven",
+        "label": "",
+        "address": "",
+        "city": "Eindhoven",
+        "country": "Netherlands",
+        "lat": 51.43926,
+        "lng": 5.47863
+      }
+    ]
+  },
+  {
+    "id": "pvs",
+    "name": "PVS",
+    "industry": "Audio over Ethernet",
+    "website": "https://pvs.global/",
+    "careersUrl": "https://pvs.global/be-en/careers",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "networking",
+      "embedded",
+      "pcb"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "pvs--stevoort",
+        "label": "",
+        "address": "",
+        "city": "Stevoort",
+        "country": "Belgium",
+        "lat": 50.91596,
+        "lng": 5.24708
+      }
+    ]
+  },
+  {
+    "id": "qinetiq-space",
+    "name": "QinetiQ Space",
+    "industry": "Space systems",
+    "website": "",
+    "careersUrl": "https://careers.qinetiq.com/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "qinetiq-space--kruibeke",
+        "label": "",
+        "address": "",
+        "city": "Kruibeke",
+        "country": "Belgium",
+        "lat": 51.17123,
+        "lng": 4.30911
+      }
+    ]
+  },
+  {
+    "id": "quicklogic",
+    "name": "QuickLogic",
+    "industry": "Embedded FPGA IP and rad-hard FPGAs",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand R19 (Hall 6). Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "quicklogic--san-jose",
+        "label": "",
+        "address": "",
+        "city": "San Jose",
+        "country": "USA",
+        "lat": 37.33617,
+        "lng": -121.89059
+      }
+    ]
+  },
+  {
+    "id": "ramon-space",
+    "name": "Ramon.Space",
+    "industry": "Space computing systems and processors",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand E51. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "ramon-space--yokneam",
+        "label": "",
+        "address": "",
+        "city": "Yokneam",
+        "country": "Israel",
+        "lat": 32.64806,
+        "lng": 35.09435
+      }
+    ]
+  },
+  {
+    "id": "rapidity-space",
+    "name": "Rapidity Space",
+    "industry": "Engineering services, on-board flight software",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand D36. Designs in-house: Service.",
+    "locations": [
+      {
+        "id": "rapidity-space--uppsala",
+        "label": "",
+        "address": "",
+        "city": "Uppsala",
+        "country": "Sweden",
+        "lat": 59.85861,
+        "lng": 17.63874
+      }
+    ]
+  },
+  {
+    "id": "realtra-space-systems-engineering",
+    "name": "Réaltra Space Systems Engineering",
+    "industry": "Launcher and satellite avionics, video telemetry",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "imaging",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand Y35. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "realtra-space-systems-engineering--dublin",
+        "label": "",
+        "address": "",
+        "city": "Dublin",
+        "country": "Ireland",
+        "lat": 53.34938,
+        "lng": -6.26056
+      }
+    ]
+  },
+  {
+    "id": "redwire",
+    "name": "Redwire",
+    "industry": "Satellites",
+    "website": "",
+    "careersUrl": "https://careers.rdw.com/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space",
+      "systems"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "redwire--kruibeke",
+        "label": "",
+        "address": "",
+        "city": "Kruibeke",
+        "country": "Belgium",
+        "lat": 51.17123,
+        "lng": 4.30911
+      },
+      {
+        "id": "redwire--luxembourg",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Luxembourg",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
+    "id": "renesas",
+    "name": "Renesas",
+    "industry": "Rad-hard analog and power ICs (on the Avnet stand)",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog",
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand L47. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "renesas--tokyo",
+        "label": "",
+        "address": "",
+        "city": "Tokyo",
+        "country": "Japan",
+        "lat": 35.67686,
+        "lng": 139.76389
+      }
+    ]
+  },
+  {
+    "id": "rf-design",
+    "name": "RF-Design",
+    "industry": "RF and microwave electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "rohde-schwarz",
+    "name": "Rohde & Schwarz",
+    "industry": "Test and measurement",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "test"
+    ],
+    "notes": "",
+    "locations": []
+  },
+  {
+    "id": "rovsing",
+    "name": "Rovsing",
+    "industry": "Electrical ground support and test equipment, software",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "software",
+      "test",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand K58. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "rovsing--skovlunde",
+        "label": "",
+        "address": "",
+        "city": "Skovlunde",
+        "country": "Denmark",
+        "lat": 55.72306,
+        "lng": 12.40271
+      }
+    ]
+  },
+  {
+    "id": "sanmina",
+    "name": "Sanmina",
+    "industry": "Global electronics manufacturing services with design support",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "manufacturing",
+      "pcb",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand check app. Designs in-house: Partly.",
+    "locations": [
+      {
+        "id": "sanmina--san-jose",
+        "label": "",
+        "address": "",
+        "city": "San Jose",
+        "country": "USA",
+        "lat": 37.33617,
+        "lng": -121.89059
+      }
+    ]
+  },
+  {
+    "id": "selha-group",
+    "name": "Selha Group",
+    "industry": "RF and microwave electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "septentrio",
+    "name": "Septentrio",
+    "industry": "GNSS receivers",
+    "website": "",
+    "careersUrl": "https://jobsatseptentrio.hire.trakstar.com/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "pcb",
+      "embedded"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "septentrio--leuven",
+        "label": "",
+        "address": "",
+        "city": "Leuven",
+        "country": "Belgium",
+        "lat": 50.8792,
+        "lng": 4.70117
+      }
+    ]
+  },
+  {
+    "id": "ses",
+    "name": "SES",
+    "industry": "Satellite operator",
+    "website": "",
+    "careersUrl": "https://careers.ses.com/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space",
+      "telecom",
+      "dsp",
+      "fpga"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "ses--betzdorf",
+        "label": "",
+        "address": "",
+        "city": "Betzdorf",
+        "country": "Luxembourg",
+        "lat": 49.68738,
+        "lng": 6.35079
+      }
+    ]
+  },
+  {
+    "id": "simera-sense",
+    "name": "Simera Sense",
+    "industry": "Optical payloads and on-board image processing",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "imaging",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand F49. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "simera-sense--leuven",
+        "label": "",
+        "address": "",
+        "city": "Leuven",
+        "country": "Belgium",
+        "lat": 50.8792,
+        "lng": 4.70117
+      }
+    ]
+  },
+  {
+    "id": "sioux",
+    "name": "Sioux",
+    "industry": "Embedded / high-tech engineering",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "sioux--eindhoven",
+        "label": "",
+        "address": "",
+        "city": "Eindhoven",
+        "country": "Netherlands",
+        "lat": 51.43926,
+        "lng": 5.47863
+      }
+    ]
+  },
+  {
+    "id": "sitael",
+    "name": "SITAEL",
+    "industry": "Equipment maker with electronics departments",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "skylabs",
+    "name": "SkyLabs",
+    "industry": "Miniaturised on-board computers and avionics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand L10. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "skylabs--maribor",
+        "label": "",
+        "address": "",
+        "city": "Maribor",
+        "country": "Slovenia",
+        "lat": 46.55764,
+        "lng": 15.64559
+      }
+    ]
+  },
+  {
+    "id": "sofics",
+    "name": "Sofics",
+    "industry": "Chip IP (I/O and ESD)",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "analog"
+    ],
+    "notes": "",
+    "locations": []
+  },
+  {
+    "id": "soitec",
+    "name": "Soitec",
+    "industry": "GaN semiconductors",
+    "website": "",
+    "careersUrl": "",
+    "email": "info.epigan@soitec.com",
+    "phone": "011 56 66 20",
+    "tags": [
+      "asic",
+      "rf",
+      "power",
+      "manufacturing"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "soitec--hasselt",
+        "label": "",
+        "address": "Corda Campus",
+        "city": "Hasselt",
+        "country": "Belgium",
+        "lat": 50.93037,
+        "lng": 5.3378
+      }
+    ]
+  },
+  {
+    "id": "space-applications-services",
+    "name": "Space Applications Services",
+    "industry": "Space systems, satellites",
+    "website": "",
+    "careersUrl": "https://www.spaceapplications.com/open-positions",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space",
+      "software",
+      "robotics",
+      "embedded"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand S20. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "space-applications-services--zaventem",
+        "label": "",
+        "address": "",
+        "city": "Zaventem",
+        "country": "Belgium",
+        "lat": 50.88062,
+        "lng": 4.473
+      }
+    ]
+  },
+  {
+    "id": "space-ic",
+    "name": "SPACE IC",
+    "industry": "Rad-hard power-management and interface ICs",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "asic",
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand G34. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "space-ic--hannover",
+        "label": "",
+        "address": "",
+        "city": "Hannover",
+        "country": "Germany",
+        "lat": 52.37448,
+        "lng": 9.73855
+      }
+    ]
+  },
+  {
+    "id": "space-inventor",
+    "name": "Space Inventor",
+    "industry": "Modular small-satellite platforms and avionics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand E45. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "space-inventor--aalborg",
+        "label": "",
+        "address": "",
+        "city": "Aalborg",
+        "country": "Denmark",
+        "lat": 57.04626,
+        "lng": 9.92153
+      }
+    ]
+  },
+  {
+    "id": "spacebel",
+    "name": "Spacebel",
+    "industry": "Space software, including on-board flight software",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand M35. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "spacebel--angleur",
+        "label": "",
+        "address": "",
+        "city": "Angleur",
+        "country": "Belgium",
+        "lat": 50.61312,
+        "lng": 5.59866
+      }
+    ]
+  },
+  {
+    "id": "spectricity",
+    "name": "Spectricity",
+    "industry": "Spectral image sensors",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "imaging",
+      "asic"
+    ],
+    "notes": "",
+    "locations": []
+  },
+  {
+    "id": "spherical",
+    "name": "Spherical",
+    "industry": "Space electronics",
+    "website": "",
+    "careersUrl": "https://spherical.breezy.hr/",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space",
+      "pcb",
+      "power",
+      "asic"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand E37. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "spherical--rotterdam",
+        "label": "",
+        "address": "",
+        "city": "Rotterdam",
+        "country": "Netherlands",
+        "lat": 51.92444,
+        "lng": 4.47775
+      }
+    ]
+  },
+  {
+    "id": "st-engineering-idirect",
+    "name": "ST Engineering iDirect",
+    "industry": "Electronics manufacturing for satcom equipment",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "manufacturing",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand K41. Designs in-house: Partly.",
+    "locations": [
+      {
+        "id": "st-engineering-idirect--erpe-mere",
+        "label": "",
+        "address": "",
+        "city": "Erpe-Mere",
+        "country": "Belgium",
+        "lat": 50.92264,
+        "lng": 3.94599
+      }
+    ]
+  },
+  {
+    "id": "star-dundee",
+    "name": "STAR-Dundee",
+    "industry": "SpaceWire and SpaceFibre interface boards, IP cores, test equipment",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "pcb",
+      "test",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand L01. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "star-dundee--dundee",
+        "label": "",
+        "address": "",
+        "city": "Dundee",
+        "country": "UK",
+        "lat": 56.46059,
+        "lng": -2.97019
+      }
+    ]
+  },
+  {
+    "id": "stmicroelectronics",
+    "name": "STMicroelectronics",
+    "industry": "Rad-hard power, logic and data converters",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand P01. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "stmicroelectronics--geneva",
+        "label": "",
+        "address": "",
+        "city": "Geneva",
+        "country": "Switzerland",
+        "lat": 46.20176,
+        "lng": 6.1466
+      }
+    ]
+  },
+  {
+    "id": "technolution",
+    "name": "Technolution",
+    "industry": "Electronics and embedded-systems development partner, hardware plus software",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "software",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand L41 (NL Space). Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "technolution--gouda",
+        "label": "",
+        "address": "",
+        "city": "Gouda",
+        "country": "Netherlands",
+        "lat": 52.01812,
+        "lng": 4.71112
+      }
+    ]
+  },
+  {
+    "id": "teledyne-incl-e2v",
+    "name": "Teledyne (incl. e2v)",
+    "industry": "Space-grade processors, data converters, sensors",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand B09. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "teledyne-incl-e2v--thousand-oaks",
+        "label": "",
+        "address": "",
+        "city": "Thousand Oaks",
+        "country": "USA",
+        "lat": 34.17056,
+        "lng": -118.83759
+      },
+      {
+        "id": "teledyne-incl-e2v--chelmsford",
+        "label": "",
+        "address": "",
+        "city": "Chelmsford",
+        "country": "UK",
+        "lat": 51.73453,
+        "lng": 0.47305
+      },
+      {
+        "id": "teledyne-incl-e2v--grenoble",
+        "label": "",
+        "address": "",
+        "city": "Grenoble",
+        "country": "France",
+        "lat": 45.18756,
+        "lng": 5.73578
+      }
+    ]
+  },
+  {
+    "id": "teledyne-labtech",
+    "name": "Teledyne Labtech",
+    "industry": "Microwave PCBs and assemblies",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "rf",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand A19. Designs in-house: Partly.",
+    "locations": [
+      {
+        "id": "teledyne-labtech--presteigne",
+        "label": "",
+        "address": "",
+        "city": "Presteigne",
+        "country": "UK",
+        "lat": 52.29266,
+        "lng": -3.03053
+      }
+    ]
+  },
+  {
+    "id": "teletel",
+    "name": "TELETEL",
+    "industry": "SpaceWire/SpaceFibre test equipment, embedded systems",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "fpga",
+      "embedded",
+      "test",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand L56. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "teletel--athens",
+        "label": "",
+        "address": "",
+        "city": "Athens",
+        "country": "Greece",
+        "lat": 37.97556,
+        "lng": 23.73483
+      }
+    ]
+  },
+  {
+    "id": "televic",
+    "name": "Télevic",
+    "industry": "Communication and rail electronics",
+    "website": "",
+    "careersUrl": "https://www.televic.com/en/vacancies",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded"
+    ],
+    "notes": "",
+    "locations": [
+      {
+        "id": "televic--izegem",
+        "label": "",
+        "address": "",
+        "city": "Izegem",
+        "country": "Belgium",
+        "lat": 50.91983,
+        "lng": 3.21543
+      }
+    ]
+  },
+  {
+    "id": "temis",
+    "name": "TEMIS",
+    "industry": "Avionics and on-board electronic units",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand P10. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "temis--corbetta",
+        "label": "",
+        "address": "",
+        "city": "Corbetta",
+        "country": "Italy",
+        "lat": 45.46594,
+        "lng": 8.92009
+      }
+    ]
+  },
+  {
+    "id": "tensor-tech",
+    "name": "Tensor Tech",
+    "industry": "Attitude control units with integrated electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand D39. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "tensor-tech--taiwan",
+        "label": "",
+        "address": "",
+        "city": "",
+        "country": "Taiwan",
+        "lat": null,
+        "lng": null
+      }
+    ]
+  },
+  {
+    "id": "terma",
+    "name": "Terma",
+    "industry": "Power units, star trackers, space electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "power",
+      "imaging",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand R39. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "terma--lystrup",
+        "label": "",
+        "address": "",
+        "city": "Lystrup",
+        "country": "Denmark",
+        "lat": 56.23632,
+        "lng": 10.23838
+      }
+    ]
+  },
+  {
+    "id": "texas-instruments",
+    "name": "Texas Instruments",
+    "industry": "Rad-hard analog, power and data converters",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "analog",
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand Q35. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "texas-instruments--dallas",
+        "label": "",
+        "address": "",
+        "city": "Dallas",
+        "country": "USA",
+        "lat": 32.77627,
+        "lng": -96.79686
+      },
+      {
+        "id": "texas-instruments--freising",
+        "label": "",
+        "address": "",
+        "city": "Freising",
+        "country": "Germany",
+        "lat": 48.40083,
+        "lng": 11.74396
+      }
+    ]
+  },
+  {
+    "id": "thales-alenia-space-belgium",
+    "name": "Thales Alenia Space Belgium",
+    "industry": "Satellites",
+    "website": "",
+    "careersUrl": "https://www.thalesaleniaspace.com/en/talents-careers",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "space",
+      "power",
+      "embedded"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand M35. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "thales-alenia-space-belgium--hasselt",
+        "label": "",
+        "address": "Corda Campus",
+        "city": "Hasselt",
+        "country": "Belgium",
+        "lat": 50.93037,
+        "lng": 5.3378
+      },
+      {
+        "id": "thales-alenia-space-belgium--charleroi",
+        "label": "",
+        "address": "",
+        "city": "Charleroi",
+        "country": "Belgium",
+        "lat": 50.41162,
+        "lng": 4.44453
+      }
+    ]
+  },
+  {
+    "id": "tusk-ic",
+    "name": "TUSK IC",
+    "industry": "RF and mm-wave integrated circuit design",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "asic",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand K41. Designs in-house: Yes + service.",
+    "locations": [
+      {
+        "id": "tusk-ic--antwerp",
+        "label": "",
+        "address": "",
+        "city": "Antwerp",
+        "country": "Belgium",
+        "lat": 51.22111,
+        "lng": 4.39971
+      }
+    ]
+  },
+  {
+    "id": "unibap-space-solutions",
+    "name": "Unibap Space Solutions",
+    "industry": "Edge computers for in-orbit data processing",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand B32. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "unibap-space-solutions--uppsala",
+        "label": "",
+        "address": "",
+        "city": "Uppsala",
+        "country": "Sweden",
+        "lat": 59.85861,
+        "lng": 17.63874
+      }
+    ]
+  },
+  {
+    "id": "vectronic-aerospace",
+    "name": "VECTRONIC Aerospace",
+    "industry": "Reaction wheels, star trackers, on-board electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "imaging",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand W40. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "vectronic-aerospace--berlin",
+        "label": "",
+        "address": "",
+        "city": "Berlin",
+        "country": "Germany",
+        "lat": 52.51739,
+        "lng": 13.39513
+      }
+    ]
+  },
+  {
+    "id": "viper-rf",
+    "name": "VIPER RF",
+    "industry": "RF and microwave electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "viscom",
+    "name": "Viscom",
+    "industry": "Optical and X-ray inspection systems for PCB assemblies",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "test",
+      "imaging",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand T57. Designs in-house: n/a (equipment).",
+    "locations": [
+      {
+        "id": "viscom--hannover",
+        "label": "",
+        "address": "",
+        "city": "Hannover",
+        "country": "Germany",
+        "lat": 52.37448,
+        "lng": 9.73855
+      }
+    ]
+  },
+  {
+    "id": "watt-well",
+    "name": "Watt & Well",
+    "industry": "Power electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "power",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand D47. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "watt-well--pertuis",
+        "label": "",
+        "address": "",
+        "city": "Pertuis",
+        "country": "France",
+        "lat": 43.69515,
+        "lng": 5.50327
+      }
+    ]
+  },
+  {
+    "id": "work-microwave",
+    "name": "WORK Microwave",
+    "industry": "RF and microwave electronics",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "rf",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026 exhibitor; design work not yet checked.",
+    "locations": []
+  },
+  {
+    "id": "xiphos",
+    "name": "Xiphos",
+    "industry": "Zynq-based on-board processors (Q7, Q8)",
+    "website": "",
+    "careersUrl": "",
+    "email": "",
+    "phone": "",
+    "tags": [
+      "pcb",
+      "embedded",
+      "space"
+    ],
+    "notes": "Space Tech Expo Europe 2026, stand B52. Designs in-house: Yes.",
+    "locations": [
+      {
+        "id": "xiphos--montreal",
+        "label": "",
+        "address": "",
+        "city": "Montreal",
+        "country": "Canada",
+        "lat": 45.50318,
+        "lng": -73.56981
+      }
+    ]
+  }
+]

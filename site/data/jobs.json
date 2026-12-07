@@ -1,0 +1,1056 @@
+[
+  {
+    "id": "aerospacelab--electronics-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--mont-saint-guibert"
+    ],
+    "title": "Electronics Engineer",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://www.aerospacelab.com/jobs/detail/all-engineer-avionics-ee-electronics-engineer-32",
+    "tags": [
+      "pcb",
+      "power",
+      "hardware",
+      "space"
+    ],
+    "description": "Designs and leads spacecraft electronics subsystems (power, digital, sensor interfaces) across the full lifecycle. MSc + several years of circuit design.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "aerospacelab--junior-electronics-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--mont-saint-guibert"
+    ],
+    "title": "Junior Electronics Engineer",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "open",
+    "url": "https://www.aerospacelab.com/jobs/detail/all-engineer-avionics-junior-electronics-engineer-289",
+    "tags": [
+      "pcb",
+      "embedded",
+      "hardware",
+      "space"
+    ],
+    "description": "Supports spacecraft electronics design: power, sensor interfaces, digital hardware and embedded software. MSc, entry-level.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "aerospacelab--power-electronics-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--mont-saint-guibert"
+    ],
+    "title": "Power Electronics Engineer",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://www.aerospacelab.com/jobs/detail/all-engineer-avionics-ee-electronics-engineer-power-electronics-engineer-263",
+    "tags": [
+      "power",
+      "pcb",
+      "hardware",
+      "space"
+    ],
+    "description": "Designs spacecraft power systems and converters, leads integration and test. MSc/PhD + 3 years of power-supply design.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "aerospacelab--fpga-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--mont-saint-guibert",
+      "aerospacelab--france"
+    ],
+    "title": "FPGA Engineer",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://www.aerospacelab.com/jobs/detail/all-engineer-avionics-fpga-fpga-engineer-34",
+    "tags": [
+      "fpga",
+      "space"
+    ],
+    "description": "Designs, simulates and tests RTL for satellite units with PCB and firmware engineers. MSc/PhD or equivalent experience.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "aerospacelab--senior-fpga-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--mont-saint-guibert"
+    ],
+    "title": "Senior FPGA Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.aerospacelab.com/jobs/detail/senior-fpga-engineer-440",
+    "tags": [
+      "fpga",
+      "space"
+    ],
+    "description": "Architects satellite FPGA designs, owns verification strategy, mentors engineers. MSc/PhD + 5–10 years of RTL.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "aerospacelab--embedded-software-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--mont-saint-guibert"
+    ],
+    "title": "Embedded Software Engineer",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://www.aerospacelab.com/jobs/detail/all-engineer-avionics-embedded-software-engineer-35",
+    "tags": [
+      "embedded",
+      "software",
+      "space"
+    ],
+    "description": "Develops firmware and on-board applications for spacecraft units. BSc/MSc/PhD; years not stated.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "deltatec--hardware-development-engineer-electronics-thermal-mechanical",
+    "companyId": "deltatec",
+    "locationIds": [
+      "deltatec--ans"
+    ],
+    "title": "Hardware Development Engineer (Electronics, Thermal & Mechanical)",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://jobs.deltatec.be/jobs/4351/",
+    "tags": [
+      "pcb",
+      "hardware",
+      "mechanical",
+      "space"
+    ],
+    "description": "Designs electronics and contributes to thermal/mechanical design for space, imaging and video products. MSc (electromechanical preferred).",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "deltatec--senior-hardware-engineer",
+    "companyId": "deltatec",
+    "locationIds": [
+      "deltatec--ans"
+    ],
+    "title": "Senior Hardware Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://jobs.deltatec.be/jobs/4363-2/",
+    "tags": [
+      "pcb",
+      "fpga",
+      "embedded",
+      "hardware"
+    ],
+    "description": "Designs boards, FPGA and embedded software for imaging, space and embedded projects. BSc/MSc + at least 10 years.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "deltatec--hardware-engineer",
+    "companyId": "deltatec",
+    "locationIds": [
+      "deltatec--ans"
+    ],
+    "title": "Hardware Engineer",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "open",
+    "url": "https://jobs.deltatec.be/jobs/4363/",
+    "tags": [
+      "pcb",
+      "fpga",
+      "embedded",
+      "hardware"
+    ],
+    "description": "Same scope as the senior role (boards, FPGA, firmware), aimed at juniors. BSc/MSc.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "deltatec--fpga-designer",
+    "companyId": "deltatec",
+    "locationIds": [
+      "deltatec--ans"
+    ],
+    "title": "FPGA Designer",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://jobs.deltatec.be/jobs/4364/",
+    "tags": [
+      "fpga",
+      "imaging"
+    ],
+    "description": "Develops FPGAs for broadcast, medical and imaging projects. MSc + 3 years of FPGA, ideally video/image processing.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "deltatec--senior-fpga-designer",
+    "companyId": "deltatec",
+    "locationIds": [
+      "deltatec--ans"
+    ],
+    "title": "Senior FPGA Designer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://jobs.deltatec.be/jobs/4361/",
+    "tags": [
+      "fpga",
+      "imaging",
+      "space"
+    ],
+    "description": "Leads FPGA development for imaging, space and embedded projects. MSc + at least 10 years of FPGA.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "deltatec--experienced-space-hardware-engineer-design-ait",
+    "companyId": "deltatec",
+    "locationIds": [
+      "deltatec--ans"
+    ],
+    "title": "Experienced Space Hardware Engineer (Design & AIT)",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://jobs.deltatec.be/jobs/4362/",
+    "tags": [
+      "hardware",
+      "pcb",
+      "test",
+      "space"
+    ],
+    "description": "Designs and tests space-mission hardware, including AIT and flight validation. MSc + 3 years of HW design or AIT.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "deltatec--hardware-internship",
+    "companyId": "deltatec",
+    "locationIds": [
+      "deltatec--ans"
+    ],
+    "title": "Hardware Internship",
+    "type": "vacancy",
+    "level": "internship",
+    "status": "open",
+    "url": "https://jobs.deltatec.be/jobs/3365-2/",
+    "tags": [
+      "fpga"
+    ],
+    "description": "Student/thesis internship on FPGA topics (codec, Aurora link, DMA controllers). Bachelor level, no experience.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "spherical--electronics-engineer",
+    "companyId": "spherical",
+    "locationIds": [
+      "spherical--rotterdam"
+    ],
+    "title": "Electronics Engineer",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://spherical.breezy.hr/p/7b7da5efc4ba01-electronics-engineer",
+    "tags": [
+      "pcb",
+      "hardware",
+      "space",
+      "test"
+    ],
+    "description": "Designs satellite electronics: PCB assemblies, part specs, qualification testing. BSc preferred; years not stated.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "spherical--senior-electronics-engineer",
+    "companyId": "spherical",
+    "locationIds": [
+      "spherical--rotterdam"
+    ],
+    "title": "Senior Electronics Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://spherical.breezy.hr/p/993cbfe803c701-senior-electronics-engineer",
+    "tags": [
+      "pcb",
+      "hardware",
+      "space"
+    ],
+    "description": "Same as Electronics Engineer plus leading qualification and mentoring juniors. Needs space PA/QA and full-lifecycle experience.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "antwerp-space--architectural-engineer-hardware-security-anti-tampering",
+    "companyId": "antwerp-space",
+    "locationIds": [
+      "antwerp-space--hoboken"
+    ],
+    "title": "Architectural Engineer – Hardware Security & Anti-Tampering",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://jobpage.cvwarehouse.com/ApplicationForm/AppForm?companyGuid=cb184417-1e4e-4b70-850f-be503d361263&lang=en-US&job=390411&q=Architectural-Engineer-Hardware-Security-Anti-Tampering",
+    "tags": [
+      "security",
+      "hardware",
+      "space",
+      "defense"
+    ],
+    "description": "Defines security and anti-tamper architecture for space/defence hardware — architect-level specialist.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "antwerp-space--design-engineer-dsp-algorithms",
+    "companyId": "antwerp-space",
+    "locationIds": [
+      "antwerp-space--hoboken"
+    ],
+    "title": "Design Engineer – DSP Algorithms",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://jobpage.cvwarehouse.com/ApplicationForm/AppForm?companyGuid=cb184417-1e4e-4b70-850f-be503d361263&lang=en-US&job=396990&q=Design-Engineer-DSP-Algorithms",
+    "tags": [
+      "dsp",
+      "rf",
+      "space",
+      "telecom"
+    ],
+    "description": "Designs DSP algorithms for satellite communication payloads.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "intersoft-electronics--digital-design-engineer-fpga-hdl",
+    "companyId": "intersoft-electronics",
+    "locationIds": [
+      "intersoft-electronics--olen"
+    ],
+    "title": "Digital Design Engineer (FPGA/HDL)",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "closed",
+    "url": "https://jobs.intersoft-electronics.group/nl/digital-design-engineer-fpga-developer",
+    "tags": [
+      "fpga",
+      "defense",
+      "rf"
+    ],
+    "description": "FPGA/HDL digital design for radar and IFF test equipment.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "pvs--production-engineer-electronics",
+    "companyId": "pvs",
+    "locationIds": [
+      "pvs--stevoort"
+    ],
+    "title": "Production Engineer (Electronics)",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "closed",
+    "url": "https://pvs.global/be-en/careers/d/production-engineer-electronics",
+    "tags": [
+      "test",
+      "manufacturing",
+      "pcb"
+    ],
+    "description": "Supports the electronics production line: process, test and yield for audio products.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "nokia--open-application",
+    "companyId": "nokia",
+    "locationIds": [
+      "nokia--antwerp"
+    ],
+    "title": "Open application",
+    "type": "open-application",
+    "level": "",
+    "status": "open",
+    "url": "https://jobs.nokia.com/en/sites/CX_1/jobs?lastSelectedFacet=LOCATIONS&mode=location&selectedLocationsFacet=300000000471490",
+    "tags": [
+      "telecom"
+    ],
+    "description": "No specific role — open application to the Antwerp site.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "dream-chip--soc-architect-hdl",
+    "companyId": "dream-chip",
+    "locationIds": [
+      "dream-chip--waalre"
+    ],
+    "title": "SOC Architect (HDL)",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.dreamchip.de/career#open",
+    "tags": [
+      "asic",
+      "fpga",
+      "imaging"
+    ],
+    "description": "Defines SoC architectures from customer requirements, works with design and verification teams. BSc/MSc + 5 years of ASIC architecture.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "luminex--open-application",
+    "companyId": "luminex",
+    "locationIds": [
+      "luminex--genk"
+    ],
+    "title": "Open application",
+    "type": "open-application",
+    "level": "",
+    "status": "open",
+    "url": "https://www.luminex.be/company-2-2/jobs-2/",
+    "tags": [
+      "networking",
+      "embedded"
+    ],
+    "description": "No specific role — open application.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "space-applications-services--open-positions",
+    "companyId": "space-applications-services",
+    "locationIds": [
+      "space-applications-services--zaventem"
+    ],
+    "title": "Open positions",
+    "type": "open-application",
+    "level": "",
+    "status": "open",
+    "url": "https://www.spaceapplications.com/open-positions",
+    "tags": [
+      "space",
+      "robotics"
+    ],
+    "description": "No specific hardware role confirmed.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "soitec--direct-outreach",
+    "companyId": "soitec",
+    "locationIds": [
+      "soitec--hasselt"
+    ],
+    "title": "Direct outreach",
+    "type": "open-application",
+    "level": "",
+    "status": "open",
+    "url": "mailto:info.epigan@soitec.com",
+    "tags": [
+      "asic",
+      "manufacturing"
+    ],
+    "description": "No vacancy — direct outreach.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "melexis--senior-embedded-software-engineer-arm-cortex-m",
+    "companyId": "melexis",
+    "locationIds": [
+      "melexis--tessenderlo"
+    ],
+    "title": "Senior Embedded Software Engineer (ARM Cortex-M)",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://be.indeed.com/rc/clk?jk=356c23f14670dc47",
+    "tags": [
+      "embedded",
+      "automotive"
+    ],
+    "description": "Senior firmware for Cortex-M automotive sensor ICs.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "emtronix--hardware-electronics-engineer-embedded",
+    "companyId": "emtronix",
+    "locationIds": [
+      "emtronix--hautcharage"
+    ],
+    "title": "Hardware Electronics Engineer (Embedded)",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://emtronix.lu/jobs/",
+    "tags": [
+      "embedded",
+      "pcb",
+      "space",
+      "hardware"
+    ],
+    "description": "Designs embedded electronics for space and industrial customers.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "ses--senior-engineer-embedded-software-meosphere",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "(Senior) Engineer, Embedded Software, meoSphere",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-Embedded-Software%2C-meoSphere-1/1396148533/",
+    "tags": [
+      "embedded",
+      "software",
+      "space"
+    ],
+    "description": "Develops real-time embedded software for satellite payloads. 5+ years in satcom, avionics or safety-critical work.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "ses--senior-engineer-fpga-asic-system-architecture-meosphere",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "Senior Engineer, FPGA & ASIC System Architecture, meoSphere",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-Senior-Engineer%2C-FPGA-&-ASIC-System-Architecture%2C-meoSphere/1407759333/",
+    "tags": [
+      "fpga",
+      "asic",
+      "space",
+      "telecom"
+    ],
+    "description": "Architects FPGA/RFSoC/ASIC digital payloads for satcom. MSc/PhD + about 10 years.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "ses--senior-engineer-dsp-systems-engineering-meosphere",
+    "companyId": "ses",
+    "locationIds": [
+      "ses--betzdorf"
+    ],
+    "title": "(Senior) Engineer, DSP Systems Engineering, meoSphere",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://careers.ses.com/job/Betzdorf-%28Senior%29-Engineer%2C-DSP-Systems-Engineering%2C-meoSphere/1277305301/",
+    "tags": [
+      "dsp",
+      "space",
+      "telecom"
+    ],
+    "description": "Designs and validates DSP algorithms (beamforming, MIMO, channelisation) for payload ASICs/FPGAs. MS/PhD + 5 years.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "redwire--satellite-electronic-system-engineer",
+    "companyId": "redwire",
+    "locationIds": [
+      "redwire--kruibeke"
+    ],
+    "title": "Satellite Electronic System Engineer",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://careers.rdw.com/jobs/satellite-electronic-system-engineer-kruibeke-belgium",
+    "tags": [
+      "systems",
+      "hardware",
+      "space"
+    ],
+    "description": "System-level electronics engineering for satellite platforms and payloads.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "sioux--software-architect-embedded",
+    "companyId": "sioux",
+    "locationIds": [
+      "sioux--eindhoven"
+    ],
+    "title": "Software Architect (embedded)",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://nl.indeed.com/rc/clk?jk=a57e8974c9e1e8a1",
+    "tags": [
+      "embedded",
+      "software"
+    ],
+    "description": "Owns software architecture for embedded high-tech systems; senior.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "imec--hardware-engineer",
+    "companyId": "imec",
+    "locationIds": [
+      "imec--leuven"
+    ],
+    "title": "Hardware Engineer",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "open",
+    "url": "https://www.imec-int.com/en/work-at-imec/job-opportunities/hardware-engineer-0",
+    "tags": [
+      "hardware",
+      "manufacturing"
+    ],
+    "description": "Maintains and optimises cleanroom semiconductor production equipment — maintenance, not design. MSc Industrial Sciences; starters welcome.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "imec--embedded-software-and-system-test-engineer",
+    "companyId": "imec",
+    "locationIds": [
+      "imec--leuven"
+    ],
+    "title": "Embedded Software and System Test Engineer",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "closed",
+    "url": "https://www.imec.be/nl/je-carriere-bij-imec/vacatures/embedded-software-and-system-test-engineer",
+    "tags": [
+      "embedded",
+      "software",
+      "test"
+    ],
+    "description": "Embedded software development plus system testing.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "barco--embedded-software-engineer",
+    "companyId": "barco",
+    "locationIds": [
+      "barco--kortrijk"
+    ],
+    "title": "Embedded Software Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "closed",
+    "url": "https://jobs.barco.com/job/Kortrijk-Embedded-Software-Engineer/1146984601/",
+    "tags": [
+      "embedded",
+      "software",
+      "imaging"
+    ],
+    "description": "Position has been filled.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "televic--embedded-engineer",
+    "companyId": "televic",
+    "locationIds": [
+      "televic--izegem"
+    ],
+    "title": "Embedded Engineer",
+    "type": "vacancy",
+    "level": "",
+    "status": "closed",
+    "url": "https://www.televic.com/en/vacancies/embedded-engineer-1",
+    "tags": [
+      "embedded"
+    ],
+    "description": "No longer listed on the Télevic careers site.",
+    "details": "",
+    "addedOn": "2026-09-25",
+    "checkedOn": "2026-09-25"
+  },
+  {
+    "id": "aerospacelab--ait-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--mont-saint-guibert"
+    ],
+    "title": "AIT Engineer",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://www.aerospacelab.com/jobs/detail/all-manufacturing-ait-ait-engineer-22",
+    "tags": [
+      "test",
+      "space"
+    ],
+    "description": "Assembles, integrates and environmentally tests satellites; manages ground support equipment. MSc; years not stated.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "aerospacelab--5g-ntn-test-engineer",
+    "companyId": "aerospacelab",
+    "locationIds": [
+      "aerospacelab--mont-saint-guibert"
+    ],
+    "title": "5G NTN Test Engineer",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://www.aerospacelab.com/jobs/detail/5g-ntn-test-engineer-407",
+    "tags": [
+      "test",
+      "telecom",
+      "rf",
+      "space"
+    ],
+    "description": "Writes and runs test plans for 5G non-terrestrial network (satellite) RAN components. Needs 5G NR and telecom test background.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "icsense--junior-digital-physical-design-pnr-engineer",
+    "companyId": "icsense",
+    "locationIds": [
+      "icsense--leuven"
+    ],
+    "title": "Junior Digital Physical Design / PnR Engineer",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "open",
+    "url": "https://www.icsense.com/careers/junior-digital-physical-design-pnr-engineer/",
+    "tags": [
+      "asic"
+    ],
+    "description": "Digital and mixed-signal ASIC physical design: place & route and top-level assembly. MSc EE; junior.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "icsense--senior-digital-design-engineer",
+    "companyId": "icsense",
+    "locationIds": [
+      "icsense--leuven",
+      "icsense--ghent"
+    ],
+    "title": "Senior Digital Design Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.icsense.com/careers/senior-digital-design-engineer/",
+    "tags": [
+      "asic"
+    ],
+    "description": "Designs and verifies ICs, leads technical work and coaches juniors. 4+ years of digital IC design.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "icsense--ate-test-development-engineer",
+    "companyId": "icsense",
+    "locationIds": [
+      "icsense--leuven"
+    ],
+    "title": "ATE Test Development Engineer",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "open",
+    "url": "https://www.icsense.com/careers/ate-test-development-engineer/",
+    "tags": [
+      "asic",
+      "test"
+    ],
+    "description": "Builds and optimises automated test programs for production chips and drives yield. Industrial Engineering master; ATE experience a plus.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "easics--design-engineer-fpga-asic",
+    "companyId": "easics",
+    "locationIds": [
+      "easics--leuven"
+    ],
+    "title": "Design Engineer (FPGA/ASIC)",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "open",
+    "url": "https://www.easics.com/job/design-engineers/",
+    "tags": [
+      "fpga",
+      "asic",
+      "embedded"
+    ],
+    "description": "FPGA, ASIC and embedded design, verification and modelling (VHDL, Verilog, Python). MSc/PhD; starters get full training.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "caeleste--senior-analog-design-engineer",
+    "companyId": "caeleste",
+    "locationIds": [
+      "caeleste--mechelen"
+    ],
+    "title": "Senior Analog Design Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://caeleste.be/senior-analog-designer/",
+    "tags": [
+      "asic",
+      "analog",
+      "imaging"
+    ],
+    "description": "Designs and architects next-generation CMOS image sensors, incl. verification and circuit research. MSc/PhD; years not stated.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "caeleste--senior-test-characterization-engineer",
+    "companyId": "caeleste",
+    "locationIds": [
+      "caeleste--mechelen"
+    ],
+    "title": "Senior Test & Characterization Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://caeleste.be/characterization-engineer/",
+    "tags": [
+      "test",
+      "imaging"
+    ],
+    "description": "Owns validation and characterisation of CMOS image sensors. Master + 5 years of test/characterisation.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "prodrive-technologies--embedded-software-engineer-pc",
+    "companyId": "prodrive-technologies",
+    "locationIds": [
+      "prodrive-technologies--eindhoven"
+    ],
+    "title": "Embedded Software Engineer PC",
+    "type": "vacancy",
+    "level": "medior",
+    "status": "open",
+    "url": "https://careers.prodrive-technologies.com/vacancies/embedded-software-engineer-pc",
+    "tags": [
+      "embedded",
+      "software",
+      "power"
+    ],
+    "description": "Embedded software for hydrogen rectifiers and power-conversion electronics. BSc/MSc + 5 years.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "imec--digital-ic-design-engineer",
+    "companyId": "imec",
+    "locationIds": [
+      "imec--eindhoven"
+    ],
+    "title": "Digital IC Design Engineer",
+    "type": "vacancy",
+    "level": "senior",
+    "status": "open",
+    "url": "https://www.imec-int.com/en/work-at-imec/job-opportunities/digital-ic-design-engineer-0",
+    "tags": [
+      "asic",
+      "dsp"
+    ],
+    "description": "Designs ultra-low-power DSP modules for IoT and health ICs, from RTL to silicon validation. MSc/PhD + 5 years.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "nxp-semiconductors--junior-digital-design-engineer",
+    "companyId": "nxp-semiconductors",
+    "locationIds": [
+      "nxp-semiconductors--nijmegen"
+    ],
+    "title": "Junior Digital Design Engineer",
+    "type": "vacancy",
+    "level": "junior",
+    "status": "open",
+    "url": "https://www.fpgajobs.com/company/nxp-semiconductors/job/junior-digital-design-engineer/17oelSwZe8/",
+    "tags": [
+      "asic",
+      "rf"
+    ],
+    "description": "RTL coding, simulation and verification for RF and mixed-signal chips. BSc/MSc; academic or project experience is enough.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "septentrio--spontaneous-application",
+    "companyId": "septentrio",
+    "locationIds": [
+      "septentrio--leuven"
+    ],
+    "title": "Spontaneous application",
+    "type": "open-application",
+    "level": "",
+    "status": "open",
+    "url": "https://jobsatseptentrio.hire.trakstar.com/jobs/fk04qd/",
+    "tags": [
+      "rf"
+    ],
+    "description": "No hardware vacancy right now; the GNSS receiver maker accepts open applications.",
+    "details": "",
+    "addedOn": "2026-10-06",
+    "checkedOn": "2026-10-06"
+  },
+  {
+    "id": "apple--open-application",
+    "companyId": "apple",
+    "locationIds": [
+      "apple--munich"
+    ],
+    "title": "Open application",
+    "type": "open-application",
+    "level": "",
+    "status": "open",
+    "url": "https://jobs.apple.com/nl-be/search?location=munich-MUN&team=acoustic-technologies-HRDWR-ACT+analog-digital-design-HRDWR-ADD+architecture-HRDWR-ARCH+battery-engineering-HRDWR-BE+camera-technologies-HRDWR-CAM+display-technologies-HRDWR-DISP+engineering-project-management-HRDWR-EPM+environmental-technologies-HRDWR-ENVT+health-technology-HRDWR-HT+machine-learning-HRDWR-MCHLN+mechanical-engineering-HRDWR-ME+process-engineering-HRDWR-PE+reliability-engineering-HRDWR-REL+sensor-technologies-HRDWR-SENT+silicon-technologies-HRDWR-SILT+system-design-and-test-engineering-HRDWR-SDE+wireless-hardware-HRDWR-WT",
+    "tags": [
+      "hardware",
+      "consumer"
+    ],
+    "description": "Spontaneous application (from the original spreadsheet).",
+    "details": "",
+    "addedOn": "",
+    "checkedOn": ""
+  },
+  {
+    "id": "spherical--open-application",
+    "companyId": "spherical",
+    "locationIds": [
+      "spherical--rotterdam"
+    ],
+    "title": "Open application",
+    "type": "open-application",
+    "level": "",
+    "status": "open",
+    "url": "https://www.spherical-systems.com/contact-us",
+    "tags": [
+      "space",
+      "hardware"
+    ],
+    "description": "Spontaneous application (from the original spreadsheet).",
+    "details": "",
+    "addedOn": "",
+    "checkedOn": ""
+  },
+  {
+    "id": "logitech--open-application",
+    "companyId": "logitech",
+    "locationIds": [
+      "logitech--lausanne"
+    ],
+    "title": "Open application",
+    "type": "open-application",
+    "level": "",
+    "status": "open",
+    "url": "",
+    "tags": [
+      "consumer"
+    ],
+    "description": "Spontaneous application (from the original spreadsheet).",
+    "details": "",
+    "addedOn": "",
+    "checkedOn": ""
+  },
+  {
+    "id": "hexagon--open-application",
+    "companyId": "hexagon",
+    "locationIds": [
+      "hexagon--zurich"
+    ],
+    "title": "Open application",
+    "type": "open-application",
+    "level": "",
+    "status": "open",
+    "url": "",
+    "tags": [
+      "robotics"
+    ],
+    "description": "Spontaneous application (from the original spreadsheet).",
+    "details": "",
+    "addedOn": "",
+    "checkedOn": ""
+  }
+]

@@ -1,0 +1,6 @@
+# personal notes and application status: never publish
+private/
+my-tracking*.json
+
+node_modules/
+.claude/settings.local.json

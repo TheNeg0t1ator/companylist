@@ -1,0 +1,10 @@
+{
+  "name": "companylist",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test"
+  }
+}
