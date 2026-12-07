@@ -17369,10 +17369,10 @@
         "id": "perseus--siheung-si-kyung-gi-do",
         "label": "",
         "address": "FMTC 513, SNU Siheung Campus, Bae-got 2ro 82, 15011",
-        "city": "Siheung-si, Kyung-gi-do",
+        "city": "Siheung",
         "country": "South Korea",
-        "lat": null,
-        "lng": null
+        "lat": 37.37989,
+        "lng": 126.80323
       }
     ]
   },
@@ -18169,10 +18169,10 @@
         "id": "pulsar-laboratories--zagrewe",
         "label": "",
         "address": "Zagrebacka cesta 130, 10000",
-        "city": "Zagrewe",
+        "city": "Zagreb",
         "country": "Croatia",
-        "lat": null,
-        "lng": null
+        "lat": 45.82649,
+        "lng": 16.08611
       }
     ]
   },
@@ -19858,10 +19858,10 @@
         "id": "sag-rfid--dali-dist-taichung-city",
         "label": "",
         "address": "No. 99, Renhuagong 2nd Rd., 412039",
-        "city": "Dali Dist., Taichung City",
+        "city": "Taichung City",
         "country": "Taiwan",
-        "lat": null,
-        "lng": null
+        "lat": 24.15858,
+        "lng": 120.64479
       }
     ]
   },
